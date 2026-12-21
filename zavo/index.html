@@ -541,6 +541,7 @@ vBrand=function(slug){
   return base+'<div id="revbox"></div>';
 };
 /* ---- wiring ---- */
+window.removeEventListener('hashchange',route);
 var _route=route;
 route=function(){
   var h=location.hash||'#/';
@@ -549,6 +550,7 @@ route=function(){
   _route();
   loadRev();
 };
+window.addEventListener('hashchange',route);
 var _boot=null;
 renderBadge();renderUser();
 zavoPaid();
