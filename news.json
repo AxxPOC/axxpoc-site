@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "woodmen-academy-crash",
+   "category": "traffic",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Crash reported on westbound Woodmen Road west of Academy Boulevard; left lane blocked",
+   "dek": "A crash on westbound Woodmen Road just west of Academy in northeast Colorado Springs. The left lane was reported blocked.",
+   "writer": "Dan Booker",
+   "date": "December 21, 2026",
+   "read": 3,
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "crash",
+    "woodmen road",
+    "academy boulevard",
+    "northeast colorado springs",
+    "colorado springs",
+    "traffic"
+   ],
+   "pub": "2026-12-21T21:54:00Z",
+   "upd": "2026-12-21T21:54:00Z",
+   "body": [
+    "A crash on westbound Woodmen Road just west of Academy Boulevard was reported around 2:50 p.m. Monday, with the early word from the AxxPOC dispatch watch listing the left lane as blocked. Woodmen is one of the busiest east-west corridors on the northeast side, and a blocked left lane at that crossing stacks up fast.",
+    "The scene sits where Woodmen Road meets Academy Boulevard, the north-south arterial that carries commuter traffic between the interstate and the north side. Westbound drivers hit it just before the intersection, so backups will reach well back through the queued turns.",
+    "As of publication, injuries and the number of vehicles involved had not been confirmed. Details on a fresh crash typically firm up within the hour, and this story will be updated as they are.",
+    "If your afternoon crosses Academy at Woodmen, the easy move is a parallel crossing while the scene clears. Expect officers directing traffic if the crash is being moved out of the lane, and give them the room they ask for.",
+    "If you were involved or saw the crash and need to follow up with police later, CSPD handles non-injury crash reports through its non-emergency line, 719-444-7000. This story will be updated when the lane is confirmed clear."
+   ]
+  },
+  {
    "slug": "i25-bijou-northbound-crash",
    "category": "traffic",
    "counties": [
@@ -1425,5 +1459,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T21:45:00Z"
+ "updated": "2026-12-21T21:54:00Z"
 }
