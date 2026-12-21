@@ -61,7 +61,7 @@
       '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min read</span></div>'+
       '<h1>'+esc(a.title)+'</h1><p class="newsdek">'+esc(a.dek)+'</p>'+byline(a)+
       '<img class="newshero" src="'+esc(a.image)+'" alt="'+esc(a.title)+'">'+
-      '<div class="newsbody">'+body+'</div>'+share+ups+
+      '<div class="newsbody">'+body+'</div>'+share+ups+foot+
       '<div class="newsrelated"><h2>More from AxxPOC News</h2><div class="grid g3">'+rel.map(function(r){return '<a class="card relcard" href="#/'+r.slug+'"><img src="'+esc(r.image)+'" alt="" loading="lazy"><strong>'+esc(r.title)+'</strong><span>'+esc(r.date)+'</span></a>'}).join('')+'</div></div>';
     window.scrollTo(0,0);
   }
