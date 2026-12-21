@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Employee Portal | AxxPOC</title><meta name="description" content="Internal AxxPOC employee portal: tools and resources for AxxPOC personnel."><meta name="robots" content="noindex"><link rel="icon" href="/assets/logo.jpg"><link rel="stylesheet" href="/css/style.css"></head><body><main>
+<section class="hero" style="padding-bottom:20px"><div class="wrap"><div class="eyebrow">Employees</div><h1>Employee Portal</h1><p class="lead">Internal tools and resources for AxxPOC personnel. Sign in with your Axx account to continue.</p></div></section>
+<section><div class="wrap" id="portal-gate">
+<div class="card" style="max-width:520px;margin:0 auto">
+<div class="eyebrow">Employee sign-in</div>
+<h3 style="margin-bottom:12px">Sign in to open the portal</h3>
+<p style="margin-bottom:14px;color:var(--muted)">Use your AxxPOC account. The same sign-in works on every Axx tool.</p>
+<div style="display:flex;flex-direction:column;gap:10px">
+<input id="pf-email" type="email" placeholder="Work email" style="background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:11px 12px;font-size:15px">
+<input id="pf-pass" type="password" placeholder="Password" style="background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:11px 12px;font-size:15px">
+<button id="pf-go" class="btn" style="justify-content:center">Sign in</button>
+<p id="pf-err" style="color:var(--red);margin:0;display:none"></p>
+</div>
+</div>
+</div>
+<div class="wrap" id="portal-main" style="display:none">
+<h2 style="margin-top:0">Tools</h2>
+<p class="sub" id="portal-hello"></p>
+<div class="grid g3" id="portal-tools"></div>
+<h2 style="margin-top:36px">Resources</h2>
+<div class="grid g3">
+<div class="card"><h3>24/7 Dispatch line</h3><p>The number to reach dispatch for anything operational.</p><a href="tel:+17194255297">+1 (719) 425-5297 &rarr;</a></div>
+<div class="card"><h3>Dispatch email</h3><p>Operational email: reports, requests and coordination.</p><a href="mailto:dispatch.axxguard@gmail.com">dispatch.axxguard@gmail.com</a></div>
+<div class="card"><h3>Public site</h3><p>The customer-facing site, alerts and service pages.</p><a href="/">axxpoc.com</a></div>
+</div>
+<div class="note">Contractor onboarding and admin tools are being built into this portal. Your access depends on your role; ask dispatch if you are missing a tool you need.</div>
+</div>
+</section>
+</main><footer class="site"><div class="wrap"><div class="cols"><div><h4>Axx Public Operations Center</h4><p>A 24/7 mission-critical dispatch and public assistance hub connecting Colorado communities with local professionals for urgent, non-life-threatening needs.</p><div class="socials"><a href="https://www.facebook.com/profile.php?id=61591743189981">Facebook</a><a href="https://townsy.directify.page/listings/business.the-axx-public-operations-center/">Townsy</a></div></div><div><h4>Services</h4><a href="/dispatch.html">Dispatch</a><br><a href="/roadside.html">Roadside &amp; Towing</a><br><a href="/community-response.html">Community Response</a><br><br><a href="/express.html">Axx Express Delivery</a><br><a href="/shop.html">Shop</a><br><a href="/gift-cards.html">Gift Cards</a></div><div><h4>Company</h4><a href="/stations.html">Stations</a><br><a href="/about.html">About Us</a><br><a href="/reviews.html">Reviews</a><br><a href="/careers.html">Careers</a><br><a href="/partners.html">Partners</a><br><a href="/alerts.html">Alerts</a><br><a href="/donate.html">Donate</a></div><div><h4>Contact</h4><a href="tel:+17194255297">+1 (719) 425-5297</a><br><a href="mailto:dispatch.axxguard@gmail.com">dispatch.axxguard@gmail.com</a><br><br><a href="https://express.axxpoc.com">Axx Express</a><br><a href="/portal.html">Employee Portal</a><br><a href="https://map.axxpoc.com">PXTH Map</a></div></div><div class="legal">Axx Public Operations Center is a private dispatch and public assistance service. We are not a government agency and we do not replace 911. For life-threatening emergencies, always dial 911.<br>&copy; <span id="yr">2026</span> Axx Nation LLC. All rights reserved.</div></div></footer><script src="/js/main.js"></script><script ></script><script>
+fetch('alerts.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
+  var f=document.getElementById('alerts-feed'), e=document.getElementById('alerts-empty');
+  if(!d.alerts||!d.alerts.length){return}
+  e.style.display='none';
+  d.alerts.forEach(function(a){
+    var el=document.createElement('div');el.className='card';
+    var t=a.title, meta=(a.time||'')+(a.area?' &middot; '+a.area:'');
+    el.innerHTML='<div class="eyebrow">'+meta+'</div><h3>'+t+'</h3>'+(a.detail?'<p>'+a.detail+'</p>':'')+(a.source_url?'<a href="'+a.source_url+'">'+(a.source_name||'Source')+' &rarr;</a>':'');
+    f.appendChild(el);
+  });
+}).catch(function(){});
+</script></body></html><script>
+var PT='axxportal_token';
+function pfShow(me){
+  document.getElementById('portal-gate').style.display='none';
+  var m=document.getElementById('portal-main');m.style.display='';
+  document.getElementById('portal-hello').textContent='Signed in as '+me.name+' ('+me.email+').';
+  var r=me.roles||[],T=[];
+  if(r.indexOf('admin')>=0||r.indexOf('dispatch')>=0||r.indexOf('dispatcher')>=0)T.push(['Dispatch console (CAD)','24/7 dispatch operations: calls, units, alerts and chat.','https://cad.axxpoc.com']);
+  if(r.indexOf('admin')>=0||r.indexOf('responder')>=0)T.push(['Responder MDT','Mobile responder view: map, calls and status.','https://cad.axxpoc.com']);
+  if(r.indexOf('admin')>=0||r.indexOf('expressdriver')>=0)T.push(['Axx Express driver dashboard','Delivery offers, order status and payouts.','https://express.axxpoc.com/driver.html']);
+  T.push(['APOC Watch map','Live map and road conditions.','https://map.axxpoc.com']);
+  var g=document.getElementById('portal-tools');g.innerHTML='';
+  T.forEach(function(t){var d=document.createElement('div');d.className='card';d.innerHTML='<h3>'+t[0]+'</h3><p>'+t[1]+'</p><a href="'+t[2]+'">Open &rarr;</a>';g.appendChild(d);});
+}
+function pfErr(m){var e=document.getElementById('pf-err');e.textContent=m;e.style.display='';}
+(function(){
+  var t=localStorage.getItem(PT);
+  if(t){fetch('https://axx-express-pay.jacobuslucasbrandt.workers.dev/api/portal/me?token='+encodeURIComponent(t)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){pfShow(d)}).catch(function(){localStorage.removeItem(PT)});}
+  document.getElementById('pf-go').addEventListener('click',function(){
+    var em=document.getElementById('pf-email').value.trim(),pw=document.getElementById('pf-pass').value;
+    if(!em||!pw){pfErr('Enter your email and password.');return}
+    fetch('https://axx-express-pay.jacobuslucasbrandt.workers.dev/api/cad/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,password:pw})}).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d}})}).then(function(x){
+      if(!x.ok){pfErr(x.d.error||'Sign-in failed.');return}
+      localStorage.setItem(PT,x.d.token);pfShow(x.d);
+    }).catch(function(){pfErr('Could not reach the sign-in service. Try again.')});
+  });
+})();
+</script></body></html>
