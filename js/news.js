@@ -65,6 +65,7 @@ function card(a){
       '<div class="newshero-wrap"><img class="newshero" src="'+esc(a.image)+'" alt="'+esc(a.title)+'">'+rib(a.pub)+'</div>'+
       '<div class="newsbody">'+body+'</div>'+share+ups+foot+
       '<div class="newsrelated"><h2>More from AxxPOC News</h2><div class="grid g3">'+rel.map(function(r){return '<a class="card relcard" href="#/'+r.slug+'"><img src="'+esc(r.image)+'" alt="" loading="lazy"><strong>'+esc(r.title)+'</strong><span>'+esc(r.date)+'</span></a>'}).join('')+'</div></div>';
+    if(window.__axxEngage)window.__axxEngage(a,art);
     window.scrollTo(0,0);
   }
   function route(){
@@ -98,4 +99,110 @@ function card(a){
     ORDER.forEach(function(b){var ks=(byBeat[b]||[]);ks.sort(function(a,c){var sa=d.writers[a].shift==='day'?0:1,sc=d.writers[c].shift==='day'?0:1;return sa-sc});ks.forEach(function(k){var w=d.writers[k];h+='<a class="card staffcard" href="#/writer/'+k+'"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h3>'+esc(w.name)+'</h3><p class="staffbeat">'+esc(w.title)+'</p><p>'+esc(w.bio)+'</p></a>'})});
     staff.innerHTML=h;
   }).catch(function(){});
+})();
+
+/* AxxPOC Newsroom engagement: views, reactions, comments */
+(function(){
+  var API='https://axx-express-pay.jacobuslucasbrandt.workers.dev';
+  var CSS=document.createElement('style');
+  CSS.textContent='.engwrap{margin:18px 0 6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}'
+    +'.engbtn{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:transparent;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}'
+    +'.engbtn:hover{border-color:#fff}'
+    +'.engbtn.on{border-color:#8bc34a;color:#8bc34a}'
+    +'.engbtn.on.dn{border-color:#e05a5a;color:#e05a5a}'
+    +'.engviews{display:inline-flex;align-items:center;gap:7px;color:#9aa3ab;font-size:13.5px;font-weight:600;padding:8px 4px}'
+    +'.engsec{margin:26px 0 0;border-top:1px solid rgba(255,255,255,.1);padding-top:18px}'
+    +'.engsec h2{font-size:19px;margin:0 0 12px}'
+    +'.cmlist{display:flex;flex-direction:column;gap:12px;margin:0 0 16px}'
+    +'.cmit{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:12px 14px}'
+    +'.cmit .cmn{font-weight:700;font-size:13.5px;color:#fff}'
+    +'.cmit .cmt{color:#9aa3ab;font-size:12px;margin-left:8px}'
+    +'.cmit p{margin:6px 0 0;color:#d6dde3;font-size:14.5px;white-space:pre-wrap;word-break:break-word}'
+    +'.cmempty{color:#9aa3ab;font-size:14px;margin:0 0 16px}'
+    +'.cmform{display:flex;flex-direction:column;gap:10px;max-width:640px}'
+    +'.cmform input,.cmform textarea{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:10px;color:#fff;font:inherit;font-size:14.5px;padding:10px 12px}'
+    +'.cmform textarea{min-height:88px;resize:vertical}'
+    +'.cmform input:focus,.cmform textarea:focus{outline:none;border-color:#8bc34a}'
+    +'.cmrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}'
+    +'.cmpost{background:#8bc34a;color:#0c1204;font-weight:700;border:0;border-radius:999px;padding:10px 20px;font-size:14.5px;cursor:pointer}'
+    +'.cmpost[disabled]{opacity:.55;cursor:wait}'
+    +'.cmnote{color:#9aa3ab;font-size:12.5px}';
+  document.head.appendChild(CSS);
+  function esc(s){return String(s).replace(/[\u0026\u003c\u003e"']/g,function(c){return{'\u0026':'\u0026amp;','\u003c':'\u0026lt;','\u003e':'\u0026gt;','"':'\u0026quot;',"'":'\u0026#39;'}[c]})}
+  function fmtT(v){var t=new Date(v);return isNaN(t)?'':t.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}
+  function nfmt(n){return (n||0).toLocaleString('en-US')}
+  function toast(t){var d=document.getElementById('news-toast');if(!d){d=document.createElement('div');d.id='news-toast';document.body.appendChild(d)}d.textContent=t;d.className='on';setTimeout(function(){d.className=''},2200)}
+  var cur='';
+  function mount(a,art){
+    if(cur===a.slug&&art.querySelector('.engwrap'))return;
+    cur=a.slug;
+    var old=art.querySelector('.engwrap,.engsec');
+    while(old){old.parentNode.removeChild(old);old=art.querySelector('.engwrap,.engsec')}
+    var share=art.querySelector('.newsshare');
+    var bar=document.createElement('div');bar.className='engwrap';
+    bar.innerHTML='<button type="button" class="engbtn up" aria-label="Like">\ud83d\udc4d <span class="c l">\u2014</span></button>'+
+      '<button type="button" class="engbtn dn" aria-label="Dislike">\ud83d\udc4e <span class="c d">\u2014</span></button>'+
+      '<span class="engviews">\ud83d\udc41 <span class="c v">\u2014</span> views</span>';
+    var sec=document.createElement('div');sec.className='engsec';
+    sec.innerHTML='<h2>Comments <span class="c nc"></span></h2>'+
+      '<div class="cmlist"><div class="cmempty">Loading comments\u2026</div></div>'+
+      '<form class="cmform" novalidate>'+
+      '<input name="cmn" maxlength="40" placeholder="Name (optional)" autocomplete="off">'+
+      '<textarea name="cmt" maxlength="500" placeholder="Add a comment\u2026" required></textarea>'+
+      '<div class="cmrow"><button type="submit" class="cmpost">Post comment</button><span class="cmnote">Be kind. No links. Comments are public.</span></div>'+
+      '</form>';
+    if(share&&share.parentNode){share.parentNode.insertBefore(bar,share.nextSibling)}else{art.appendChild(bar)}
+    var rel=art.querySelector('.newsrelated');
+    if(rel&&rel.parentNode){rel.parentNode.insertBefore(sec,rel)}else{art.appendChild(sec)}
+    wire(a,bar,sec);
+  }
+  function paint(bar,st,mine){
+    var l=bar.querySelector('.c.l'),d=bar.querySelector('.c.d'),v=bar.querySelector('.c.v');
+    if(l)l.textContent=nfmt(st.l);if(d)d.textContent=nfmt(st.d);if(v)v.textContent=nfmt(st.v);
+    var up=bar.querySelector('.engbtn.up'),dn=bar.querySelector('.engbtn.dn');
+    if(up)up.className='engbtn up'+(mine==='like'?' on':'');
+    if(dn)dn.className='engbtn dn'+(mine==='dislike'?' on dn':'');
+  }
+  function drawC(sec,cs){
+    var list=sec.querySelector('.cmlist'),nc=sec.querySelector('.c.nc');
+    if(nc)nc.textContent='('+cs.length+')';
+    if(!cs.length){list.innerHTML='<div class="cmempty">No comments yet. Be the first.</div>';return}
+    list.innerHTML=cs.map(function(c){return '<div class="cmit"><span class="cmn">'+esc(c.n)+'</span><span class="cmt">'+esc(fmtT(c.ts))+'</span><p>'+esc(c.t)+'</p></div>'}).join('');
+  }
+  function wire(a,bar,sec){
+    var kkey='axxvote:'+a.slug;
+    var mine='';try{mine=localStorage.getItem(kkey)||''}catch(e){}
+    fetch(API+'/api/engage/stats?slugs='+encodeURIComponent(a.slug)).then(function(r){return r.json()}).then(function(d){
+      if(d&&d.stats&&d.stats[a.slug])paint(bar,d.stats[a.slug],mine);
+    }).catch(function(){});
+    try{if(!sessionStorage.getItem('axxview:'+a.slug)){sessionStorage.setItem('axxview:'+a.slug,'1');
+      fetch(API+'/api/engage/view',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:a.slug})}).then(function(r){return r.json()}).then(function(d){if(d&&d.stats)paint(bar,d.stats,mine)}).catch(function(){});
+    }}catch(e){}
+    bar.addEventListener('click',function(e){
+      var b=e.target.closest('.engbtn');if(!b)return;
+      var which=(b.className.indexOf(' up')>=0)?'like':'dislike';
+      var prev='';try{prev=localStorage.getItem(kkey)||''}catch(e){}
+      var r=which,next=which;
+      if(prev===which){r='';next=''}
+      fetch(API+'/api/engage/react',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:a.slug,r:r,prev:prev})}).then(function(x){return x.json()}).then(function(d){
+        if(d&&d.stats){paint(bar,d.stats,next);try{next?localStorage.setItem(kkey,next):localStorage.removeItem(kkey)}catch(e){}}
+      }).catch(function(){toast('Could not save that reaction')});
+    });
+    function loadC(){
+      fetch(API+'/api/engage/comments?slug='+encodeURIComponent(a.slug)).then(function(r){return r.json()}).then(function(d){drawC(sec,(d&&d.cs)||[])}).catch(function(){var li=sec.querySelector('.cmlist');if(li)li.innerHTML='<div class="cmempty">Comments are loading slowly. Refresh in a moment.</div>'});
+    }
+    loadC();
+    sec.querySelector('form').addEventListener('submit',function(e){
+      e.preventDefault();
+      var f=e.target,tn=f.elements.cmt.value.trim(),nm=f.elements.cmn.value.trim();
+      if(tn.length<2){toast('Write a little more first');return}
+      var btn=f.querySelector('.cmpost');btn.disabled=true;
+      fetch(API+'/api/engage/comment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:a.slug,name:nm,text:tn})}).then(function(r){return r.json()}).then(function(d){
+        btn.disabled=false;
+        if(d&&d.ok){f.elements.cmt.value='';drawC(sec,d.cs||[]);toast('Comment posted')}
+        else{toast((d&&d.error)||'Could not post that comment')}
+      }).catch(function(){btn.disabled=false;toast('Could not post that comment')});
+    });
+  }
+  window.__axxEngage=function(a,art){try{mount(a,art)}catch(e){}};
 })();
