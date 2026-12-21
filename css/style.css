@@ -20,6 +20,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(14,17,22,.92);backd
 .navlinks .drop:hover .menu,.navlinks .drop:focus-within .menu{display:block}
 .navlinks .menu a{display:block;padding:8px 12px;border-radius:8px;font-size:14px}
 .navlinks .menu a:hover{background:var(--panel2)}
+.navclose{display:none}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#0c1204;font-weight:700;border:0;border-radius:999px;padding:10px 20px;font-size:15px;cursor:pointer}
 .btn:hover{filter:brightness(1.08);text-decoration:none}
 .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
