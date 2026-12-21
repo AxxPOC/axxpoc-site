@@ -36,8 +36,8 @@
   }
   function mets(){
     fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
-      var names=[];for(var k in d.writers){var w=d.writers[k];if(w.beat==='weather'){names.push(w.name+' ('+(w.shift==='day'?'day shift':'night shift')+')')}}
-      if(names.length)el('wx-mets').textContent=names.join(' and ');
+      var names=[];for(var k in d.writers){var w=d.writers[k];if(w.beat==='weather'){names.push(w.name)}}
+      if(names.length)el('wx-mets').textContent=names.join(' and ')+', your day and night meteorologists';
     }).catch(function(){});
   }
   function locate(){

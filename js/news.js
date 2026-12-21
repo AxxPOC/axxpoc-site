@@ -89,7 +89,8 @@
   }).catch(function(){document.getElementById('news-empty').textContent='News is loading. Refresh in a moment.';document.getElementById('news-empty').hidden=false});
   var staff=document.getElementById('news-staff');
   fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
-    var h='';for(var k in d.writers){var w=d.writers[k];h+='<a class="card staffcard" href="#/writer/'+k+'"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h3>'+esc(w.name)+'</h3><p class="staffbeat">'+esc(w.title)+(w.shift?' &middot; '+esc(w.shift)+' shift':'')+'</p><p>'+esc(w.bio)+'</p></a>'}
+    var h='';var ORDER=['weather','traffic','public-safety','crime','events','community'];var byBeat={};for(var k in d.writers){var w=d.writers[k];(byBeat[w.beat]=byBeat[w.beat]||[]).push(k)}
+    ORDER.forEach(function(b){var ks=(byBeat[b]||[]);ks.sort(function(a,c){var sa=d.writers[a].shift==='day'?0:1,sc=d.writers[c].shift==='day'?0:1;return sa-sc});ks.forEach(function(k){var w=d.writers[k];h+='<a class="card staffcard" href="#/writer/'+k+'"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h3>'+esc(w.name)+'</h3><p class="staffbeat">'+esc(w.title)+'</p><p>'+esc(w.bio)+'</p></a>'})});
     staff.innerHTML=h;
   }).catch(function(){});
 })();

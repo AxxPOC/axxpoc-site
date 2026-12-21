@@ -3,7 +3,7 @@
     "elena": {
       "name": "Kate Sullivan",
       "beat": "Weather",
-      "title": "Meteorologist",
+      "title": "Day Meteorologist",
       "bio": "Elena tracks Front Range weather around the clock and turns every watch and warning into plain-English guidance for the Pikes Peak region.",
       "img": "/assets/news/writer-elena.jpg",
       "shift": "day"
@@ -11,7 +11,7 @@
     "dana": {
       "name": "Dan Booker",
       "beat": "Traffic & Transit",
-      "title": "Transportation Reporter",
+      "title": "Day Transportation Reporter",
       "bio": "Dan covers the roads: crashes, closures, commutes and construction from the I-25 corridor to the mountain passes.",
       "img": "/assets/news/writer-dana.jpg",
       "shift": "day"
@@ -19,7 +19,7 @@
     "marcus": {
       "name": "Marcus Reyes",
       "beat": "Public Safety",
-      "title": "Public Safety Correspondent",
+      "title": "Day Public Safety Correspondent",
       "bio": "Marcus writes about staying safe: emergency prep, road safety and the everyday hazards that keep dispatch busy.",
       "img": "/assets/news/writer-marcus.jpg",
       "shift": "day"
@@ -27,7 +27,7 @@
     "pete": {
       "name": "Pete Sandoval",
       "beat": "Crime & Courts",
-      "title": "Senior Correspondent",
+      "title": "Day Senior Correspondent",
       "bio": "Pete spent two decades in newsrooms before joining the AxxPOC newsroom, where he covers scams, investigations and court matters.",
       "img": "/assets/news/writer-pete.jpg",
       "shift": "day"
@@ -35,7 +35,7 @@
     "sarah": {
       "name": "Sarah Jenkins",
       "beat": "Local Events",
-      "title": "Community & Events Editor",
+      "title": "Day Community & Events Editor",
       "bio": "Sarah keeps a running list of everything happening around the Springs and Pueblo, from festivals to food drives.",
       "img": "/assets/news/writer-sarah.jpg",
       "shift": "day"
@@ -43,14 +43,14 @@
     "naomi": {
       "name": "Naomi Kim",
       "beat": "Community",
-      "title": "Staff Writer",
+      "title": "Day Staff Writer",
       "bio": "Naomi tells the stories behind the region: the people, the businesses and the practical know-how that makes life here work.",
       "img": "/assets/news/writer-naomi.jpg",
       "shift": "day"
     },
     "grant": {
       "name": "Grant Mercer",
-      "title": "Meteorologist",
+      "title": "Night Meteorologist",
       "beat": "weather",
       "shift": "night",
       "img": "/assets/news/writer-grant.jpg",
@@ -58,7 +58,7 @@
     },
     "vic": {
       "name": "Vic Torres",
-      "title": "Transportation Reporter",
+      "title": "Night Transportation Reporter",
       "beat": "traffic",
       "shift": "night",
       "img": "/assets/news/writer-vic.jpg",
@@ -66,7 +66,7 @@
     },
     "rosa": {
       "name": "Rosa Delgado",
-      "title": "Public Safety Correspondent",
+      "title": "Night Public Safety Correspondent",
       "beat": "public-safety",
       "shift": "night",
       "img": "/assets/news/writer-rosa.jpg",
@@ -74,7 +74,7 @@
     },
     "miles": {
       "name": "Miles Harmon",
-      "title": "Senior Correspondent",
+      "title": "Night Senior Correspondent",
       "beat": "crime",
       "shift": "night",
       "img": "/assets/news/writer-miles.jpg",
@@ -82,7 +82,7 @@
     },
     "ivy": {
       "name": "Ivy Chen",
-      "title": "Community & Events Editor",
+      "title": "Night Community & Events Editor",
       "beat": "events",
       "shift": "night",
       "img": "/assets/news/writer-ivy.jpg",
@@ -90,7 +90,7 @@
     },
     "owen": {
       "name": "Owen Brooks",
-      "title": "Staff Writer",
+      "title": "Night Staff Writer",
       "beat": "community",
       "shift": "night",
       "img": "/assets/news/writer-owen.jpg",
