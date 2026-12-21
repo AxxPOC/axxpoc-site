@@ -1,4 +1,45 @@
 {
- "updated": "2026-12-20T23:10:00-07:00",
- "alerts": []
+ "updated": "2026-12-20T23:46:00-07:00",
+ "alerts": [
+  {
+   "title": "Red Flag Warning",
+   "time": "Monday, Dec 21 \u00b7 9 AM-6 PM MST",
+   "area": "Southern El Paso, Fremont, Pueblo, Huerfano and western Las Animas counties",
+   "detail": "Wind gusts up to 55 mph with humidity as low as 12%: any fire that starts will spread rapidly. Avoid outdoor burning and any activity that could ignite a fire.",
+   "priority": "High",
+   "source_name": "National Weather Service",
+   "source_url": "https://www.weather.gov/pub/",
+   "ends": "2026-12-21T19:00:00-07:00"
+  },
+  {
+   "title": "High Wind Warning",
+   "time": "In effect now through Monday 7 PM MST",
+   "area": "El Paso and Pueblo counties",
+   "detail": "Southwest wind gusts up to 60 mph. Power outages, downed trees, hazardous driving conditions and reduced visibility are possible. Secure loose objects and use extra caution in high-profile vehicles.",
+   "priority": "High",
+   "source_name": "National Weather Service",
+   "source_url": "https://www.weather.gov/pub/",
+   "ends": "2026-12-21T20:00:00-07:00"
+  },
+  {
+   "title": "High Wind Warning (Mountain Areas)",
+   "time": "Monday, Dec 21 \u00b7 5 AM-midnight MST",
+   "area": "Teller County, Pikes Peak, Rampart Range and portions of the southern Colorado mountains",
+   "detail": "Damaging winds, power outages and dangerous travel conditions possible. Use caution on high-elevation and forest roads.",
+   "priority": "High",
+   "source_name": "National Weather Service",
+   "source_url": "https://www.weather.gov/pub/",
+   "ends": "2026-12-22T00:30:00-07:00"
+  },
+  {
+   "title": "Fire Weather Watch",
+   "time": "Monday, Dec 21 \u00b7 morning through afternoon",
+   "area": "Portions of Douglas and Elbert counties",
+   "detail": "Low humidity combined with strong winds could allow fires to develop and spread rapidly. Avoid anything that could start a fire.",
+   "priority": "Elevated",
+   "source_name": "National Weather Service",
+   "source_url": "https://www.weather.gov/bou/",
+   "ends": "2026-12-21T18:00:00-07:00"
+  }
+ ]
 }

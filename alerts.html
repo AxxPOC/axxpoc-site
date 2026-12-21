@@ -3,10 +3,12 @@ fetch('alerts.json?v='+Date.now()).then(function(r){return r.json()}).then(funct
   var f=document.getElementById('alerts-feed'), e=document.getElementById('alerts-empty');
   if(!d.alerts||!d.alerts.length){return}
   e.style.display='none';
-  d.alerts.forEach(function(a){
+  var now=Date.now();
+  d.alerts.filter(function(a){return !a.ends||new Date(a.ends).getTime()>now}).forEach(function(a){
     var el=document.createElement('div');el.className='card';
     var t=a.title, meta=(a.time||'')+(a.area?' &middot; '+a.area:'');
-    el.innerHTML='<div class="eyebrow">'+meta+'</div><h3>'+t+'</h3>'+(a.detail?'<p>'+a.detail+'</p>':'')+(a.source_url?'<a href="'+a.source_url+'">'+(a.source_name||'Source')+' &rarr;</a>':'');
+    var p=a.priority?'<span class="prio '+(a.priority==='Elevated'?'prio-elev':'prio-high')+'">'+a.priority+' priority</span>':'';
+    el.innerHTML=p+'<div class="eyebrow">'+meta+'</div><h3>'+t+'</h3>'+(a.detail?'<p>'+a.detail+'</p>':'')+(a.source_url?'<a href="'+a.source_url+'">'+(a.source_name||'Source')+' &rarr;</a>':'');
     f.appendChild(el);
   });
 }).catch(function(){});

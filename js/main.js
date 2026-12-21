@@ -9,7 +9,7 @@
   var el=document.getElementById('bannerAlerts');
   if(!el)return;
   fetch('/alerts.json?v='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
-    var n=d&&d.alerts?d.alerts.length:0;
+    var now=Date.now();var list=d&&d.alerts?d.alerts.filter(function(a){return !a.ends||new Date(a.ends).getTime()>now}):[];var n=list.length;
     if(!n)return;
     el.textContent=n+(n===1?' active emergency alert':' active emergency alerts')+' \u00b7 view alerts';
     el.removeAttribute('hidden');
