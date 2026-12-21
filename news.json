@@ -572,7 +572,41 @@
         "Healing gets its own track through Clinical Services, where staff therapists provide counseling for survivors; intake is set up the same way, through the Safeline or the main office. Children and teens have dedicated programs of their own, because a household in crisis does not only have adults in it.",
         "TESSA's main office line is (719) 633-1462, and the office is open Monday through Thursday 7:30 a.m. to 4:30 p.m. and Friday 7:30 a.m. to noon; the Safeline never closes. Its full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against tessacs.org."
       ]
+    },
+    {
+      "slug": "marian-house-free-meals",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The Marian House has served free hot meals downtown every day since 1985",
+      "dek": "No ID, no questions, no charge: lunch runs 10:30 a.m. to 1 p.m. all seven days at 14 W Bijou Street, and the family dining room makes room for the kids.",
+      "writer": "Sarah Jenkins",
+      "date": "December 21, 2026",
+      "read": 4,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "self help center",
+        "food",
+        "soup kitchen",
+        "marian house",
+        "colorado springs",
+        "catholic charities"
+      ],
+      "pub": "2026-12-21T12:24:29Z",
+      "upd": "2026-12-21T12:24:29Z",
+      "body": [
+        "The oldest standing answer to hunger in downtown Colorado Springs turns 41 this year. The Marian House Kitchen, run by Catholic Charities of Central Colorado, has served free hot meals out of 14 W Bijou Street every day since 1985, and it has never asked anyone to prove they deserve the plate: anyone who walks in eats.",
+        "The hours are simple and steady. Lunch is served from 10:30 a.m. to 1 p.m., Monday through Sunday, every day of the year, according to Catholic Charities' own food services page. Meals are nutritionally balanced, because for many guests this is the only meal of the day, and they run to a full spread: an entree, soup most days, side dishes, green and fruit salads, bread, dessert, and coffee, water or milk when available.",
+        "Families get their own corner. The Marian House seats children with their parents in a family dining room with high chairs, toys and books, and kids can take home a snack pack after the meal. Foods high in vitamin D, like yogurt, milk and cheese, go to the family tables first.",
+        "The kitchen runs on neighbors. About 50 volunteers a day, from churches, companies, the military and elsewhere, prepare and serve the meals, and the wider Marian House and Hanifen Center campus on Bijou Street also houses emergency services with case management, access to medical partners and the Hanifen Employment Center for job training and mentoring. Donations can be dropped at the west side of the building, Monday through Saturday from 8 a.m.",
+        "If you need a meal today, walk in at 14 W Bijou St, Colorado Springs, CO 80903, or call the general information line at (719) 475-7314 to confirm today's service. Details are at ccharitiescc.org. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
+      ]
     }
   ],
-  "updated": "2026-12-21T11:40:00Z"
+  "updated": "2026-12-21T12:24:29Z"
 }
