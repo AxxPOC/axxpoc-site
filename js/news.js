@@ -16,10 +16,11 @@
   function byline(a){var k=writerKey(a.writer);var im='<img src="'+esc(writerImg(a.writer))+'" alt="">';var nm=k?'<a href="#/writer/'+k+'">'+esc(a.writer)+'</a>':'<span>'+esc(a.writer)+'</span>';return '<div class="byline">'+im+nm+'<em>'+esc(a.date)+' &middot; '+a.read+' min read</em></div>'}
   function writerImg(n){var w=D.writers||{};for(var k in w){if(w[k].name===n)return w[k].img}return '/assets/logo.jpg'}
   function writerKey(n){var w=D.writers||{};for(var k in w){if(w[k].name===n)return k}return ''}
-  function card(a){
+  function todayB(p){var d=new Date(p||'');return (!isNaN(d.getTime())&&(Date.now()-d.getTime())<864e5)?' <span class="newstoday">TODAY</span>':''}
+function card(a){
     var el=document.createElement('article');el.className='card newscard';
     el.innerHTML='<a href="#/'+a.slug+'" class="newscard-img"><img src="'+esc(a.image)+'" alt="'+esc(a.title)+'" loading="lazy"></a>'+
-      '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min</span></div>'+
+      '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min</span>'+todayB(a.pub)+'</div>'+
       '<h3><a href="#/'+a.slug+'">'+esc(a.title)+'</a></h3><p>'+esc(a.dek)+'</p>'+byline(a);
     return el;
   }
@@ -58,7 +59,7 @@
     var foot='<div class="artmeta">Published '+fmtT(a.pub||'')+(updTs?' &middot; Last updated '+fmtT(updTs):'')+'</div>';
     var rel=D.articles.filter(function(x){return x.slug!==a.slug&&(x.category===a.category||x.station.some(function(s){return a.station.indexOf(s)>=0}))}).slice(-3).reverse();
     art.innerHTML='<a href="#" class="newsback">&larr; All stories</a>'+
-      '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min read</span></div>'+
+      '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min read</span>'+todayB(a.pub)+'</div>'+
       '<h1>'+esc(a.title)+'</h1><p class="newsdek">'+esc(a.dek)+'</p>'+byline(a)+
       '<img class="newshero" src="'+esc(a.image)+'" alt="'+esc(a.title)+'">'+
       '<div class="newsbody">'+body+'</div>'+share+ups+foot+
@@ -84,7 +85,7 @@
     if(c){copyLink(c.getAttribute('data-u'))}
   });
   var q=document.getElementById('news-q');
-  q.addEventListener('input',function(){Q.q=q.value;feed()});
+  if(q){q.addEventListener('input',function(){Q.q=q.value;feed()});}
   window.addEventListener('hashchange',route);
   fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
     D=d;document.getElementById('news-lead').textContent='Original reporting from our own newsroom: '+d.articles.length+' stories and counting. Search by topic, filter to your station, and read the full story right here.';
