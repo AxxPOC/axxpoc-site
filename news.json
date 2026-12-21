@@ -99,41 +99,6 @@
  },
  "articles": [
   {
-   "slug": "power-outage-cheyenne-cresta",
-   "category": "public-safety",
-   "counties": [
-    "El Paso"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "Power outage on Cheyenne Blvd and Cresta Rd: treat dark signals as 4-way stops",
-   "dek": "Power is out along Cheyenne Boulevard, Cresta Road and southwest of that area, according to a report to AxxPOC dispatch Monday morning. Here is what drivers need to know at dark signals.",
-   "writer": "Marcus Reyes",
-   "date": "December 21, 2026",
-   "read": 3,
-   "image": "/assets/news/news-highwind.jpg",
-   "tags": [
-    "power outage",
-    "traffic signals",
-    "cheyenne boulevard",
-    "cresta road",
-    "colorado springs",
-    "southwest colorado springs",
-    "4-way stop"
-   ],
-   "body": [
-    "A power outage is affecting the area around Cheyenne Boulevard and Cresta Road and southwest of that stretch, according to a report that came in to AxxPOC dispatch Monday morning around 10:30.",
-    "The practical danger with any outage is what it does to traffic signals. When a signal goes dark, the intersection is not a free-for-all and it is not a green light: Colorado law treats a signalized intersection with dark signals as an all-way stop. Come to a complete stop, yield to vehicles that arrived before you, then proceed when it is clear.",
-    "Drivers should also expect slower going through the affected area, watch for crews working near the roadway, and never touch or drive over a downed power line. If you see a line on the ground, stay far away and call the utility.",
-    "If you are in the outage area and your power is out, keep the refrigerator and freezer closed, use flashlights instead of candles, and check on neighbors who may need help, especially anyone who uses powered medical equipment.",
-    "AxxPOC will update this story and the alerts page as crews work to restore power."
-   ],
-   "pub": "2026-12-21T17:46:00Z",
-   "upd": "2026-12-21T17:46:00Z"
-  },
-  {
    "slug": "red-flag-warning-monday",
    "category": "weather",
    "counties": [
@@ -979,6 +944,41 @@
     "When a crisis needs more than a phone call, Colorado's 988 network connects to walk-in locations throughout the state, and locally the Diversus Health walk-in center on North Union Boulevard takes people 24 hours a day. The rule the whole system starts with is simple: if someone is in immediate physical danger or has already harmed themselves, call 911 first.",
     "Dial 988 or text 988, any day of the year. For the directory entry with all the numbers in one place, see the AxxPOC Self-Help Center, where this article is part of an ongoing series covering free resources around El Paso County."
    ]
+  },
+  {
+   "slug": "power-outage-cheyenne-cresta",
+   "category": "public-safety",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Power outage on Cheyenne Blvd and Cresta Rd: treat dark signals as 4-way stops",
+   "dek": "Power is out along Cheyenne Boulevard, Cresta Road and southwest of that area, according to a report to AxxPOC dispatch Monday morning. Here is what drivers need to know at dark signals.",
+   "writer": "Marcus Reyes",
+   "date": "December 21, 2026",
+   "read": 3,
+   "image": "/assets/news/news-highwind.jpg",
+   "tags": [
+    "power outage",
+    "traffic signals",
+    "cheyenne boulevard",
+    "cresta road",
+    "colorado springs",
+    "southwest colorado springs",
+    "4-way stop"
+   ],
+   "body": [
+    "A power outage is affecting the area around Cheyenne Boulevard and Cresta Road and southwest of that stretch, according to a report that came in to AxxPOC dispatch Monday morning around 10:30.",
+    "The practical danger with any outage is what it does to traffic signals. When a signal goes dark, the intersection is not a free-for-all and it is not a green light: Colorado law treats a signalized intersection with dark signals as an all-way stop. Come to a complete stop, yield to vehicles that arrived before you, then proceed when it is clear.",
+    "Drivers should also expect slower going through the affected area, watch for crews working near the roadway, and never touch or drive over a downed power line. If you see a line on the ground, stay far away and call the utility.",
+    "If you are in the outage area and your power is out, keep the refrigerator and freezer closed, use flashlights instead of candles, and check on neighbors who may need help, especially anyone who uses powered medical equipment.",
+    "AxxPOC will update this story and the alerts page as crews work to restore power."
+   ],
+   "pub": "2026-12-21T17:46:00Z",
+   "upd": "2026-12-21T17:46:00Z"
   }
  ],
  "updated": "2026-12-21T10:43:49-07:00"
