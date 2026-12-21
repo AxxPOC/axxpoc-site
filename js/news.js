@@ -54,7 +54,7 @@
     var share='<div class="newsshare"><strong>Share</strong><button type="button" class="sbtn s-share" data-t="'+esc(a.title)+'" data-u="'+esc(au)+'">Share</button><button type="button" class="sbtn s-copy" data-u="'+esc(au)+'">Copy link</button><a class="sbtn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+encodeURIComponent(a.title)+'&url='+encodeURIComponent(au)+'">X</a><a class="sbtn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(au)+'">Facebook</a></div>';
     var ups='';if(a.updates&&a.updates.length){ups='<div class="newsupdates"><h2>Updates</h2>'+a.updates.map(function(u){return '<div class="newsupd"><strong>'+esc(u.ts||'')+'</strong><p>'+esc(u.text||'')+'</p></div>'}).join('')+'</div>'}
     function fmtT(v){var t=new Date(v);return isNaN(t)?esc(v||''):t.toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'})}
-    var updTs=a.updates&&a.updates.length?null:(a.upd||a.pub);
+    var updTs=a.upd||a.pub||a.pub||'';
     var foot='<div class="artmeta">Published '+fmtT(a.pub||'')+(updTs?' &middot; Last updated '+fmtT(updTs):'')+'</div>';
     var rel=D.articles.filter(function(x){return x.slug!==a.slug&&(x.category===a.category||x.station.some(function(s){return a.station.indexOf(s)>=0}))}).slice(-3).reverse();
     art.innerHTML='<a href="#" class="newsback">&larr; All stories</a>'+
