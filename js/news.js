@@ -21,7 +21,7 @@ function rib(p){var d=new Date(p||'');return (!isNaN(d.getTime())&&(Date.now()-d
 function card(a){
     var el=document.createElement('article');el.className='card newscard';
     el.innerHTML='<a href="#/'+a.slug+'" class="newscard-img"><img src="'+esc(a.image)+'" alt="'+esc(a.title)+'" loading="lazy">'+rib(a.pub)+'</a>'+
-      '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min</span>'+todayB(a.pub)+'</div>'+
+      '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min</span>'+'</div>'+
       '<h3><a href="#/'+a.slug+'">'+esc(a.title)+'</a></h3><p>'+esc(a.dek)+'</p>'+byline(a);
     return el;
   }
@@ -60,7 +60,7 @@ function card(a){
     var foot='<div class="artmeta">Published '+fmtT(a.pub||'')+(updTs?' &middot; Last updated '+fmtT(updTs):'')+'</div>';
     var rel=D.articles.filter(function(x){return x.slug!==a.slug&&(x.category===a.category||x.station.some(function(s){return a.station.indexOf(s)>=0}))}).slice(-3).reverse();
     art.innerHTML='<a href="#" class="newsback">&larr; All stories</a>'+
-      '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min read</span>'+todayB(a.pub)+'</div>'+
+      '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min read</span>'+'</div>'+
       '<h1>'+esc(a.title)+'</h1><p class="newsdek">'+esc(a.dek)+'</p>'+byline(a)+
       '<div class="newshero-wrap"><img class="newshero" src="'+esc(a.image)+'" alt="'+esc(a.title)+'">'+rib(a.pub)+'</div>'+
       '<div class="newsbody">'+body+'</div>'+share+ups+foot+
