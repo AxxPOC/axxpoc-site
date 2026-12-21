@@ -1522,7 +1522,40 @@
         "Smoke was visible across the city through the afternoon. In an update on scene, CSFD said the fire is in two shipping containers on the property and has spread to a car in the yard. Firefighters have water on the fire, and the department says it did not spread to the home on the property.",
         "The story is developing. Injuries and the cause have not been reported yet, and this article will be updated when CSFD releases more."
       ]
+    },
+    {
+      "slug": "christmas-eve-day-closures",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "What's closed for Christmas around the Springs: city offices and libraries dark Wednesday and Thursday",
+      "dek": "City administrative offices and all Pikes Peak Library District locations close Christmas Eve and Christmas Day, while police, fire and utility crews keep working. Trash runs on hauler schedules, so check your own provider.",
+      "writer": "Sarah Jenkins",
+      "date": "December 21, 2026",
+      "read": 3,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "christmas",
+        "city closures",
+        "library",
+        "trash schedule",
+        "colorado springs"
+      ],
+      "pub": "2026-12-21T22:58:00Z",
+      "upd": "2026-12-21T22:58:00Z",
+      "body": [
+        "The city calendar makes it official: all City of Colorado Springs administrative and elected offices and agencies will be closed Wednesday, Dec. 24, in observance of Christmas Eve and again Thursday, Dec. 25, for Christmas Day. That covers City Hall functions, permit counters and the rest of the administrative side; the city's own notice for each day is posted on coloradosprings.gov. Administrative offices reopen Friday, Dec. 26.",
+        "Library readers plan around it too. All Pikes Peak Library District locations, including the hybrid-access locations, will be closed Thursday, Dec. 24 and Friday, Dec. 25, for the holidays. The eLibrary stays open around the clock either way, so e-books, audiobooks and streaming never take a holiday.",
+        "Trash and recycling follow a different rulebook in the Springs: there is no municipal collection, and each private hauler sets its own holiday schedule. Most major providers slide pickup one day later when a holiday lands on a collection day, so if your normal day is Wednesday or Thursday this week, check your hauler's notice before rolling the cart out. The hauler's name is usually printed right on the cart.",
+        "The things that can't take the day off keep working. Police, fire and emergency medical response run through the holiday as always, and Colorado Springs Utilities staffs emergency crews around the clock for electric, gas and water trouble; that emergency line is 719-448-4800. For a non-emergency city service request, the GoCOS! online reporting form accepts submissions during the closure and routes them when offices reopen.",
+        "If your plans need a city service this week, the practical order is simple: do permit or billing business by Tuesday, expect nothing administrative Wednesday or Thursday, and keep the 448-4800 number handy for anything that smells like a gas leak or a burst pipe. It is also a week to be patient with neighbors' trash carts sitting out an extra day."
+      ]
     }
   ],
-  "updated": "2026-12-21T22:17:23Z"
+  "updated": "2026-12-21T22:58:00Z"
 }
