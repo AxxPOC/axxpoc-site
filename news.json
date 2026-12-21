@@ -436,7 +436,41 @@
       ],
       "pub": "2026-12-21T07:22:11Z",
       "upd": "2026-12-21T07:22:11Z"
+    },
+    {
+      "slug": "where-to-find-free-help-colorado-springs",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Need food, a warm coat or a place to sleep tonight? Start here",
+      "dek": "AxxPOC’s new Self-Help Center lists verified Colorado Springs help for food, shelter, clothing, mental health and more, each resource with its own page.",
+      "writer": "Sarah Jenkins",
+      "date": "December 21, 2026",
+      "read": 4,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "self help center",
+        "food pantry",
+        "shelter",
+        "211",
+        "colorado springs"
+      ],
+      "body": [
+        "Not every hard night ends with a tow truck. Sometimes the emergency is an empty refrigerator, a shutoff notice, or nowhere warm to sleep, and the hardest part is knowing who to call. That is why the AxxPOC newsroom put together a Self-Help Center: a directory of verified local organizations, each with its own page of contact details and what it actually provides.",
+        "For food, the directory covers the full chain: Care and Share (2605 Preamble Point, (719) 528-1247) supplies the region’s pantries, the Marian House (14 W Bijou St, (719) 475-7314) serves free hot meals daily with no questions asked, and Crossfire Ministries (3975 Academy Blvd, (719) 447-1806) runs a client-choice pantry where you shop the shelves yourself, no documents required.",
+        "For shelter, Springs Rescue Mission (5 W Las Vegas St, (719) 632-1822) takes people in 24 hours a day, and the Salvation Army’s Family Hope Center (709 S Sierra Madre St, (719) 578-9190) helps families with housing, clothing vouchers and rent and utility assistance. Families with children have dedicated options in Family Promise and Partners in Housing.",
+        "Mental health gets its own section, and the most important entry needs no address: call or text 988, free and confidential, any hour, or text HOME to 741741 if typing is easier. Diversus Health runs a 24-hour walk-in crisis center at 115 S Parkside Dr with no appointment needed, and NAMI Colorado Springs runs free peer support groups.",
+        "The single most useful entry might be the simplest: dial 2-1-1. Pikes Peak United Way’s community resource line answers around the clock and can route you to any of the above and dozens more, from utility assistance through Project COPE to senior rides through Silver Key.",
+        "The directory lives at axxpoc.com/self-help.html. Every listing was checked against the organization’s own information before it went up. If a number has changed, tell dispatch and we will fix it."
+      ],
+      "pub": "2026-12-21T10:12:00Z",
+      "upd": "2026-12-21T10:12:00Z"
     }
   ],
-  "updated": "2026-12-21T00:16:00-07:00"
+  "updated": "2026-12-21T10:12:00Z"
 }
