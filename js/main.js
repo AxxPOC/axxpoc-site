@@ -3,3 +3,15 @@
   if(b&&n){b.addEventListener('click',function(){n.classList.toggle('open');});}
   var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
 })();
+
+(function(){
+  if(/(^|\/)alerts\.html$/.test(location.pathname))return;
+  var el=document.getElementById('bannerAlerts');
+  if(!el)return;
+  fetch('/alerts.json?v='+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
+    var n=d&&d.alerts?d.alerts.length:0;
+    if(!n)return;
+    el.textContent=n+(n===1?' active emergency alert':' active emergency alerts')+' \u00b7 view alerts';
+    el.removeAttribute('hidden');
+  }).catch(function(){});
+})();
