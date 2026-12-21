@@ -5,42 +5,96 @@
       "beat": "Weather",
       "title": "Meteorologist",
       "bio": "Elena tracks Front Range weather around the clock and turns every watch and warning into plain-English guidance for the Pikes Peak region.",
-      "img": "/assets/news/writer-elena.jpg"
+      "img": "/assets/news/writer-elena.jpg",
+      "shift": "day"
     },
     "dana": {
       "name": "Dan Whitfield",
       "beat": "Traffic & Transit",
       "title": "Transportation Reporter",
       "bio": "Dan covers the roads: crashes, closures, commutes and construction from the I-25 corridor to the mountain passes.",
-      "img": "/assets/news/writer-dana.jpg"
+      "img": "/assets/news/writer-dana.jpg",
+      "shift": "day"
     },
     "marcus": {
       "name": "Marcus Reyes",
       "beat": "Public Safety",
       "title": "Public Safety Correspondent",
       "bio": "Marcus writes about staying safe: emergency prep, road safety and the everyday hazards that keep dispatch busy.",
-      "img": "/assets/news/writer-marcus.jpg"
+      "img": "/assets/news/writer-marcus.jpg",
+      "shift": "day"
     },
     "pete": {
       "name": "Pete Callahan",
       "beat": "Crime & Courts",
       "title": "Senior Correspondent",
       "bio": "Pete spent two decades in newsrooms before joining the AxxPOC newsroom, where he covers scams, investigations and court matters.",
-      "img": "/assets/news/writer-pete.jpg"
+      "img": "/assets/news/writer-pete.jpg",
+      "shift": "day"
     },
     "sarah": {
       "name": "Sarah Okafor",
       "beat": "Local Events",
       "title": "Community & Events Editor",
       "bio": "Sarah keeps a running list of everything happening around the Springs and Pueblo, from festivals to food drives.",
-      "img": "/assets/news/writer-sarah.jpg"
+      "img": "/assets/news/writer-sarah.jpg",
+      "shift": "day"
     },
     "naomi": {
       "name": "Naomi Kim",
       "beat": "Community",
       "title": "Staff Writer",
       "bio": "Naomi tells the stories behind the region: the people, the businesses and the practical know-how that makes life here work.",
-      "img": "/assets/news/writer-naomi.jpg"
+      "img": "/assets/news/writer-naomi.jpg",
+      "shift": "day"
+    },
+    "grant": {
+      "name": "Grant Holloway",
+      "title": "Meteorologist",
+      "beat": "weather",
+      "shift": "night",
+      "img": "/assets/news/writer-grant.jpg",
+      "bio": "Grant tracks Front Range weather for the night desk. Winter storms, wind events, and the freeze-thaw cycles that make Colorado roads tricky after dark."
+    },
+    "vic": {
+      "name": "Vic Torres",
+      "title": "Transportation Reporter",
+      "beat": "traffic",
+      "shift": "night",
+      "img": "/assets/news/writer-vic.jpg",
+      "bio": "Vic covers the roads overnight: crashes, closures, and construction on I-25 and the highways that keep the Pikes Peak region moving."
+    },
+    "rosa": {
+      "name": "Rosa Delgado",
+      "title": "Public Safety Correspondent",
+      "beat": "public-safety",
+      "shift": "night",
+      "img": "/assets/news/writer-rosa.jpg",
+      "bio": "Rosa covers public safety for the night desk: emergency response, severe weather prep, and the warnings that matter while most of the city sleeps."
+    },
+    "miles": {
+      "name": "Miles Harmon",
+      "title": "Senior Correspondent",
+      "beat": "crime",
+      "shift": "night",
+      "img": "/assets/news/writer-miles.jpg",
+      "bio": "Miles has covered courts and crime for two decades. He follows cases from first report to verdict and explains what they mean for the Pikes Peak region."
+    },
+    "ivy": {
+      "name": "Ivy Chen",
+      "title": "Community & Events Editor",
+      "beat": "events",
+      "shift": "night",
+      "img": "/assets/news/writer-ivy.jpg",
+      "bio": "Ivy hunts down the best of the Pikes Peak region after dark: night markets, late shows, and everything worth leaving the house for."
+    },
+    "owen": {
+      "name": "Owen Brooks",
+      "title": "Staff Writer",
+      "beat": "community",
+      "shift": "night",
+      "img": "/assets/news/writer-owen.jpg",
+      "bio": "Owen tells the stories of the people and neighborhoods of the Pikes Peak region, from community milestones to the small businesses that give the area its character."
     }
   },
   "articles": [

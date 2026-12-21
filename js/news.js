@@ -13,8 +13,9 @@
       el.appendChild(b);
     });
   }
-  function byline(a){return '<div class="byline"><img src="'+esc(writerImg(a.writer))+'" alt=""><span>'+esc(a.writer)+'</span><em>'+esc(a.date)+' &middot; '+a.read+' min read</em></div>'}
+  function byline(a){var k=writerKey(a.writer);var im='<img src="'+esc(writerImg(a.writer))+'" alt="">';var nm=k?'<a href="#/writer/'+k+'">'+esc(a.writer)+'</a>':'<span>'+esc(a.writer)+'</span>';return '<div class="byline">'+im+nm+'<em>'+esc(a.date)+' &middot; '+a.read+' min read</em></div>'}
   function writerImg(n){var w=D.writers||{};for(var k in w){if(w[k].name===n)return w[k].img}return '/assets/logo.jpg'}
+  function writerKey(n){var w=D.writers||{};for(var k in w){if(w[k].name===n)return k}return ''}
   function card(a){
     var el=document.createElement('article');el.className='card newscard';
     el.innerHTML='<a href="#/'+a.slug+'" class="newscard-img"><img src="'+esc(a.image)+'" alt="'+esc(a.title)+'" loading="lazy"></a>'+
@@ -35,25 +36,50 @@
     em.hidden=list.length>0;
     list.forEach(function(a){f.appendChild(card(a))});
   }
+  function writerPage(k){
+    var f=document.getElementById('news-feed'),art=document.getElementById('news-article');
+    f.style.display='none';art.style.display='';art.innerHTML='';
+    var w=(D.writers||{})[k];if(!w){feed();return}
+    var posts=D.articles.filter(function(a){return a.writer===w.name}).slice().reverse();
+    art.innerHTML='<a href="#" class="newsback">&larr; All stories</a>'+
+      '<div class="staffcard wpage"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h1>'+esc(w.name)+'</h1><p class="staffbeat">'+esc(w.title)+(w.shift?' &middot; '+esc(w.shift)+' shift':'')+'</p><p>'+esc(w.bio)+'</p></div>'+
+      '<h2 class="wpageh">Stories by '+esc(w.name.split(' ')[0])+' ('+posts.length+')</h2><div class="grid g3">'+posts.map(function(a){return '<a class="card relcard" href="#/'+a.slug+'"><img src="'+esc(a.image)+'" alt="" loading="lazy"><strong>'+esc(a.title)+'</strong><span>'+esc(a.date)+'</span></a>'}).join('')+'</div>';
+    window.scrollTo(0,0);
+  }
   function article(a){
     var f=document.getElementById('news-feed'),art=document.getElementById('news-article');
     f.style.display='none';art.style.display='';art.innerHTML='';
     var body=a.body.map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
+    var au=location.origin+location.pathname+'#/'+a.slug;
+    var share='<div class="newsshare"><strong>Share</strong><button type="button" class="sbtn s-share" data-t="'+esc(a.title)+'" data-u="'+esc(au)+'">Share</button><button type="button" class="sbtn s-copy" data-u="'+esc(au)+'">Copy link</button><a class="sbtn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+encodeURIComponent(a.title)+'&url='+encodeURIComponent(au)+'">X</a><a class="sbtn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(au)+'">Facebook</a></div>';
+    var ups='';if(a.updates&&a.updates.length){ups='<div class="newsupdates"><h2>Updates</h2>'+a.updates.map(function(u){return '<div class="newsupd"><strong>'+esc(u.ts||'')+'</strong><p>'+esc(u.text||'')+'</p></div>'}).join('')+'</div>'}
     var rel=D.articles.filter(function(x){return x.slug!==a.slug&&(x.category===a.category||x.station.some(function(s){return a.station.indexOf(s)>=0}))}).slice(-3).reverse();
     art.innerHTML='<a href="#" class="newsback">&larr; All stories</a>'+
       '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min read</span></div>'+
       '<h1>'+esc(a.title)+'</h1><p class="newsdek">'+esc(a.dek)+'</p>'+byline(a)+
       '<img class="newshero" src="'+esc(a.image)+'" alt="'+esc(a.title)+'">'+
-      '<div class="newsbody">'+body+'</div>'+
+      '<div class="newsbody">'+body+'</div>'+share+ups+
       '<div class="newsrelated"><h2>More from AxxPOC News</h2><div class="grid g3">'+rel.map(function(r){return '<a class="card relcard" href="#/'+r.slug+'"><img src="'+esc(r.image)+'" alt="" loading="lazy"><strong>'+esc(r.title)+'</strong><span>'+esc(r.date)+'</span></a>'}).join('')+'</div></div>';
     window.scrollTo(0,0);
   }
   function route(){
+    var w=location.hash.match(/^#\/writer\/([a-z0-9_-]+)$/);
+    if(w&&D&&w[1]){writerPage(w[1]);return}
     var m=location.hash.match(/^#\/(.+)$/);
     if(m&&D){var a=D.articles.filter(function(x){return x.slug===m[1]})[0];if(a){article(a);return}}
     feed();
   }
   function render(){chipRow(document.getElementById('news-cats'),CATS,Q.cat);chipRow(document.getElementById('news-stations'),[['all','All stations'],['vanguard','Vanguard (Springs)'],['frontier','Frontier (Pueblo)']],Q.st);route()}
+  function toast(t){var d=document.getElementById('news-toast');if(!d){d=document.createElement('div');d.id='news-toast';document.body.appendChild(d)}d.textContent=t;d.className='on';setTimeout(function(){d.className=''},2200)}
+  function copyLink(u){try{navigator.clipboard.writeText(u).then(function(){toast('Link copied')},function(){toast('Long-press to copy: '+u)})}catch(e){toast('Long-press to copy: '+u)}}
+  document.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('.s-share'):null;
+    if(b){var d={title:b.getAttribute('data-t'),text:b.getAttribute('data-t'),url:b.getAttribute('data-u')};
+      if(navigator.share){navigator.share(d).catch(function(){copyLink(b.getAttribute('data-u'))})}else{copyLink(b.getAttribute('data-u'))}
+      return}
+    var c=e.target.closest?e.target.closest('.s-copy'):null;
+    if(c){copyLink(c.getAttribute('data-u'))}
+  });
   var q=document.getElementById('news-q');
   q.addEventListener('input',function(){Q.q=q.value;feed()});
   window.addEventListener('hashchange',route);
@@ -63,7 +89,7 @@
   }).catch(function(){document.getElementById('news-empty').textContent='News is loading. Refresh in a moment.';document.getElementById('news-empty').hidden=false});
   var staff=document.getElementById('news-staff');
   fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
-    var h='';for(var k in d.writers){var w=d.writers[k];h+='<div class="card staffcard"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h3>'+esc(w.name)+'</h3><p class="staffbeat">'+esc(w.title)+'</p><p>'+esc(w.bio)+'</p></div>'}
+    var h='';for(var k in d.writers){var w=d.writers[k];h+='<a class="card staffcard" href="#/writer/'+k+'"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h3>'+esc(w.name)+'</h3><p class="staffbeat">'+esc(w.title)+(w.shift?' &middot; '+esc(w.shift)+' shift':'')+'</p><p>'+esc(w.bio)+'</p></a>'}
     staff.innerHTML=h;
   }).catch(function(){});
 })();

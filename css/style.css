@@ -144,3 +144,20 @@ footer.site .cols{grid-template-columns:1fr 1fr}
 .staffcard img{width:86px;height:86px;border-radius:50%;object-fit:cover;margin:18px auto 10px;display:block}
 .staffbeat{color:var(--accent);font-size:13px;margin-bottom:6px}
 .grid{display:grid;gap:16px}
+
+/* newsroom v2: share, writer pages, updates */
+.newsshare{display:flex;align-items:center;gap:8px;margin:18px 0;flex-wrap:wrap}
+.newsshare strong{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#9aa3b2}
+.sbtn{display:inline-block;padding:7px 14px;border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:13px;font-weight:700;color:#fff;background:transparent;cursor:pointer;text-decoration:none}
+.sbtn:hover{border-color:#fff}
+#news-toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#fff;color:#111;padding:9px 16px;border-radius:999px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+#news-toast.on{opacity:1}
+.wpage{text-align:center;max-width:640px;margin:0 auto}
+.wpage img{width:110px;height:110px;border-radius:50%;object-fit:cover}
+.wpage h1{margin:10px 0 4px}
+.wpageh{margin:26px 0 14px}
+.newsupdates{margin:20px 0;border-left:3px solid rgba(255,90,90,.7);padding:6px 0 6px 16px}
+.newsupdates h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px}
+.newsupd{margin:0 0 10px}
+.newsupd strong{font-size:12.5px;color:#9aa3b2;display:block;margin-bottom:2px}
+.byline a{color:inherit;text-decoration:underline}
