@@ -17,9 +17,10 @@
   function writerImg(n){var w=D.writers||{};for(var k in w){if(w[k].name===n)return w[k].img}return '/assets/logo.jpg'}
   function writerKey(n){var w=D.writers||{};for(var k in w){if(w[k].name===n)return k}return ''}
   function todayB(p){var d=new Date(p||'');return (!isNaN(d.getTime())&&(Date.now()-d.getTime())<864e5)?' <span class="newstoday">TODAY</span>':''}
+function rib(p){var d=new Date(p||'');return (!isNaN(d.getTime())&&(Date.now()-d.getTime())<864e5)?'<span class="newstoday ribbon">Today</span>':''}
 function card(a){
     var el=document.createElement('article');el.className='card newscard';
-    el.innerHTML='<a href="#/'+a.slug+'" class="newscard-img"><img src="'+esc(a.image)+'" alt="'+esc(a.title)+'" loading="lazy"></a>'+
+    el.innerHTML='<a href="#/'+a.slug+'" class="newscard-img"><img src="'+esc(a.image)+'" alt="'+esc(a.title)+'" loading="lazy">'+rib(a.pub)+'</a>'+
       '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min</span>'+todayB(a.pub)+'</div>'+
       '<h3><a href="#/'+a.slug+'">'+esc(a.title)+'</a></h3><p>'+esc(a.dek)+'</p>'+byline(a);
     return el;
@@ -61,7 +62,7 @@ function card(a){
     art.innerHTML='<a href="#" class="newsback">&larr; All stories</a>'+
       '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min read</span>'+todayB(a.pub)+'</div>'+
       '<h1>'+esc(a.title)+'</h1><p class="newsdek">'+esc(a.dek)+'</p>'+byline(a)+
-      '<img class="newshero" src="'+esc(a.image)+'" alt="'+esc(a.title)+'">'+
+      '<div class="newshero-wrap"><img class="newshero" src="'+esc(a.image)+'" alt="'+esc(a.title)+'">'+rib(a.pub)+'</div>'+
       '<div class="newsbody">'+body+'</div>'+share+ups+foot+
       '<div class="newsrelated"><h2>More from AxxPOC News</h2><div class="grid g3">'+rel.map(function(r){return '<a class="card relcard" href="#/'+r.slug+'"><img src="'+esc(r.image)+'" alt="" loading="lazy"><strong>'+esc(r.title)+'</strong><span>'+esc(r.date)+'</span></a>'}).join('')+'</div></div>';
     window.scrollTo(0,0);
