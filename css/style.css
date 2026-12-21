@@ -94,8 +94,10 @@ footer.site .legal{margin-top:26px;padding-top:18px;border-top:1px solid var(--l
 .g3,.g4{grid-template-columns:repeat(2,1fr)}
 footer.site .cols{grid-template-columns:1fr 1fr}
 .hero h1{font-size:34px}
+.navclose{display:none;background:none;border:0;color:var(--txt);font-size:28px;line-height:1;cursor:pointer;padding:0 4px}
 .navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:var(--panel);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:16px 20px;gap:14px}
 .navlinks.open{display:flex}
+.navlinks .navclose{display:block;align-self:flex-end;font-size:32px;padding:2px 8px;margin:-6px -6px 0 0}
 .navlinks .menu{position:static;display:block;box-shadow:none;border:0;background:transparent;padding:0 0 0 12px}
 .navlinks .drop>button{pointer-events:none}
 .burger{display:block}

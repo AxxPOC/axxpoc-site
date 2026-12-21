@@ -1,6 +1,12 @@
 (function(){
   var b=document.querySelector('.burger'),n=document.querySelector('.navlinks');
-  if(b&&n){b.addEventListener('click',function(){n.classList.toggle('open');});}
+  if(b&&n){
+    b.addEventListener('click',function(){n.classList.toggle('open');});
+    var x=document.createElement('button');x.className='navclose';x.type='button';x.setAttribute('aria-label','Close menu');x.innerHTML='&times;';
+    n.insertBefore(x,n.firstChild);
+    x.addEventListener('click',function(){n.classList.remove('open');});
+    n.addEventListener('click',function(e){if(e.target.tagName==='A')n.classList.remove('open');});
+  }
   var y=document.getElementById('yr');if(y){y.textContent=new Date().getFullYear();}
 })();
 
