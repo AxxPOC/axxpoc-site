@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /invoice.html
+Sitemap: https://axxpoc.com/sitemap.xml
