@@ -18,3 +18,8 @@
 #axxchat-end:hover{color:#e8f0f7}
 #axxchat-btn em.axxchat-badge,em#axxchat-badge{position:absolute;top:-4px;right:-4px;min-width:16px;height:16px;border-radius:8px;background:#e5484d;color:#fff;font:700 10px/16px system-ui;text-align:center;font-style:normal;padding:0 4px}
 .axxchat-sys{color:#8ba3b8;font-size:12px;text-align:center;margin:6px 0}
+
+.axxchat-crisis{display:flex;flex-direction:column;gap:6px;background:linear-gradient(135deg,#2b1230,#3b1020);border:1px solid #b04a5a;border-radius:12px;padding:10px 12px;margin:8px 0}
+.axxchat-crisis strong{color:#ffd7de;font-size:13px}
+.axxchat-crisis span{color:#d8a3ac;font-size:11px}
+.axxchat-crisis a{display:block;background:#7c1d33;color:#fff;text-align:center;border-radius:8px;padding:7px;font-size:13px;text-decoration:none}

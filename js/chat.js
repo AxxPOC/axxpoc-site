@@ -20,7 +20,9 @@
     var d=document.createElement('div');d.className='axxchat-msg '+(m.from==='visitor'?'me':'them');
     d.innerHTML=(m.from!=='visitor'&&m.name?'<em>'+esc(m.name)+'</em> ':'')+esc(m.text);
     msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;
+    if(m.from!=='visitor'&&/988/.test(m.text))crisis();
   }
+  function crisis(){if(document.getElementById('axxchat-crisis'))return;var c=document.createElement('div');c.className='axxchat-crisis';c.innerHTML='<strong>Crisis support is here</strong><span>Free and confidential, 24/7. One tap connects you.</span><a href="tel:988">Call 988 now</a><a href="sms:988">Text 988 now</a><a href="sms:741741">Text HOME to 741741</a>';msgs.appendChild(c);msgs.scrollTop=msgs.scrollHeight;}
   function sys(t){var d=document.createElement('div');d.className='axxchat-sys';d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
   function bump(n){unread=n;badge.textContent=n>9?'9+':String(n);badge.hidden=!n;}
   function greet(){
