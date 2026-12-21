@@ -42,7 +42,7 @@
     var w=(D.writers||{})[k];if(!w){feed();return}
     var posts=D.articles.filter(function(a){return a.writer===w.name}).slice().reverse();
     art.innerHTML='<a href="#" class="newsback">&larr; All stories</a>'+
-      '<div class="staffcard wpage"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h1>'+esc(w.name)+'</h1><p class="staffbeat">'+esc(w.title)+(w.shift?' &middot; '+esc(w.shift)+' shift':'')+'</p><p>'+esc(w.bio)+'</p></div>'+
+      '<div class="staffcard wpage"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h1>'+esc(w.name)+'</h1><p class="staffbeat">'+esc(w.title)+'</p><p>'+esc(w.bio)+'</p></div>'+
       '<h2 class="wpageh">Stories by '+esc(w.name.split(' ')[0])+' ('+posts.length+')</h2><div class="grid g3">'+posts.map(function(a){return '<a class="card relcard" href="#/'+a.slug+'"><img src="'+esc(a.image)+'" alt="" loading="lazy"><strong>'+esc(a.title)+'</strong><span>'+esc(a.date)+'</span></a>'}).join('')+'</div>';
     window.scrollTo(0,0);
   }
