@@ -1,950 +1,983 @@
 {
-  "writers": {
-    "elena": {
-      "name": "Kate Sullivan",
-      "beat": "weather",
-      "title": "Day Meteorologist",
-      "bio": "Kate tracks Front Range weather during the day and turns every watch and warning into plain-English guidance for the Pikes Peak region.",
-      "img": "/assets/news/writer-elena.jpg",
-      "shift": "day"
-    },
-    "dana": {
-      "name": "Dan Booker",
-      "beat": "traffic",
-      "title": "Day Transportation Reporter",
-      "bio": "Dan covers the roads: crashes, closures, commutes and construction from the I-25 corridor to the mountain passes.",
-      "img": "/assets/news/writer-dana.jpg",
-      "shift": "day"
-    },
-    "marcus": {
-      "name": "Marcus Reyes",
-      "beat": "public-safety",
-      "title": "Day Public Safety Correspondent",
-      "bio": "Marcus writes about staying safe: emergency prep, road safety and the everyday hazards that keep dispatch busy.",
-      "img": "/assets/news/writer-marcus.jpg",
-      "shift": "day"
-    },
-    "pete": {
-      "name": "Pete Sandoval",
-      "beat": "crime",
-      "title": "Day Senior Correspondent",
-      "bio": "Pete spent two decades in newsrooms before joining the AxxPOC newsroom, where he covers scams, investigations and court matters.",
-      "img": "/assets/news/writer-pete.jpg",
-      "shift": "day"
-    },
-    "sarah": {
-      "name": "Sarah Jenkins",
-      "beat": "events",
-      "title": "Day Community & Events Editor",
-      "bio": "Sarah keeps a running list of everything happening around the Springs and Pueblo, from festivals to food drives.",
-      "img": "/assets/news/writer-sarah.jpg",
-      "shift": "day"
-    },
-    "naomi": {
-      "name": "Naomi Kim",
-      "beat": "community",
-      "title": "Day Staff Writer",
-      "bio": "Naomi tells the stories behind the region: the people, the businesses and the practical know-how that makes life here work.",
-      "img": "/assets/news/writer-naomi.jpg",
-      "shift": "day"
-    },
-    "grant": {
-      "name": "Grant Mercer",
-      "title": "Night Meteorologist",
-      "beat": "weather",
-      "shift": "night",
-      "img": "/assets/news/writer-grant.jpg",
-      "bio": "Grant tracks Front Range weather for the night desk. Winter storms, wind events, and the freeze-thaw cycles that make Colorado roads tricky after dark."
-    },
-    "vic": {
-      "name": "Vic Torres",
-      "title": "Night Transportation Reporter",
-      "beat": "traffic",
-      "shift": "night",
-      "img": "/assets/news/writer-vic.jpg",
-      "bio": "Vic covers the roads overnight: crashes, closures, and construction on I-25 and the highways that keep the Pikes Peak region moving."
-    },
-    "rosa": {
-      "name": "Rosa Delgado",
-      "title": "Night Public Safety Correspondent",
-      "beat": "public-safety",
-      "shift": "night",
-      "img": "/assets/news/writer-rosa.jpg",
-      "bio": "Rosa covers public safety for the night desk: emergency response, severe weather prep, and the warnings that matter while most of the city sleeps."
-    },
-    "miles": {
-      "name": "Miles Harmon",
-      "title": "Night Senior Correspondent",
-      "beat": "crime",
-      "shift": "night",
-      "img": "/assets/news/writer-miles.jpg",
-      "bio": "Miles has covered courts and crime for two decades. He follows cases from first report to verdict and explains what they mean for the Pikes Peak region."
-    },
-    "ivy": {
-      "name": "Ivy Chen",
-      "title": "Night Community & Events Editor",
-      "beat": "events",
-      "shift": "night",
-      "img": "/assets/news/writer-ivy.jpg",
-      "bio": "Ivy hunts down the best of the Pikes Peak region after dark: night markets, late shows, and everything worth leaving the house for."
-    },
-    "owen": {
-      "name": "Owen Brooks",
-      "title": "Night Staff Writer",
-      "beat": "community",
-      "shift": "night",
-      "img": "/assets/news/writer-owen.jpg",
-      "bio": "Owen tells the stories of the people and neighborhoods of the Pikes Peak region, from community milestones to the small businesses that give the area its character."
-    }
+ "writers": {
+  "elena": {
+   "name": "Kate Sullivan",
+   "beat": "weather",
+   "title": "Day Meteorologist",
+   "bio": "Kate tracks Front Range weather during the day and turns every watch and warning into plain-English guidance for the Pikes Peak region.",
+   "img": "/assets/news/writer-elena.jpg",
+   "shift": "day"
   },
-  "articles": [
-    {
-      "slug": "red-flag-warning-monday",
-      "category": "weather",
-      "counties": [
-        "El Paso",
-        "Fremont",
-        "Pueblo",
-        "Huerfano",
-        "Las Animas"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Red Flag Warning: extreme fire danger Monday across the Pikes Peak region",
-      "dek": "Gusts to 55 mph and humidity as low as 12% mean any fire that starts can spread fast. Here is what the warning covers and what to do about it.",
-      "writer": "Kate Sullivan",
-      "date": "December 20, 2026",
-      "read": 4,
-      "image": "/assets/news/news-redflag.jpg",
-      "tags": [
-        "red flag warning",
-        "fire weather",
-        "national weather service",
-        "el paso county",
-        "fremont county",
-        "pueblo county",
-        "huerfano county",
-        "las animas county"
-      ],
-      "body": [
-        "The National Weather Service has issued a Red Flag Warning for parts of the Pikes Peak region from 9 a.m. to 6 p.m. Monday, and the conditions behind it are about as flammable as Colorado grass gets in December.",
-        "Forecasters expect wind gusts up to 55 mph paired with relative humidity dropping as low as 12 percent. When those two meet dry fuels, the math is simple: any fire that starts will spread rapidly and will be difficult to control until the wind lies down.",
-        "The warning covers southern El Paso County, Fremont County, Pueblo County, Huerfano County and western Las Animas County. That stretch includes communities from the Fountain Valley south through Pueblo and west toward the Arkansas Valley.",
-        "What does a Red Flag Warning actually ask of you? In short: do not give a fire a chance to start. That means no outdoor burning of any kind, no campfires, no burning of yard waste or ditch trash, and no fireworks, which are illegal anyway but worth repeating on a day like this.",
-        "Everyday activity matters more than most people realize. A trailer chain dragging and throwing sparks, a hot exhaust pipe parked over dry grass, or a cigarette tossed from a car window can all start a grass fire in seconds in conditions like Monday's. If you are towing or driving through grassy country, check your equipment and use your ashtray.",
-        "Around the house and property, the checklist is quick. Move vehicles and equipment off dry vegetation. Secure or roll up tarps, flags and anything else the wind can tear loose. Keep a garden hose connected and reachable, and make sure you know how to shut off gas and electricity if a fire gets close.",
-        "If you see smoke and you are not sure where it is coming from, call 911 first. Fire agencies would rather roll on a false alarm than lose twenty minutes to a late report. For non-life-threatening questions or help coordinating a response, our dispatch line at (719) 425-5297 is staffed around the clock.",
-        "The AxxPOC dispatch center will be watching conditions through the warning window, and any change to the fire weather picture will show up first on our alerts page. Stay aware Monday, and keep anything that can burn far away from anything that burns hot."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "high-wind-warning-front-range",
-      "category": "weather",
-      "counties": [
-        "El Paso",
-        "Pueblo"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Damaging winds up to 60 mph take aim at El Paso and Pueblo counties Monday",
-      "dek": "The High Wind Warning runs 10 a.m. to 7 p.m. Power outages, downed trees and hazardous driving are all on the table.",
-      "writer": "Kate Sullivan",
-      "date": "December 20, 2026",
-      "read": 4,
-      "image": "/assets/news/news-highwind.jpg",
-      "tags": [
-        "high wind warning",
-        "wind",
-        "power outage",
-        "el paso county",
-        "pueblo county",
-        "i-25"
-      ],
-      "body": [
-        "A High Wind Warning is in effect for El Paso and Pueblo counties from 10 a.m. to 7 p.m. Monday, and forecasters are calling for gusts near 60 mph at the strongest spots along the Front Range.",
-        "Wind at that strength is more than a nuisance. Trees come down, power lines slap together and fail, semi trucks get shoved across lanes, and unsecured items around the yard turn into projectiles. The weather service flags power outages, downed trees and hazardous driving as the main threats in this warning.",
-        "The timing matters. The worst winds build through late morning and hold through the afternoon commute, which means the drive home Monday will be the hardest part of the day. High-profile vehicles, including box trucks, campers and anything towing a trailer, will feel crosswinds hard, especially on open stretches of I-25 and east-west roads out on the plains.",
-        "Before the wind arrives, do a ten-minute walk around your property. Bring in trash cans, patio furniture, planters and anything else light enough to tumble. If you have a trampoline, anchor it or lay it flat; every windstorm produces a handful of trampoline-in-the-neighbor's-yard stories. Close and latch garage doors, which act like sails when the gusts hit.",
-        "If the power goes out, keep refrigerator and freezer doors closed and use flashlights rather than candles. Never run a generator indoors, in a garage or near a window, and keep space heaters three feet away from anything flammable. Report outages and downed lines to your utility, and never approach a line that is down, even if it looks dead.",
-        "On the road, two hands on the wheel and a lighter right foot go a long way. Watch for debris in the roadway, give trucks extra room, and if the wind is shoving your vehicle around at highway speed, slow down rather than white-knuckling through it.",
-        "Our dispatch line at (719) 425-5297 stays staffed through the storm for non-life-threatening needs: a downed branch blocking a driveway, a stranded driver who needs a hand, or damage you are not sure how to handle. For life-threatening emergencies, always call 911.",
-        "We will keep the alerts page updated through Monday evening as the wind builds and eases."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "mountain-windstorm-teller",
-      "category": "weather",
-      "counties": [
-        "Teller"
-      ],
-      "station": [
-        "vanguard"
-      ],
-      "title": "Mountain windstorm: Teller County and Pikes Peak under high wind warning until midnight",
-      "dek": "Damaging winds tear through the mountains Monday, from the Rampart Range to the summit roads. Travel turns dangerous and power outages are likely.",
-      "writer": "Kate Sullivan",
-      "date": "December 20, 2026",
-      "read": 4,
-      "image": "/assets/news/news-mountain.jpg",
-      "tags": [
-        "high wind warning",
-        "teller county",
-        "pikes peak",
-        "rampart range",
-        "mountains",
-        "power outage"
-      ],
-      "body": [
-        "While the wind ramps up on the plains, it does something far worse in the mountains. A High Wind Warning covers Teller County, the Pikes Peak massif, the Rampart Range and portions of the southern Colorado mountains from 5 a.m. Monday straight through to midnight.",
-        "That is a nineteen-hour window of damaging winds, and it is exactly the kind of storm that closes mountain roads, snaps power feeds into isolated neighborhoods and leaves communities from Woodland Park to Cripple Creek and Divide without electricity for hours.",
-        "If your Monday takes you over Ute Pass, up the Frontage roads or anywhere on the Rampart Range corridor, plan around it. Motorhomes, campers, trailers and high-profile vehicles should stay off exposed mountain routes while the warning holds, and everyone else should expect debris, gusts that grab the wheel, and sudden reduced visibility when the wind picks up dust and snow off the ridgelines.",
-        "At home, the same rules as the plains apply but with sharper stakes: anything left loose becomes airborne faster in terrain funnels, so secure items the evening before, and keep phones and backup batteries charged before the wind knocks power out.",
-        "If a power line comes down near your property, stay far away and call your utility. Do not try to move a line with anything, including a pole or a vehicle. If a tree limb drops onto a house or vehicle, get people clear first and then call for help.",
-        "Our dispatch center stays staffed through the night for non-life-threatening needs across the mountain communities. For anything that threatens life or property, call 911 first.",
-        "The warning runs until midnight Monday night, so give the evening drive the same respect as the morning one."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "fire-weather-watch-douglas-elbert",
-      "category": "weather",
-      "counties": [
-        "Douglas",
-        "Elbert"
-      ],
-      "station": [
-        "vanguard"
-      ],
-      "title": "Fire weather watch issued for Douglas and Elbert counties",
-      "dek": "Low humidity and strong winds Monday could let fires take off quickly in the southern metro fringes. Here is the difference between a watch and a warning.",
-      "writer": "Kate Sullivan",
-      "date": "December 20, 2026",
-      "read": 3,
-      "image": "/assets/news/news-firewatch.jpg",
-      "tags": [
-        "fire weather watch",
-        "douglas county",
-        "elbert county",
-        "fire danger"
-      ],
-      "body": [
-        "Portions of Douglas and Elbert counties are under a Fire Weather Watch for Monday morning through the afternoon, as low humidity and strong winds set the stage for fires to develop and spread rapidly.",
-        "A watch means conditions are favorable for fire weather; a warning means they are happening. Watches often get upgraded, so residents between Castle Rock and the Elbert County line should treat Monday as a fire-danger day even before any upgrade lands.",
-        "The same precautions apply: no outdoor burning, careful with equipment that throws sparks, and keep anything flammable away from heat sources. If you live on acreage, a little daylight Sunday evening spent clearing debris from around structures is worth more than any forecast.",
-        "When a fire does start in this kind of air, it moves fast and headwinds will not save you. Know two ways out of your neighborhood and keep vehicles fueled and backed in.",
-        "We will update this page and our alerts feed if the watch is upgraded to a warning."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "hwy-115-fatal-crash-investigation",
-      "category": "traffic",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard"
-      ],
-      "title": "Fatal crash under investigation on Highway 115 south of Colorado Springs",
-      "dek": "The collision in the Cheyenne Mountain area claimed a life and remains under investigation. What we know so far.",
-      "writer": "Dan Booker",
-      "date": "December 18, 2026",
-      "read": 3,
-      "image": "/assets/news/news-police.jpg",
-      "tags": [
-        "fatal crash",
-        "highway 115",
-        "cheyenne mountain",
-        "colorado state patrol",
-        "investigation"
-      ],
-      "body": [
-        "A fatal crash on Highway 115 in the Cheyenne Mountain area of El Paso County is under investigation, according to information relayed through the AxxPOC dispatch watch.",
-        "The collision was reported December 18 in the corridor south of Colorado Springs. Authorities have not released the identity of the person who died, and details about the vehicles involved and the sequence of events have not been made public. As with any crash of this kind, investigators will reconstruct the scene before releasing findings.",
-        "Highway 115 is a fast, two-to-four lane corridor that carries commuter and through traffic between Colorado Springs and the Arkansas Valley, and its curves and crossings demand full attention in any season.",
-        "That stretch has seen serious crashes before, and the pattern in the aftermath is always the same: a few days of careful driving, then habits slide back. The AxxPOC watch continues to monitor El Paso County roads for incidents, and our dispatch line answers around the clock for drivers who need non-emergency help, from a tow to a welfare check on a stalled vehicle.",
-        "If you were in the area or witnessed anything that may help investigators, contact Colorado State Patrol. For life-threatening emergencies, always call 911 first."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "monday-morning-commute-winds",
-      "category": "traffic",
-      "counties": [
-        "El Paso",
-        "Teller",
-        "Douglas",
-        "Elbert",
-        "Pueblo",
-        "Fremont"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "High winds set to batter Monday's commute across the Front Range",
-      "dek": "Gusts to 60 mph arrive right on top of the morning drive. High-profile vehicles are the biggest risk, and blowing dust will cut visibility.",
-      "writer": "Dan Booker",
-      "date": "December 20, 2026",
-      "read": 3,
-      "image": "/assets/news/news-commute.jpg",
-      "tags": [
-        "commute",
-        "wind",
-        "high profile vehicles",
-        "i-25",
-        "us-24",
-        "road safety"
-      ],
-      "body": [
-        "Monday's morning commute is going to fight back. The wind arrives in force right on top of the drive window, with gusts building toward 60 mph in the warned counties and staying strong through the evening commute.",
-        "The most at-risk vehicles are the tall ones: box trucks, delivery vans, utility trailers, campers and anything else with a big side profile. Crosswinds on open stretches of I-25, US-24 and the plains highways will push these vehicles across lanes, and drivers unfamiliar with a loaded trailer are the ones who end up in the median.",
-        "Blowing dust is the quiet hazard. When strong winds sweep across dry December grass, visibility on east-west roads can drop from miles to car lengths in a gust, with no warning other than the sky turning brown ahead of you. If you drive into a dust wall, slow down, turn on headlights and pull fully off the roadway if you cannot see.",
-        "Give yourself an extra fifteen minutes Monday morning and check your route before you leave. Secure anything on a roof rack, close windows fully, and remember that a gust at a stoplight can shove an open car door hard enough to bend it.",
-        "AxxPOC dispatch stays on the road with you through the storm: if you end up stranded, stalled or stuck behind a hazard that needs attention, our line at (719) 425-5297 is answered 24/7. Emergencies always go to 911."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "holiday-lights-pikes-peak-region",
-      "category": "events",
-      "counties": [
-        "El Paso",
-        "Teller"
-      ],
-      "station": [
-        "vanguard"
-      ],
-      "title": "Where to catch holiday lights around the Pikes Peak region this week",
-      "dek": "From downtown glow-ups to neighborhood drive-through routes, the region is lit for the season. Here is how to see it without fighting traffic.",
-      "writer": "Sarah Jenkins",
-      "date": "December 20, 2026",
-      "read": 3,
-      "image": "/assets/news/news-holiday.jpg",
-      "tags": [
-        "holiday lights",
-        "christmas",
-        "events",
-        "colorado springs",
-        "manitou springs",
-        "old colorado city",
-        "family"
-      ],
-      "body": [
-        "The Pikes Peak region does not do anything halfway, and that includes holiday lights. With Christmas days away, the shopping districts and neighborhoods from Colorado Springs to Manitou Springs are glowing nightly, and there is still plenty of time to see them.",
-        "The easiest tour is the one you can walk. Old Colorado City's brick storefronts glow with string lights strung along the avenue, and the mix of shops, galleries and late-open restaurants makes it a natural evening stroll. Downtown Colorado Springs runs a similar play: lit trees, decorated storefronts and the kind of blocks where you park once and wander for an hour.",
-        "Manitou Springs turns the whole thing up a notch. The narrow streets, the lit lampposts and the mountain sitting behind town make for the most photogenic Christmas card in the region, and the walk from the eastern entrance through the downtown strips is short enough for even the smallest kids in the family.",
-        "If you would rather stay in the car, neighborhood light drives are their own tradition. Several subdivisions around the Springs go all-in every year, and a slow loop with the radio on costs nothing. Pick an area, go slow, and let the kids call the turns.",
-        "Two practical notes from the dispatch desk: the busiest light-viewing nights run the two or three evenings before Christmas, so go early in the evening rather than late, and keep an eye on parking, since the popular districts fill fast. And with Monday's windstorm on the schedule, give crews a day to re-hang anything the wind tears down before you make the trip.",
-        "Wherever you end up, if you spot a hazard, an obstruction or someone who needs help, our dispatch line at (719) 425-5297 is answered around the clock."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "package-theft-season-holiday-deliveries",
-      "category": "public-safety",
-      "counties": [
-        "El Paso",
-        "Teller",
-        "Elbert",
-        "Douglas",
-        "Pueblo",
-        "Otero",
-        "Fremont",
-        "Las Animas",
-        "Huerfano",
-        "Crowley",
-        "Bent"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Package theft season: how to keep holiday deliveries off porches and out of sight",
-      "dek": "December is prime time for porch pirates. These are the habits that actually cut your risk, from dispatchers who see the aftermath.",
-      "writer": "Marcus Reyes",
-      "date": "December 20, 2026",
-      "read": 3,
-      "image": "/assets/news/news-packages.jpg",
-      "tags": [
-        "package theft",
-        "porch pirates",
-        "holidays",
-        "home security",
-        "deliveries",
-        "crime prevention"
-      ],
-      "body": [
-        "Every December the same crime wave rolls through the region, and it does not need a crowbar: porch pirates follow delivery trucks and take packages off porches within minutes of a drop. Dispatchers across the Front Range hear about it all season, and the pattern is always the same, so the prevention list is worth an annual refresher.",
-        "First, shrink the window. Most thefts happen within minutes of delivery, so the goal is simple: do not let a package sit visible overnight. Track your deliveries, ask a neighbor to grab them, or have packages held for pickup at the shipper's counter or a locker. If you order at work, ship to work.",
-        "Second, manage what the street can see. A box with a brand name through the window is an invitation. Signs of nobody home, an overflowing mailbox and a pile of newspapers do the rest. Pause newspaper and mail delivery when you travel, and put lights on a timer so the house does not go dark.",
-        "Third, use your people. Neighborhood group chats work: a simple 'I am expecting a delivery today' heads-up means someone keeps an eye out, and most recovered packages on any street were rescued by a neighbor who saw someone acting off.",
-        "Fourth, if a theft happens anyway, report it. File a police report for the record, ask the shipper about a claim, and share what you saw with your neighbors so the next street does not get hit the same way. Check for cameras, including doorbell video from nearby homes, before the footage rolls off.",
-        "And one dispatcher's note for the season: if you see someone taking packages off a porch that is not theirs, do not confront them. Note the description, the vehicle and the direction of travel, and call 911. For everything else, AxxPOC dispatch answers around the clock at (719) 425-5297."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "windstorm-prep-checklist",
-      "category": "public-safety",
-      "counties": [
-        "El Paso",
-        "Teller",
-        "Elbert",
-        "Douglas",
-        "Pueblo",
-        "Fremont"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Windstorm prep: a ten-minute checklist for your home and family",
-      "dek": "Damaging winds arrive Monday. This is the short list that keeps your property, your car and your plans intact.",
-      "writer": "Marcus Reyes",
-      "date": "December 20, 2026",
-      "read": 3,
-      "image": "/assets/news/news-redflag.jpg",
-      "tags": [
-        "windstorm",
-        "preparedness",
-        "home safety",
-        "checklist",
-        "power outage"
-      ],
-      "body": [
-        "A windstorm is the rare emergency that gives you a full evening of warning, which makes the prep easy and the regret avoidable. With warnings covering most of the region Monday, here is the short version of the list our dispatchers would run if they had your address.",
-        "Outside, walk the yard. Trash cans, patio chairs, planters, garden tools, recycling bins and anything plastic or light goes inside the garage or strapped down. Close and latch the garage door. Take down or secure flags, banners, tarps and awnings. If you have a trampoline, flip or anchor it; unsecured trampolines are the region's unofficial windstorm weathervane.",
-        "Inside, think about power. Charge phones, laptops and battery banks tonight, and find your flashlights before you need them rather than by phone-light. Keep the refrigerator and freezer closed if power fails, and if anyone in the house relies on powered medical equipment, make a plan tonight, not during the outage.",
-        "For the car, fuel up or charge up Sunday night, park away from trees if you can, and clear the loose items out of the truck bed. On the road Monday, expect debris, watch for high-profile vehicles wrestling with crosswinds, and slow down when the gusts start steering.",
-        "Finally, know how to reach help. Life-threatening emergencies go to 911, always. For everything else, including downed limbs, blocked driveways, stranded drivers and damage you are not sure how to handle, AxxPOC dispatch answers around the clock at (719) 425-5297, and the alerts page carries every warning and update as conditions change.",
-        "Ten minutes Sunday night is cheap insurance. Do the walk, charge the batteries, and let Monday do its worst."
-      ],
-      "pub": "2026-12-21T07:22:11Z",
-      "upd": "2026-12-21T07:22:11Z"
-    },
-    {
-      "slug": "where-to-find-free-help-colorado-springs",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Need food, a warm coat or a place to sleep tonight? Start here",
-      "dek": "AxxPOC’s new Self-Help Center lists verified Colorado Springs help for food, shelter, clothing, mental health and more, each resource with its own page.",
-      "writer": "Sarah Jenkins",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-holiday.jpg",
-      "tags": [
-        "self help center",
-        "food pantry",
-        "shelter",
-        "211",
-        "colorado springs"
-      ],
-      "body": [
-        "Not every hard night ends with a tow truck. Sometimes the emergency is an empty refrigerator, a shutoff notice, or nowhere warm to sleep, and the hardest part is knowing who to call. That is why the AxxPOC newsroom put together a Self-Help Center: a directory of verified local organizations, each with its own page of contact details and what it actually provides.",
-        "For food, the directory covers the full chain: Care and Share (2605 Preamble Point, (719) 528-1247) supplies the region’s pantries, the Marian House (14 W Bijou St, (719) 475-7314) serves free hot meals daily with no questions asked, and Crossfire Ministries (3975 Academy Blvd, (719) 447-1806) runs a client-choice pantry where you shop the shelves yourself, no documents required.",
-        "For shelter, Springs Rescue Mission (5 W Las Vegas St, (719) 632-1822) takes people in 24 hours a day, and the Salvation Army’s Family Hope Center (709 S Sierra Madre St, (719) 578-9190) helps families with housing, clothing vouchers and rent and utility assistance. Families with children have dedicated options in Family Promise and Partners in Housing.",
-        "Mental health gets its own section, and the most important entry needs no address: call or text 988, free and confidential, any hour, or text HOME to 741741 if typing is easier. Diversus Health runs a 24-hour walk-in crisis center at 115 S Parkside Dr with no appointment needed, and NAMI Colorado Springs runs free peer support groups.",
-        "The single most useful entry might be the simplest: dial 2-1-1. Pikes Peak United Way’s community resource line answers around the clock and can route you to any of the above and dozens more, from utility assistance through Project COPE to senior rides through Silver Key.",
-        "The directory lives at axxpoc.com/self-help.html. Every listing was checked against the organization’s own information before it went up. If a number has changed, tell dispatch and we will fix it."
-      ],
-      "pub": "2026-12-21T10:12:00Z",
-      "upd": "2026-12-21T10:12:00Z"
-    },
-    {
-      "slug": "silver-key-senior-services",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Silver Key keeps Colorado Springs seniors driving-free and independent",
-      "dek": "Rides to the doctor, a pantry you shop yourself, hot meals and company: here is how the Elder Line at (719) 884-2300 connects older adults to all of it.",
-      "writer": "Naomi Kim",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-commute.jpg",
-      "tags": [
-        "self help center",
-        "seniors",
-        "silver key",
-        "rides",
-        "food pantry",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T11:03:00Z",
-      "upd": "2026-12-21T11:03:00Z",
-      "body": [
-        "An older neighbor who stops driving does not stop needing to get places, and in Colorado Springs the organization built for exactly that moment is Silver Key Senior Services. Its front door is a phone line it calls the Elder Line: (719) 884-2300, Monday through Friday, 8 a.m. to 5 p.m. A real person answers, takes down what is needed and routes it, no request treated as too small. The main office is at 1625 S. Murray Blvd, and family members can call on a parent's behalf.",
-        "Rides are the service most people call about. Silver Key drivers take older adults to medical appointments, grocery runs and errands door to door. Call at least 24 hours before the pickup you need to schedule a trip, and the same number signs up a new rider. It matters enough to the organization that its current appeal is to fund 500 more rides this month.",
-        "Food runs through two doors. The pantry at the main office is a dignified shopping experience: bring reusable bags from home, and if a ride to the pantry is the problem, the same phone line arranges transportation there and back. The pantry closes the first week of each month, but emergency food is available to all ages by calling, so no one is turned away hungry. For a sit-down meal with company, the Connections Cafe serves breakfast and lunch in a dining room built for conversation.",
-        "Staying connected is the quieter half of the mission. The activity centers run chair yoga on Wednesdays and Thursdays at 9 a.m., line dancing at the Tri-Lakes center on Tuesdays at 1:30 p.m., tech-support help and even guitar lessons by appointment at (719) 884-2300. Proceeds from Silver Key's two thrift stores fund the programs: the Colorado Springs shop at 1605 S. Murray Blvd is open Monday through Saturday, 9 a.m. to 4 p.m., and the Monument store at 586 W. Hwy. 105 opens at 10 a.m. the same days.",
-        "Caregivers get help too: Silver Key's resource navigation and caregiver support walks families through healthcare, benefits, free tax preparation and the everyday logistics of keeping someone independent. Silver Key's full listing, with contacts, is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against the organization's own site; if a number does not connect, check silverkey.org."
-      ]
-    },
-    {
-      "slug": "springs-rescue-mission-shelter",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Springs Rescue Mission keeps its doors open 24 hours a day, cold snap or not",
-      "dek": "No ID, no appointment, no turn-away at the door: the downtown shelter at 5 W Las Vegas Street takes people in around the clock, and the pets come too.",
-      "writer": "Owen Brooks",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-holiday.jpg",
-      "tags": [
-        "self help center",
-        "shelter",
-        "homelessness",
-        "cold weather",
-        "colorado springs",
-        "springs rescue mission"
-      ],
-      "pub": "2026-12-21T11:15:32Z",
-      "upd": "2026-12-21T11:15:32Z",
-      "body": [
-        "When the temperature drops on the Front Range, the most important address in downtown Colorado Springs is a simple one: 5 W Las Vegas Street. That is where Springs Rescue Mission runs a low-barrier shelter that never closes, 24 hours a day, seven days a week, 365 days a year. There are no requirements to get in, no breathalyzers and no background checks, according to the mission's own housing page; how long someone stays is decided by behavior, not by paperwork.",
-        "Same-day needs come first. Guests get a hot meal, a bed, a shower, laundry and clean clothing, and the campus will hold their mail. The mission's kitchen and day center stay busy on the coldest days, when staff say more people come through the doors and a one-night stay often turns into a first step toward the mission's recovery programs and housing help.",
-        "The mission plans for winter surges. Its regular sheltering capacity is about 450 men and women a night, and during severe cold snaps local coverage this year described preparations to shelter 600 or more, using bunks, mats and cots anywhere they fit. Staff recommend arriving between 4 and 6 p.m. for a nightly bed. One detail sets this shelter apart: guests' cats and dogs are cared for on site, because people would rather stay out in the cold than give up a pet for the night.",
-        "When cold turns dangerous, the city leans on the mission. Colorado Springs' homelessness response page lists Springs Rescue Mission and HopeCOS as the primary providers for the Pikes Peak Regional Office of Emergency Management's extreme cold weather sheltering plan, which activates for single-digit daytime highs or heavy overnight snow. During those events, Mountain Metro has provided free rides to area shelters, and the city asks people not to call for transportation until a shelter has opened.",
-        "If you or someone you know needs a bed tonight, call Springs Rescue Mission at (719) 632-1822 or walk up to 5 W Las Vegas Street, Colorado Springs, CO 80903. Details are at springsrescuemission.org. This article is part of the AxxPOC Self-Help Center series covering the free resources available around El Paso County."
-      ]
-    },
-    {
-      "slug": "tessa-domestic-violence-help",
-      "category": "public-safety",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "TESSA's Safeline answers around the clock for survivors in El Paso County",
-      "dek": "A 24/7 line at (719) 633-3819, a confidential safehouse, protection-order help and counseling: everything TESSA offers survivors is free.",
-      "writer": "Sarah Jenkins",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-police.jpg",
-      "tags": [
-        "self help center",
-        "domestic violence",
-        "tessa",
-        "safeline",
-        "protection order",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T11:40:00Z",
-      "upd": "2026-12-21T11:40:00Z",
-      "body": [
-        "If you are in immediate danger, call 911 first. Everything else in this story is about the door out that comes after: TESSA of Colorado Springs, which helps survivors of domestic and sexual violence, stalking and human trafficking in El Paso County, and does all of it free and confidentially. Its front line is the 24/7 Safeline at (719) 633-3819, answered day and night by advocates, and it takes texts as well as calls.",
-        "The Safeline is where every service starts. An advocate listens, talks through what is happening and helps you weigh your options, with no obligation attached to the call. If a safe place to stay is what is needed, the same advocate assesses safety and risk and, when it is the right fit, arranges placement in TESSA's confidential safehouse, which provides emergency shelter, food, case management and support. Pets are accommodated when possible through community partners, so leaving does not mean leaving an animal behind. People who prefer to talk in person can visit the main office at 435 Gold Pass Heights during business hours.",
-        "TESSA's legal advocates help survivors navigate protection orders, and the organization runs a legal program called Project LIFT: once a temporary protection order is granted, calling the Safeline checks whether you are eligible for its help. That paperwork is often the step that feels least survivable, and it is the one TESSA walks people through.",
-        "Healing gets its own track through Clinical Services, where staff therapists provide counseling for survivors; intake is set up the same way, through the Safeline or the main office. Children and teens have dedicated programs of their own, because a household in crisis does not only have adults in it.",
-        "TESSA's main office line is (719) 633-1462, and the office is open Monday through Thursday 7:30 a.m. to 4:30 p.m. and Friday 7:30 a.m. to noon; the Safeline never closes. Its full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against tessacs.org."
-      ]
-    },
-    {
-      "slug": "marian-house-free-meals",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "The Marian House has served free hot meals downtown every day since 1985",
-      "dek": "No ID, no questions, no charge: lunch runs 10:30 a.m. to 1 p.m. all seven days at 14 W Bijou Street, and the family dining room makes room for the kids.",
-      "writer": "Sarah Jenkins",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-mountain.jpg",
-      "tags": [
-        "self help center",
-        "food",
-        "soup kitchen",
-        "marian house",
-        "colorado springs",
-        "catholic charities"
-      ],
-      "pub": "2026-12-21T12:24:29Z",
-      "upd": "2026-12-21T12:24:29Z",
-      "body": [
-        "The oldest standing answer to hunger in downtown Colorado Springs turns 41 this year. The Marian House Kitchen, run by Catholic Charities of Central Colorado, has served free hot meals out of 14 W Bijou Street every day since 1985, and it has never asked anyone to prove they deserve the plate: anyone who walks in eats.",
-        "The hours are simple and steady. Lunch is served from 10:30 a.m. to 1 p.m., Monday through Sunday, every day of the year, according to Catholic Charities' own food services page. Meals are nutritionally balanced, because for many guests this is the only meal of the day, and they run to a full spread: an entree, soup most days, side dishes, green and fruit salads, bread, dessert, and coffee, water or milk when available.",
-        "Families get their own corner. The Marian House seats children with their parents in a family dining room with high chairs, toys and books, and kids can take home a snack pack after the meal. Foods high in vitamin D, like yogurt, milk and cheese, go to the family tables first.",
-        "The kitchen runs on neighbors. About 50 volunteers a day, from churches, companies, the military and elsewhere, prepare and serve the meals, and the wider Marian House and Hanifen Center campus on Bijou Street also houses emergency services with case management, access to medical partners and the Hanifen Employment Center for job training and mentoring. Donations can be dropped at the west side of the building, Monday through Saturday from 8 a.m.",
-        "If you need a meal today, walk in at 14 W Bijou St, Colorado Springs, CO 80903, or call the general information line at (719) 475-7314 to confirm today's service. Details are at ccharitiescc.org. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
-      ]
-    },
-    {
-      "slug": "diversus-walk-in-crisis",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "No appointment, no wrong hour: Diversus Health's Lighthouse walk-in crisis center",
-      "dek": "The walk-in crisis center at 115 S. Parkside Dr is open 24/7/365 to all ages, regardless of insurance or ability to pay. Here is how it works.",
-      "writer": "Naomi Kim",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-mountain.jpg",
-      "tags": [
-        "self help center",
-        "mental health",
-        "crisis",
-        "diversus health",
-        "988",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T12:55:00Z",
-      "upd": "2026-12-21T12:55:00Z",
-      "body": [
-        "A crisis does not keep business hours, and neither does Diversus Health's Lighthouse Walk-In Crisis Center at 115 S. Parkside Dr in Colorado Springs. The door is open 24 hours a day, 7 days a week, 365 days a year, with no appointment needed. The center serves all ages, regardless of insurance provider or ability to pay, and its staff is used to seeing veterans and military members, people without housing and anyone else who walks in needing help.",
-        "If you are in immediate danger, call 911. For anything else, walking in is enough: crisis counselors and trained peer specialists are on site, and the center also provides 24-hour acute care for mental wellness. If getting there is the hard part, call the office at (719) 572-6100; the same number handles questions, and the emergency crisis line at (844) 493-8255 answers around the clock.",
-        "The Lighthouse is one door into Diversus Health's wider system. For people who are not in crisis but have waited long enough already, Same Day Access finishes an initial intake and assessment in a single visit: call (719) 572-6100 or visit the Ruskin location at 220 Ruskin Dr, Monday through Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 3 p.m., and you are matched to care instead of sitting on a weeks-long waitlist.",
-        "Once you are in the system, Diversus provides ongoing therapy, psychiatric care and addiction treatment, with a sliding fee scale for the uninsured. Providers are licensed in Colorado, and the same Lighthouse building connects people from a bad night to a treatment plan.",
-        "Diversus also runs the crisis line Colorado lists at 988, so text or call 988 if typing or dialing from home is easier, or 741741 with the word HOME if text is your comfort zone. The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against diversushealth.org."
-      ]
-    },
-    {
-      "slug": "peak-vista-community-health",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Peak Vista treats patients with or without insurance, and the fee slides with income",
-      "dek": "The Pikes Peak region's community health center runs medical, dental and behavioral health clinics across Colorado Springs, with a nurse line answered around the clock.",
-      "writer": "Owen Brooks",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-commute.jpg",
-      "tags": [
-        "self help center",
-        "health care",
-        "peak vista",
-        "clinics",
-        "colorado springs",
-        "sliding fee"
-      ],
-      "pub": "2026-12-21T13:29:51Z",
-      "upd": "2026-12-21T13:29:51Z",
-      "body": [
-        "For families without health insurance in El Paso County, the front door to care is Peak Vista Community Health Centers, a nonprofit federally qualified health center serving the Pikes Peak region. The rule that matters most: everyone is treated, insured or not. Medicare and Medicaid are welcome, and patients without coverage pay through a sliding fee discount program tied to income.",
-        "The discount is not a promise buried in fine print. Peak Vista's own sliding scale page explains that patients whose income falls between 100 and 200 percent of the federal poverty level qualify for reduced fees, and applications go through the Enrollment Services Department, reachable at (719) 344-6889 or in person. Questions about an application go to the customer service center at (719) 632-5700.",
-        "The clinic list is broad. Peak Vista locations cover Colorado Springs and the surrounding area, including a downtown health center at 111 E Las Vegas Street and its Academy campus at 3205 N Academy Boulevard, Suite 130, and the services span primary medical care, dental and behavioral health for all ages. Its pediatric walk-in center takes children and young adults from birth through age 21 without an appointment, open Monday through Saturday, 8 a.m. to 8 p.m.",
-        "One resource many patients miss is the nurse line. Peak Vista's registered nurses answer (719) 632-5700 around the clock for non-urgent medical questions, which can save a late-night drive to an emergency room for something that can wait until morning. True emergencies still belong to 911 first.",
-        "To enroll or book an appointment, call (719) 632-5700 or visit peakvista.org. This article is part of the AxxPOC Self-Help Center series covering free and low-cost resources around El Paso County."
-      ]
-    },
-    {
-      "slug": "mt-carmel-veterans-center",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "One roof for everything after the uniform: Mt. Carmel Veterans Service Center",
-      "dek": "Behavioral health, jobs, benefits, housing, legal and GI Bill help under one roof at 530 Communication Circle, (719) 772-7000, for veterans and their families.",
-      "writer": "Owen Brooks",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-firewatch.jpg",
-      "tags": [
-        "self help center",
-        "veterans",
-        "mt carmel",
-        "employment",
-        "benefits",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T13:58:00Z",
-      "upd": "2026-12-21T13:58:00Z",
-      "body": [
-        "For a veteran, the hardest part of getting help has always been the shuffle: one office for counseling, another for a resume, a third for a benefits form. Mt. Carmel Veterans Service Center puts all of it under one roof at 530 Communication Circle in Colorado Springs, open Monday through Friday, 8 a.m. to 5 p.m., and reachable at (719) 772-7000. It serves veterans of all eras, service members, Guard and Reserve, and their families.",
-        "Walk in and staff route you to whatever fits. The list is long and practical: behavioral health counseling, employment and transition support, job placement and internships, benefits support, non-clinical case management and resource navigation, housing assistance, financial coaching and classes, legal assistance, and education help, including making sense of your GI Bill.",
-        "No VA enrollment is required to walk in. The center was designed to be the first door a veteran or military family knocks on, and staff connect you to community partners when the help you need lives somewhere else. That routing matters as much as the services themselves, because the difference between a list of programs and a person who knows which one applies to your week is the difference between help and a bookmark.",
-        "Mt. Carmel's reach goes beyond the Springs. It also runs offices in Pueblo at 1925 E Orman Avenue, Suite 148, (719) 309-4719, and in Trinidad at (719) 845-4872, so the same front door exists down the corridor.",
-        "Family members are covered too, not just the veteran, and events the center hosts often require no registration at all. The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against Mt. Carmel's own information."
-      ]
-    },
-    {
-      "slug": "pikes-peak-workforce-center-jobs",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Free help finding work in the Springs, and paid training for in-demand careers",
-      "dek": "The Pikes Peak Workforce Center on Garden of the Gods Road helps job seekers at no cost, and WIOA funding can cover the bill for career training.",
-      "writer": "Naomi Kim",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-firewatch.jpg",
-      "tags": [
-        "self help center",
-        "jobs",
-        "training",
-        "wioa",
-        "pikes peak workforce center",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T14:40:11Z",
-      "upd": "2026-12-21T14:40:11Z",
-      "body": [
-        "Job hunting costs nothing at the Pikes Peak Workforce Center, which serves El Paso and Teller counties from its main office at 1675 Garden of the Gods Road in Colorado Springs. The center is open Monday through Friday, 8 a.m. to 4:30 p.m., and a job seeker can walk in on a weekday, call (719) 667-3700 or start online with the interest form at ppwfc.org/jobseekers.",
-        "What the center covers reads like a career services office that normally charges: resume writing, interview preparation, career coaching, job fairs, and workshops that range from basic computer skills to LinkedIn and networking. Staff also answer basic questions about unemployment insurance and point people to the right state resources.",
-        "The training money is the part most people miss. Through the federal Workforce Innovation and Opportunity Act, eligible job seekers can get financial assistance to pay for training in in-demand careers. To find out what is available and whether you qualify, call the center at (719) 667-3700 or email PPWPrograms@elpasoco.com.",
-        "Younger job seekers get their own desk. Young Adult Services, for ages 16 through 24, is reachable directly at (719) 667-3860, and employers looking to post openings or tap the center's hiring pipeline can call (719) 667-3814. A smaller satellite office in Woodland Park, at 701 Gold Hill Place South, keeps Tuesday through Thursday hours from noon to 4 p.m.",
-        "Anyone entering the workforce, changing careers or returning after a gap can start the same day. The Pikes Peak Workforce Center is at 1675 Garden of the Gods Rd, Colorado Springs, CO 80907, online at ppwfc.org. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
-      ]
-    },
-    {
-      "slug": "care-and-share-food-bank",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "The warehouse behind every pantry table: how Care and Share feeds 29 counties",
-      "dek": "The regional food bank supplies hundreds of pantries across Southern Colorado. Here is how to find the one near you, and what the warehouse itself does.",
-      "writer": "Sarah Jenkins",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-holiday.jpg",
-      "tags": [
-        "self help center",
-        "food bank",
-        "care and share",
-        "food pantry",
-        "211",
-        "southern colorado"
-      ],
-      "pub": "2026-12-21T15:00:00Z",
-      "upd": "2026-12-21T15:00:00Z",
-      "body": [
-        "Behind almost every free pantry table in the Pikes Peak region stands the same warehouse: Care and Share Food Bank for Southern Colorado, the regional food bank at 2605 Preamble Point in Colorado Springs. It gathers donated and low-cost food from grocers, growers, community partners and federal programs, sorts it with staff and volunteers, and supplies a network of hundreds of partner agencies across 29 counties of Southern Colorado: the soup kitchens, pantries, emergency shelters and mobile distributions you will actually visit.",
-        "One thing to know before you drive there: the Colorado Springs distribution center does not hand out food to the public. It is the hub, not the pantry. To find the pantry, mobile market or meal program closest to you, use the Find Food tool at careandshare.org or dial 2-1-1, and call ahead, because pantry hours change.",
-        "The scale is bigger than people guess. Last year Care and Share distributed about 21 million pounds of food, and 366,236 people received food through its network of partners and programs. Partner pantries are free and generally ask for a zip code, not proof of income.",
-        "For families, the Send Hunger Packing program sends a bag of food home with kids each week through their school; 18,488 bags went out last year. Sunny Side Market, the food bank's neighborhood market, offers a new kind of pantry where free groceries are set out for a warm, dignified shopping experience, and mobile markets reach communities with limited access to grocery stores.",
-        "If you are in a position to give instead, the math the food bank publishes is blunt: $2 provides about 5 meals, and every donated dollar and hour of volunteer time moves food through the same network. The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against careandshare.org."
-      ]
-    },
-    {
-      "slug": "el-paso-county-benefits",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "SNAP, Medicaid and winter heating help all start at one county counter",
-      "dek": "El Paso County Human Services runs the assistance programs most households touch, and an application can go in online, by mail or at the lobby on Garden of the Gods Road.",
-      "writer": "Sarah Jenkins",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-commute.jpg",
-      "tags": [
-        "self help center",
-        "snap",
-        "medicaid",
-        "leap",
-        "benefits",
-        "el paso county"
-      ],
-      "pub": "2026-12-21T15:28:33Z",
-      "upd": "2026-12-21T15:28:33Z",
-      "body": [
-        "The counter most El Paso County households eventually stand at belongs to the county's Department of Human Services, at the Citizens Service Center on the first floor of 1675 West Garden of the Gods Road in Colorado Springs. Its assistance programs cover the basics when money runs short: SNAP food benefits, Health First Colorado (Medicaid), child care assistance through CCCAP, and the Low-income Energy Assistance Program, LEAP, which pays a portion of winter home heating bills.",
-        "Applying does not require a trip. Applications go in online through the state's Colorado PEAK portal at co.gov/PEAK, which also handles screening for medical, food, cash and early childhood programs, in person at the DHS lobby or other DHS sites, or by mail to El Paso County Department of Human Services, P.O. Box 2692, Colorado Springs, CO 80901. SNAP benefits land on an EBT card that works like a debit card at authorized grocery stores.",
-        "The phones are split by program. The county's general customer service line is (719) 636-0000, and Medicaid questions go to a dedicated Health First Colorado line at (719) 444-8200, open Monday through Friday, 8 a.m. to 5 p.m. County office phone lines run 7:30 a.m. to 4:30 p.m. on weekdays and close on county holidays.",
-        "One shortcut is worth knowing before any hold music: dial 2-1-1. Pikes Peak United Way's 2-1-1 line routes callers to the same county programs and to community partners, often faster than working through the county switchboard, and it is the quickest way to find emergency help with rent or utilities when a shutoff or eviction is imminent.",
-        "To start an application or check what a household qualifies for, visit humanservices.elpasoco.com, call (719) 636-0000 or use Colorado PEAK online. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
-      ]
-    },
-    {
-      "slug": "partners-in-housing-families",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "A year, not a night: Partners in Housing builds families a runway out of homelessness",
-      "dek": "One-year transitional housing plus case support for families with children at 21 S Wahsatch Ave. Who qualifies and how to apply by phone at (719) 473-8890.",
-      "writer": "Naomi Kim",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-mountain.jpg",
-      "tags": [
-        "self help center",
-        "homelessness",
-        "families",
-        "transitional housing",
-        "partners in housing",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T15:55:00Z",
-      "upd": "2026-12-21T15:55:00Z",
-      "body": [
-        "An emergency shelter gets a family through a night. Partners in Housing is built for what comes after: it provides one-year transitional housing and supportive services so homeless families with children can become self-sufficient, guiding them from housing insecurity to stability and self-reliance. Its intake home is the Colorado House & Resource Center at 21 S Wahsatch Ave downtown, with the main office at 455 Gold Pass Heights, and the front desk answers at (719) 473-8890.",
-        "Who qualifies is spelled out plainly: a family with children that is currently experiencing homelessness, is in imminent danger of becoming homeless, or is fleeing domestic violence. If that is your situation, the application is available to download and print on partnersinhousing.org; bring the completed application in, or call (719) 473-8890 for more information and to check the status of an application you already filed.",
-        "The model is a program, not just a bed. Over the year, supportive services work the practical problems that keep a family homeless: budgeting, employment, childcare, and the search for an apartment of their own at the end. The point of the twelve-month runway is that a family leaves with a lease in their own name and the habits and income to hold it.",
-        "For families who need a bed tonight rather than a program, the Self-Help Center lists the nearby alternatives: Springs Rescue Mission takes people in around the clock, and the Salvation Army's Family Hope Center works with families specifically.",
-        "Volunteers and donors keep the transitional homes running, and the organization accepts inquiries through office@partnersinhousing.org. The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against partnersinhousing.org."
-      ]
-    },
-    {
-      "slug": "salvation-army-family-hope-center",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "The Family Hope Center keeps families with kids under one roof, kids included",
-      "dek": "Shelter rooms for families with children, a food pantry, clothing vouchers and help with rent and utility bills, all from the Salvation Army campus on Sierra Madre Street.",
-      "writer": "Naomi Kim",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-packages.jpg",
-      "tags": [
-        "self help center",
-        "shelter",
-        "families",
-        "salvation army",
-        "rent assistance",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T16:37:10Z",
-      "upd": "2026-12-21T16:37:10Z",
-      "body": [
-        "When a family with children loses its housing in Colorado Springs, the door designed for exactly that situation belongs to The Salvation Army: the Family Hope Center at 709 S Sierra Madre Street. The center keeps families together under one roof, with rooms set aside for households that include at least one adult and one child under 18, and the city's homelessness response page counts roughly 30 family rooms and up to 80 beds across the campus.",
-        "The rhythm of the day matters if you are heading there. The city's guide lists intake generally beginning at 6 p.m., and the center typically closes to guests during daytime hours, from about 10 a.m. to 4 p.m., when day services elsewhere in town take over. Staff recommend calling ahead at (719) 578-9190, because the family rooms are usually full.",
-        "The center is more than beds. Families staying there get meals and case management aimed at the root causes of their crisis, and the wider Salvation Army campus runs a food pantry that also offers hygiene and infant items as available, plus clothing vouchers redeemable at Salvation Army family stores. Last year the organization provided more than 68,000 bed nights of shelter in El Paso County.",
-        "The same number answers the bill most families call about first. The center's staff handle emergency assistance with rent and utility bills when a shutoff or eviction notice has arrived, and during severe cold they can step in with motel vouchers for families with children when temperatures are forecast below 20 degrees and no other shelter option is open, according to the city's cold-weather plan.",
-        "Call (719) 578-9190 and describe the situation; staff will book you into the right program. The Family Hope Center is at 709 S Sierra Madre St, Colorado Springs, CO 80903, with details at coloradosprings.salvationarmy.org. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
-      ]
-    },
-    {
-      "slug": "nami-colorado-springs",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "Not a crisis line, a lifeline: NAMI Colorado Springs runs free peer support for you and your family",
-      "dek": "No-cost peer-led groups and classes for people living with mental health conditions and their loved ones. Office at 1615 S. Murray Blvd, (719) 473-8477.",
-      "writer": "Owen Brooks",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-mountain.jpg",
-      "tags": [
-        "self help center",
-        "mental health",
-        "support groups",
-        "nami",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T17:00:00Z",
-      "upd": "2026-12-21T17:00:00Z",
-      "body": [
-        "The hardest part of a mental health struggle is often the silence around it. NAMI Colorado Springs, the local affiliate of the National Alliance on Mental Illness serving the Pikes Peak region, exists to break that: no-cost peer support groups, education and connection for people living with a mental health condition and for the family and friends who love them.",
-        "Peer-led is the point. NAMI's teachers and facilitators have faced their own mental health challenges, personally or as family members, and come out stronger, so everyone in the room has actually lived the journey. Signature classes include Peer-to-Peer for people living with a condition and Family-to-Family for loved ones, and the free drop-in Family Support Group meets Thursdays from 7:00 to 8:30 PM at First United Methodist Church, 420 N. Nevada Ave, Room 204, with an arrive-15-minutes-early custom.",
-        "Everything happens at your own pace. The office at 1615 S. Murray Blvd runs weekdays 9:00 AM to 5:00 PM at (719) 473-8477 and info@namicos.org, while groups and classes tend to meet on nights and weekends, when work and family actually leave room. Register for a group at namicoloradosprings.org/register, or call the same number to ask which group or class fits your situation. NAMI's national helpline is 1-800-950-6264 (NAMI).",
-        "One thing to know plainly: NAMI is not a crisis line and does not provide treatment. If you or someone with you is in crisis right now, call or text 988, or use the In Crisis page on their website for the fastest local route to help.",
-        "The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against namicoloradosprings.org and nami.org."
-      ]
-    },
-    {
-      "slug": "988-crisis-lifeline",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "One number for the hardest hours: call or text 988, any hour, free and confidential",
-      "dek": "Colorado's mental health crisis line answers around the clock for suicidal thoughts, emotional distress and substance use crises, and it works for the person worried about someone else too.",
-      "writer": "Sarah Jenkins",
-      "date": "December 21, 2026",
-      "read": 4,
-      "image": "/assets/news/news-highwind.jpg",
-      "tags": [
-        "self help center",
-        "mental health",
-        "crisis",
-        "988",
-        "colorado springs"
-      ],
-      "pub": "2026-12-21T17:23:17Z",
-      "upd": "2026-12-21T17:23:17Z",
-      "body": [
-        "Not every crisis needs an ambulance, but every crisis deserves a trained voice on the line. That is the job of the 988 Suicide and Crisis Lifeline: call or text 988 from any phone, at any hour of any day, and a trained counselor answers. The call is free and confidential, and it is built for more than the worst moment, covering suicidal thoughts, overwhelming emotional distress and substance use crises.",
-        "The line works for the person worried about someone else, too. Callers can reach out on behalf of a friend, a teenager or a parent and get guidance on what to do next. Colorado runs its own behavioral health administration page for the service at bha.colorado.gov/988, and the national chat sits at 988lifeline.org, with a Colorado chat option at 988colorado.com.",
-        "There are two shortcuts worth memorizing. Veterans, service members and their families can press 1 at 988 or text 838255 to reach the Veterans Crisis Line. Pressing 2 connects to help in Spanish. And for people who would rather type, texting HOME to 741741 reaches the Crisis Text Line, a separate service that is also free and staffed 24/7.",
-        "When a crisis needs more than a phone call, Colorado's 988 network connects to walk-in locations throughout the state, and locally the Diversus Health walk-in center on North Union Boulevard takes people 24 hours a day. The rule the whole system starts with is simple: if someone is in immediate physical danger or has already harmed themselves, call 911 first.",
-        "Dial 988 or text 988, any day of the year. For the directory entry with all the numbers in one place, see the AxxPOC Self-Help Center, where this article is part of an ongoing series covering free resources around El Paso County."
-      ]
-    }
-  ],
-  "updated": "2026-12-21T17:23:17Z"
+  "dana": {
+   "name": "Dan Booker",
+   "beat": "traffic",
+   "title": "Day Transportation Reporter",
+   "bio": "Dan covers the roads: crashes, closures, commutes and construction from the I-25 corridor to the mountain passes.",
+   "img": "/assets/news/writer-dana.jpg",
+   "shift": "day"
+  },
+  "marcus": {
+   "name": "Marcus Reyes",
+   "beat": "public-safety",
+   "title": "Day Public Safety Correspondent",
+   "bio": "Marcus writes about staying safe: emergency prep, road safety and the everyday hazards that keep dispatch busy.",
+   "img": "/assets/news/writer-marcus.jpg",
+   "shift": "day"
+  },
+  "pete": {
+   "name": "Pete Sandoval",
+   "beat": "crime",
+   "title": "Day Senior Correspondent",
+   "bio": "Pete spent two decades in newsrooms before joining the AxxPOC newsroom, where he covers scams, investigations and court matters.",
+   "img": "/assets/news/writer-pete.jpg",
+   "shift": "day"
+  },
+  "sarah": {
+   "name": "Sarah Jenkins",
+   "beat": "events",
+   "title": "Day Community & Events Editor",
+   "bio": "Sarah keeps a running list of everything happening around the Springs and Pueblo, from festivals to food drives.",
+   "img": "/assets/news/writer-sarah.jpg",
+   "shift": "day"
+  },
+  "naomi": {
+   "name": "Naomi Kim",
+   "beat": "community",
+   "title": "Day Staff Writer",
+   "bio": "Naomi tells the stories behind the region: the people, the businesses and the practical know-how that makes life here work.",
+   "img": "/assets/news/writer-naomi.jpg",
+   "shift": "day"
+  },
+  "grant": {
+   "name": "Grant Mercer",
+   "title": "Night Meteorologist",
+   "beat": "weather",
+   "shift": "night",
+   "img": "/assets/news/writer-grant.jpg",
+   "bio": "Grant tracks Front Range weather for the night desk. Winter storms, wind events, and the freeze-thaw cycles that make Colorado roads tricky after dark."
+  },
+  "vic": {
+   "name": "Vic Torres",
+   "title": "Night Transportation Reporter",
+   "beat": "traffic",
+   "shift": "night",
+   "img": "/assets/news/writer-vic.jpg",
+   "bio": "Vic covers the roads overnight: crashes, closures, and construction on I-25 and the highways that keep the Pikes Peak region moving."
+  },
+  "rosa": {
+   "name": "Rosa Delgado",
+   "title": "Night Public Safety Correspondent",
+   "beat": "public-safety",
+   "shift": "night",
+   "img": "/assets/news/writer-rosa.jpg",
+   "bio": "Rosa covers public safety for the night desk: emergency response, severe weather prep, and the warnings that matter while most of the city sleeps."
+  },
+  "miles": {
+   "name": "Miles Harmon",
+   "title": "Night Senior Correspondent",
+   "beat": "crime",
+   "shift": "night",
+   "img": "/assets/news/writer-miles.jpg",
+   "bio": "Miles has covered courts and crime for two decades. He follows cases from first report to verdict and explains what they mean for the Pikes Peak region."
+  },
+  "ivy": {
+   "name": "Ivy Chen",
+   "title": "Night Community & Events Editor",
+   "beat": "events",
+   "shift": "night",
+   "img": "/assets/news/writer-ivy.jpg",
+   "bio": "Ivy hunts down the best of the Pikes Peak region after dark: night markets, late shows, and everything worth leaving the house for."
+  },
+  "owen": {
+   "name": "Owen Brooks",
+   "title": "Night Staff Writer",
+   "beat": "community",
+   "shift": "night",
+   "img": "/assets/news/writer-owen.jpg",
+   "bio": "Owen tells the stories of the people and neighborhoods of the Pikes Peak region, from community milestones to the small businesses that give the area its character."
+  }
+ },
+ "articles": [
+  {
+   "slug": "power-outage-cheyenne-cresta",
+   "category": "public-safety",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Power outage on Cheyenne Blvd and Cresta Rd: treat dark signals as 4-way stops",
+   "dek": "Power is out along Cheyenne Boulevard, Cresta Road and southwest of that area, according to a report to AxxPOC dispatch Monday morning. Here is what drivers need to know at dark signals.",
+   "writer": "Marcus Reyes",
+   "date": "December 21, 2026",
+   "read": 3,
+   "image": "/assets/news/news-highwind.jpg",
+   "tags": [
+    "power outage",
+    "traffic signals",
+    "cheyenne boulevard",
+    "cresta road",
+    "colorado springs",
+    "southwest colorado springs",
+    "4-way stop"
+   ],
+   "body": [
+    "A power outage is affecting the area around Cheyenne Boulevard and Cresta Road and southwest of that stretch, according to a report that came in to AxxPOC dispatch Monday morning around 10:30.",
+    "The practical danger with any outage is what it does to traffic signals. When a signal goes dark, the intersection is not a free-for-all and it is not a green light: Colorado law treats a signalized intersection with dark signals as an all-way stop. Come to a complete stop, yield to vehicles that arrived before you, then proceed when it is clear.",
+    "Drivers should also expect slower going through the affected area, watch for crews working near the roadway, and never touch or drive over a downed power line. If you see a line on the ground, stay far away and call the utility.",
+    "If you are in the outage area and your power is out, keep the refrigerator and freezer closed, use flashlights instead of candles, and check on neighbors who may need help, especially anyone who uses powered medical equipment.",
+    "AxxPOC will update this story and the alerts page as crews work to restore power."
+   ]
+  },
+  {
+   "slug": "red-flag-warning-monday",
+   "category": "weather",
+   "counties": [
+    "El Paso",
+    "Fremont",
+    "Pueblo",
+    "Huerfano",
+    "Las Animas"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Red Flag Warning: extreme fire danger Monday across the Pikes Peak region",
+   "dek": "Gusts to 55 mph and humidity as low as 12% mean any fire that starts can spread fast. Here is what the warning covers and what to do about it.",
+   "writer": "Kate Sullivan",
+   "date": "December 20, 2026",
+   "read": 4,
+   "image": "/assets/news/news-redflag.jpg",
+   "tags": [
+    "red flag warning",
+    "fire weather",
+    "national weather service",
+    "el paso county",
+    "fremont county",
+    "pueblo county",
+    "huerfano county",
+    "las animas county"
+   ],
+   "body": [
+    "The National Weather Service has issued a Red Flag Warning for parts of the Pikes Peak region from 9 a.m. to 6 p.m. Monday, and the conditions behind it are about as flammable as Colorado grass gets in December.",
+    "Forecasters expect wind gusts up to 55 mph paired with relative humidity dropping as low as 12 percent. When those two meet dry fuels, the math is simple: any fire that starts will spread rapidly and will be difficult to control until the wind lies down.",
+    "The warning covers southern El Paso County, Fremont County, Pueblo County, Huerfano County and western Las Animas County. That stretch includes communities from the Fountain Valley south through Pueblo and west toward the Arkansas Valley.",
+    "What does a Red Flag Warning actually ask of you? In short: do not give a fire a chance to start. That means no outdoor burning of any kind, no campfires, no burning of yard waste or ditch trash, and no fireworks, which are illegal anyway but worth repeating on a day like this.",
+    "Everyday activity matters more than most people realize. A trailer chain dragging and throwing sparks, a hot exhaust pipe parked over dry grass, or a cigarette tossed from a car window can all start a grass fire in seconds in conditions like Monday's. If you are towing or driving through grassy country, check your equipment and use your ashtray.",
+    "Around the house and property, the checklist is quick. Move vehicles and equipment off dry vegetation. Secure or roll up tarps, flags and anything else the wind can tear loose. Keep a garden hose connected and reachable, and make sure you know how to shut off gas and electricity if a fire gets close.",
+    "If you see smoke and you are not sure where it is coming from, call 911 first. Fire agencies would rather roll on a false alarm than lose twenty minutes to a late report. For non-life-threatening questions or help coordinating a response, our dispatch line at (719) 425-5297 is staffed around the clock.",
+    "The AxxPOC dispatch center will be watching conditions through the warning window, and any change to the fire weather picture will show up first on our alerts page. Stay aware Monday, and keep anything that can burn far away from anything that burns hot."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "high-wind-warning-front-range",
+   "category": "weather",
+   "counties": [
+    "El Paso",
+    "Pueblo"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Damaging winds up to 60 mph take aim at El Paso and Pueblo counties Monday",
+   "dek": "The High Wind Warning runs 10 a.m. to 7 p.m. Power outages, downed trees and hazardous driving are all on the table.",
+   "writer": "Kate Sullivan",
+   "date": "December 20, 2026",
+   "read": 4,
+   "image": "/assets/news/news-highwind.jpg",
+   "tags": [
+    "high wind warning",
+    "wind",
+    "power outage",
+    "el paso county",
+    "pueblo county",
+    "i-25"
+   ],
+   "body": [
+    "A High Wind Warning is in effect for El Paso and Pueblo counties from 10 a.m. to 7 p.m. Monday, and forecasters are calling for gusts near 60 mph at the strongest spots along the Front Range.",
+    "Wind at that strength is more than a nuisance. Trees come down, power lines slap together and fail, semi trucks get shoved across lanes, and unsecured items around the yard turn into projectiles. The weather service flags power outages, downed trees and hazardous driving as the main threats in this warning.",
+    "The timing matters. The worst winds build through late morning and hold through the afternoon commute, which means the drive home Monday will be the hardest part of the day. High-profile vehicles, including box trucks, campers and anything towing a trailer, will feel crosswinds hard, especially on open stretches of I-25 and east-west roads out on the plains.",
+    "Before the wind arrives, do a ten-minute walk around your property. Bring in trash cans, patio furniture, planters and anything else light enough to tumble. If you have a trampoline, anchor it or lay it flat; every windstorm produces a handful of trampoline-in-the-neighbor's-yard stories. Close and latch garage doors, which act like sails when the gusts hit.",
+    "If the power goes out, keep refrigerator and freezer doors closed and use flashlights rather than candles. Never run a generator indoors, in a garage or near a window, and keep space heaters three feet away from anything flammable. Report outages and downed lines to your utility, and never approach a line that is down, even if it looks dead.",
+    "On the road, two hands on the wheel and a lighter right foot go a long way. Watch for debris in the roadway, give trucks extra room, and if the wind is shoving your vehicle around at highway speed, slow down rather than white-knuckling through it.",
+    "Our dispatch line at (719) 425-5297 stays staffed through the storm for non-life-threatening needs: a downed branch blocking a driveway, a stranded driver who needs a hand, or damage you are not sure how to handle. For life-threatening emergencies, always call 911.",
+    "We will keep the alerts page updated through Monday evening as the wind builds and eases."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "mountain-windstorm-teller",
+   "category": "weather",
+   "counties": [
+    "Teller"
+   ],
+   "station": [
+    "vanguard"
+   ],
+   "title": "Mountain windstorm: Teller County and Pikes Peak under high wind warning until midnight",
+   "dek": "Damaging winds tear through the mountains Monday, from the Rampart Range to the summit roads. Travel turns dangerous and power outages are likely.",
+   "writer": "Kate Sullivan",
+   "date": "December 20, 2026",
+   "read": 4,
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "high wind warning",
+    "teller county",
+    "pikes peak",
+    "rampart range",
+    "mountains",
+    "power outage"
+   ],
+   "body": [
+    "While the wind ramps up on the plains, it does something far worse in the mountains. A High Wind Warning covers Teller County, the Pikes Peak massif, the Rampart Range and portions of the southern Colorado mountains from 5 a.m. Monday straight through to midnight.",
+    "That is a nineteen-hour window of damaging winds, and it is exactly the kind of storm that closes mountain roads, snaps power feeds into isolated neighborhoods and leaves communities from Woodland Park to Cripple Creek and Divide without electricity for hours.",
+    "If your Monday takes you over Ute Pass, up the Frontage roads or anywhere on the Rampart Range corridor, plan around it. Motorhomes, campers, trailers and high-profile vehicles should stay off exposed mountain routes while the warning holds, and everyone else should expect debris, gusts that grab the wheel, and sudden reduced visibility when the wind picks up dust and snow off the ridgelines.",
+    "At home, the same rules as the plains apply but with sharper stakes: anything left loose becomes airborne faster in terrain funnels, so secure items the evening before, and keep phones and backup batteries charged before the wind knocks power out.",
+    "If a power line comes down near your property, stay far away and call your utility. Do not try to move a line with anything, including a pole or a vehicle. If a tree limb drops onto a house or vehicle, get people clear first and then call for help.",
+    "Our dispatch center stays staffed through the night for non-life-threatening needs across the mountain communities. For anything that threatens life or property, call 911 first.",
+    "The warning runs until midnight Monday night, so give the evening drive the same respect as the morning one."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "fire-weather-watch-douglas-elbert",
+   "category": "weather",
+   "counties": [
+    "Douglas",
+    "Elbert"
+   ],
+   "station": [
+    "vanguard"
+   ],
+   "title": "Fire weather watch issued for Douglas and Elbert counties",
+   "dek": "Low humidity and strong winds Monday could let fires take off quickly in the southern metro fringes. Here is the difference between a watch and a warning.",
+   "writer": "Kate Sullivan",
+   "date": "December 20, 2026",
+   "read": 3,
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "fire weather watch",
+    "douglas county",
+    "elbert county",
+    "fire danger"
+   ],
+   "body": [
+    "Portions of Douglas and Elbert counties are under a Fire Weather Watch for Monday morning through the afternoon, as low humidity and strong winds set the stage for fires to develop and spread rapidly.",
+    "A watch means conditions are favorable for fire weather; a warning means they are happening. Watches often get upgraded, so residents between Castle Rock and the Elbert County line should treat Monday as a fire-danger day even before any upgrade lands.",
+    "The same precautions apply: no outdoor burning, careful with equipment that throws sparks, and keep anything flammable away from heat sources. If you live on acreage, a little daylight Sunday evening spent clearing debris from around structures is worth more than any forecast.",
+    "When a fire does start in this kind of air, it moves fast and headwinds will not save you. Know two ways out of your neighborhood and keep vehicles fueled and backed in.",
+    "We will update this page and our alerts feed if the watch is upgraded to a warning."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "hwy-115-fatal-crash-investigation",
+   "category": "traffic",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard"
+   ],
+   "title": "Fatal crash under investigation on Highway 115 south of Colorado Springs",
+   "dek": "The collision in the Cheyenne Mountain area claimed a life and remains under investigation. What we know so far.",
+   "writer": "Dan Booker",
+   "date": "December 18, 2026",
+   "read": 3,
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "fatal crash",
+    "highway 115",
+    "cheyenne mountain",
+    "colorado state patrol",
+    "investigation"
+   ],
+   "body": [
+    "A fatal crash on Highway 115 in the Cheyenne Mountain area of El Paso County is under investigation, according to information relayed through the AxxPOC dispatch watch.",
+    "The collision was reported December 18 in the corridor south of Colorado Springs. Authorities have not released the identity of the person who died, and details about the vehicles involved and the sequence of events have not been made public. As with any crash of this kind, investigators will reconstruct the scene before releasing findings.",
+    "Highway 115 is a fast, two-to-four lane corridor that carries commuter and through traffic between Colorado Springs and the Arkansas Valley, and its curves and crossings demand full attention in any season.",
+    "That stretch has seen serious crashes before, and the pattern in the aftermath is always the same: a few days of careful driving, then habits slide back. The AxxPOC watch continues to monitor El Paso County roads for incidents, and our dispatch line answers around the clock for drivers who need non-emergency help, from a tow to a welfare check on a stalled vehicle.",
+    "If you were in the area or witnessed anything that may help investigators, contact Colorado State Patrol. For life-threatening emergencies, always call 911 first."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "monday-morning-commute-winds",
+   "category": "traffic",
+   "counties": [
+    "El Paso",
+    "Teller",
+    "Douglas",
+    "Elbert",
+    "Pueblo",
+    "Fremont"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "High winds set to batter Monday's commute across the Front Range",
+   "dek": "Gusts to 60 mph arrive right on top of the morning drive. High-profile vehicles are the biggest risk, and blowing dust will cut visibility.",
+   "writer": "Dan Booker",
+   "date": "December 20, 2026",
+   "read": 3,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "commute",
+    "wind",
+    "high profile vehicles",
+    "i-25",
+    "us-24",
+    "road safety"
+   ],
+   "body": [
+    "Monday's morning commute is going to fight back. The wind arrives in force right on top of the drive window, with gusts building toward 60 mph in the warned counties and staying strong through the evening commute.",
+    "The most at-risk vehicles are the tall ones: box trucks, delivery vans, utility trailers, campers and anything else with a big side profile. Crosswinds on open stretches of I-25, US-24 and the plains highways will push these vehicles across lanes, and drivers unfamiliar with a loaded trailer are the ones who end up in the median.",
+    "Blowing dust is the quiet hazard. When strong winds sweep across dry December grass, visibility on east-west roads can drop from miles to car lengths in a gust, with no warning other than the sky turning brown ahead of you. If you drive into a dust wall, slow down, turn on headlights and pull fully off the roadway if you cannot see.",
+    "Give yourself an extra fifteen minutes Monday morning and check your route before you leave. Secure anything on a roof rack, close windows fully, and remember that a gust at a stoplight can shove an open car door hard enough to bend it.",
+    "AxxPOC dispatch stays on the road with you through the storm: if you end up stranded, stalled or stuck behind a hazard that needs attention, our line at (719) 425-5297 is answered 24/7. Emergencies always go to 911."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "holiday-lights-pikes-peak-region",
+   "category": "events",
+   "counties": [
+    "El Paso",
+    "Teller"
+   ],
+   "station": [
+    "vanguard"
+   ],
+   "title": "Where to catch holiday lights around the Pikes Peak region this week",
+   "dek": "From downtown glow-ups to neighborhood drive-through routes, the region is lit for the season. Here is how to see it without fighting traffic.",
+   "writer": "Sarah Jenkins",
+   "date": "December 20, 2026",
+   "read": 3,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "holiday lights",
+    "christmas",
+    "events",
+    "colorado springs",
+    "manitou springs",
+    "old colorado city",
+    "family"
+   ],
+   "body": [
+    "The Pikes Peak region does not do anything halfway, and that includes holiday lights. With Christmas days away, the shopping districts and neighborhoods from Colorado Springs to Manitou Springs are glowing nightly, and there is still plenty of time to see them.",
+    "The easiest tour is the one you can walk. Old Colorado City's brick storefronts glow with string lights strung along the avenue, and the mix of shops, galleries and late-open restaurants makes it a natural evening stroll. Downtown Colorado Springs runs a similar play: lit trees, decorated storefronts and the kind of blocks where you park once and wander for an hour.",
+    "Manitou Springs turns the whole thing up a notch. The narrow streets, the lit lampposts and the mountain sitting behind town make for the most photogenic Christmas card in the region, and the walk from the eastern entrance through the downtown strips is short enough for even the smallest kids in the family.",
+    "If you would rather stay in the car, neighborhood light drives are their own tradition. Several subdivisions around the Springs go all-in every year, and a slow loop with the radio on costs nothing. Pick an area, go slow, and let the kids call the turns.",
+    "Two practical notes from the dispatch desk: the busiest light-viewing nights run the two or three evenings before Christmas, so go early in the evening rather than late, and keep an eye on parking, since the popular districts fill fast. And with Monday's windstorm on the schedule, give crews a day to re-hang anything the wind tears down before you make the trip.",
+    "Wherever you end up, if you spot a hazard, an obstruction or someone who needs help, our dispatch line at (719) 425-5297 is answered around the clock."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "package-theft-season-holiday-deliveries",
+   "category": "public-safety",
+   "counties": [
+    "El Paso",
+    "Teller",
+    "Elbert",
+    "Douglas",
+    "Pueblo",
+    "Otero",
+    "Fremont",
+    "Las Animas",
+    "Huerfano",
+    "Crowley",
+    "Bent"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Package theft season: how to keep holiday deliveries off porches and out of sight",
+   "dek": "December is prime time for porch pirates. These are the habits that actually cut your risk, from dispatchers who see the aftermath.",
+   "writer": "Marcus Reyes",
+   "date": "December 20, 2026",
+   "read": 3,
+   "image": "/assets/news/news-packages.jpg",
+   "tags": [
+    "package theft",
+    "porch pirates",
+    "holidays",
+    "home security",
+    "deliveries",
+    "crime prevention"
+   ],
+   "body": [
+    "Every December the same crime wave rolls through the region, and it does not need a crowbar: porch pirates follow delivery trucks and take packages off porches within minutes of a drop. Dispatchers across the Front Range hear about it all season, and the pattern is always the same, so the prevention list is worth an annual refresher.",
+    "First, shrink the window. Most thefts happen within minutes of delivery, so the goal is simple: do not let a package sit visible overnight. Track your deliveries, ask a neighbor to grab them, or have packages held for pickup at the shipper's counter or a locker. If you order at work, ship to work.",
+    "Second, manage what the street can see. A box with a brand name through the window is an invitation. Signs of nobody home, an overflowing mailbox and a pile of newspapers do the rest. Pause newspaper and mail delivery when you travel, and put lights on a timer so the house does not go dark.",
+    "Third, use your people. Neighborhood group chats work: a simple 'I am expecting a delivery today' heads-up means someone keeps an eye out, and most recovered packages on any street were rescued by a neighbor who saw someone acting off.",
+    "Fourth, if a theft happens anyway, report it. File a police report for the record, ask the shipper about a claim, and share what you saw with your neighbors so the next street does not get hit the same way. Check for cameras, including doorbell video from nearby homes, before the footage rolls off.",
+    "And one dispatcher's note for the season: if you see someone taking packages off a porch that is not theirs, do not confront them. Note the description, the vehicle and the direction of travel, and call 911. For everything else, AxxPOC dispatch answers around the clock at (719) 425-5297."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "windstorm-prep-checklist",
+   "category": "public-safety",
+   "counties": [
+    "El Paso",
+    "Teller",
+    "Elbert",
+    "Douglas",
+    "Pueblo",
+    "Fremont"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Windstorm prep: a ten-minute checklist for your home and family",
+   "dek": "Damaging winds arrive Monday. This is the short list that keeps your property, your car and your plans intact.",
+   "writer": "Marcus Reyes",
+   "date": "December 20, 2026",
+   "read": 3,
+   "image": "/assets/news/news-redflag.jpg",
+   "tags": [
+    "windstorm",
+    "preparedness",
+    "home safety",
+    "checklist",
+    "power outage"
+   ],
+   "body": [
+    "A windstorm is the rare emergency that gives you a full evening of warning, which makes the prep easy and the regret avoidable. With warnings covering most of the region Monday, here is the short version of the list our dispatchers would run if they had your address.",
+    "Outside, walk the yard. Trash cans, patio chairs, planters, garden tools, recycling bins and anything plastic or light goes inside the garage or strapped down. Close and latch the garage door. Take down or secure flags, banners, tarps and awnings. If you have a trampoline, flip or anchor it; unsecured trampolines are the region's unofficial windstorm weathervane.",
+    "Inside, think about power. Charge phones, laptops and battery banks tonight, and find your flashlights before you need them rather than by phone-light. Keep the refrigerator and freezer closed if power fails, and if anyone in the house relies on powered medical equipment, make a plan tonight, not during the outage.",
+    "For the car, fuel up or charge up Sunday night, park away from trees if you can, and clear the loose items out of the truck bed. On the road Monday, expect debris, watch for high-profile vehicles wrestling with crosswinds, and slow down when the gusts start steering.",
+    "Finally, know how to reach help. Life-threatening emergencies go to 911, always. For everything else, including downed limbs, blocked driveways, stranded drivers and damage you are not sure how to handle, AxxPOC dispatch answers around the clock at (719) 425-5297, and the alerts page carries every warning and update as conditions change.",
+    "Ten minutes Sunday night is cheap insurance. Do the walk, charge the batteries, and let Monday do its worst."
+   ],
+   "pub": "2026-12-21T07:22:11Z",
+   "upd": "2026-12-21T07:22:11Z"
+  },
+  {
+   "slug": "where-to-find-free-help-colorado-springs",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Need food, a warm coat or a place to sleep tonight? Start here",
+   "dek": "AxxPOC’s new Self-Help Center lists verified Colorado Springs help for food, shelter, clothing, mental health and more, each resource with its own page.",
+   "writer": "Sarah Jenkins",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "self help center",
+    "food pantry",
+    "shelter",
+    "211",
+    "colorado springs"
+   ],
+   "body": [
+    "Not every hard night ends with a tow truck. Sometimes the emergency is an empty refrigerator, a shutoff notice, or nowhere warm to sleep, and the hardest part is knowing who to call. That is why the AxxPOC newsroom put together a Self-Help Center: a directory of verified local organizations, each with its own page of contact details and what it actually provides.",
+    "For food, the directory covers the full chain: Care and Share (2605 Preamble Point, (719) 528-1247) supplies the region’s pantries, the Marian House (14 W Bijou St, (719) 475-7314) serves free hot meals daily with no questions asked, and Crossfire Ministries (3975 Academy Blvd, (719) 447-1806) runs a client-choice pantry where you shop the shelves yourself, no documents required.",
+    "For shelter, Springs Rescue Mission (5 W Las Vegas St, (719) 632-1822) takes people in 24 hours a day, and the Salvation Army’s Family Hope Center (709 S Sierra Madre St, (719) 578-9190) helps families with housing, clothing vouchers and rent and utility assistance. Families with children have dedicated options in Family Promise and Partners in Housing.",
+    "Mental health gets its own section, and the most important entry needs no address: call or text 988, free and confidential, any hour, or text HOME to 741741 if typing is easier. Diversus Health runs a 24-hour walk-in crisis center at 115 S Parkside Dr with no appointment needed, and NAMI Colorado Springs runs free peer support groups.",
+    "The single most useful entry might be the simplest: dial 2-1-1. Pikes Peak United Way’s community resource line answers around the clock and can route you to any of the above and dozens more, from utility assistance through Project COPE to senior rides through Silver Key.",
+    "The directory lives at axxpoc.com/self-help.html. Every listing was checked against the organization’s own information before it went up. If a number has changed, tell dispatch and we will fix it."
+   ],
+   "pub": "2026-12-21T10:12:00Z",
+   "upd": "2026-12-21T10:12:00Z"
+  },
+  {
+   "slug": "silver-key-senior-services",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Silver Key keeps Colorado Springs seniors driving-free and independent",
+   "dek": "Rides to the doctor, a pantry you shop yourself, hot meals and company: here is how the Elder Line at (719) 884-2300 connects older adults to all of it.",
+   "writer": "Naomi Kim",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "self help center",
+    "seniors",
+    "silver key",
+    "rides",
+    "food pantry",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T11:03:00Z",
+   "upd": "2026-12-21T11:03:00Z",
+   "body": [
+    "An older neighbor who stops driving does not stop needing to get places, and in Colorado Springs the organization built for exactly that moment is Silver Key Senior Services. Its front door is a phone line it calls the Elder Line: (719) 884-2300, Monday through Friday, 8 a.m. to 5 p.m. A real person answers, takes down what is needed and routes it, no request treated as too small. The main office is at 1625 S. Murray Blvd, and family members can call on a parent's behalf.",
+    "Rides are the service most people call about. Silver Key drivers take older adults to medical appointments, grocery runs and errands door to door. Call at least 24 hours before the pickup you need to schedule a trip, and the same number signs up a new rider. It matters enough to the organization that its current appeal is to fund 500 more rides this month.",
+    "Food runs through two doors. The pantry at the main office is a dignified shopping experience: bring reusable bags from home, and if a ride to the pantry is the problem, the same phone line arranges transportation there and back. The pantry closes the first week of each month, but emergency food is available to all ages by calling, so no one is turned away hungry. For a sit-down meal with company, the Connections Cafe serves breakfast and lunch in a dining room built for conversation.",
+    "Staying connected is the quieter half of the mission. The activity centers run chair yoga on Wednesdays and Thursdays at 9 a.m., line dancing at the Tri-Lakes center on Tuesdays at 1:30 p.m., tech-support help and even guitar lessons by appointment at (719) 884-2300. Proceeds from Silver Key's two thrift stores fund the programs: the Colorado Springs shop at 1605 S. Murray Blvd is open Monday through Saturday, 9 a.m. to 4 p.m., and the Monument store at 586 W. Hwy. 105 opens at 10 a.m. the same days.",
+    "Caregivers get help too: Silver Key's resource navigation and caregiver support walks families through healthcare, benefits, free tax preparation and the everyday logistics of keeping someone independent. Silver Key's full listing, with contacts, is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against the organization's own site; if a number does not connect, check silverkey.org."
+   ]
+  },
+  {
+   "slug": "springs-rescue-mission-shelter",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Springs Rescue Mission keeps its doors open 24 hours a day, cold snap or not",
+   "dek": "No ID, no appointment, no turn-away at the door: the downtown shelter at 5 W Las Vegas Street takes people in around the clock, and the pets come too.",
+   "writer": "Owen Brooks",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "self help center",
+    "shelter",
+    "homelessness",
+    "cold weather",
+    "colorado springs",
+    "springs rescue mission"
+   ],
+   "pub": "2026-12-21T11:15:32Z",
+   "upd": "2026-12-21T11:15:32Z",
+   "body": [
+    "When the temperature drops on the Front Range, the most important address in downtown Colorado Springs is a simple one: 5 W Las Vegas Street. That is where Springs Rescue Mission runs a low-barrier shelter that never closes, 24 hours a day, seven days a week, 365 days a year. There are no requirements to get in, no breathalyzers and no background checks, according to the mission's own housing page; how long someone stays is decided by behavior, not by paperwork.",
+    "Same-day needs come first. Guests get a hot meal, a bed, a shower, laundry and clean clothing, and the campus will hold their mail. The mission's kitchen and day center stay busy on the coldest days, when staff say more people come through the doors and a one-night stay often turns into a first step toward the mission's recovery programs and housing help.",
+    "The mission plans for winter surges. Its regular sheltering capacity is about 450 men and women a night, and during severe cold snaps local coverage this year described preparations to shelter 600 or more, using bunks, mats and cots anywhere they fit. Staff recommend arriving between 4 and 6 p.m. for a nightly bed. One detail sets this shelter apart: guests' cats and dogs are cared for on site, because people would rather stay out in the cold than give up a pet for the night.",
+    "When cold turns dangerous, the city leans on the mission. Colorado Springs' homelessness response page lists Springs Rescue Mission and HopeCOS as the primary providers for the Pikes Peak Regional Office of Emergency Management's extreme cold weather sheltering plan, which activates for single-digit daytime highs or heavy overnight snow. During those events, Mountain Metro has provided free rides to area shelters, and the city asks people not to call for transportation until a shelter has opened.",
+    "If you or someone you know needs a bed tonight, call Springs Rescue Mission at (719) 632-1822 or walk up to 5 W Las Vegas Street, Colorado Springs, CO 80903. Details are at springsrescuemission.org. This article is part of the AxxPOC Self-Help Center series covering the free resources available around El Paso County."
+   ]
+  },
+  {
+   "slug": "tessa-domestic-violence-help",
+   "category": "public-safety",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "TESSA's Safeline answers around the clock for survivors in El Paso County",
+   "dek": "A 24/7 line at (719) 633-3819, a confidential safehouse, protection-order help and counseling: everything TESSA offers survivors is free.",
+   "writer": "Sarah Jenkins",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "self help center",
+    "domestic violence",
+    "tessa",
+    "safeline",
+    "protection order",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T11:40:00Z",
+   "upd": "2026-12-21T11:40:00Z",
+   "body": [
+    "If you are in immediate danger, call 911 first. Everything else in this story is about the door out that comes after: TESSA of Colorado Springs, which helps survivors of domestic and sexual violence, stalking and human trafficking in El Paso County, and does all of it free and confidentially. Its front line is the 24/7 Safeline at (719) 633-3819, answered day and night by advocates, and it takes texts as well as calls.",
+    "The Safeline is where every service starts. An advocate listens, talks through what is happening and helps you weigh your options, with no obligation attached to the call. If a safe place to stay is what is needed, the same advocate assesses safety and risk and, when it is the right fit, arranges placement in TESSA's confidential safehouse, which provides emergency shelter, food, case management and support. Pets are accommodated when possible through community partners, so leaving does not mean leaving an animal behind. People who prefer to talk in person can visit the main office at 435 Gold Pass Heights during business hours.",
+    "TESSA's legal advocates help survivors navigate protection orders, and the organization runs a legal program called Project LIFT: once a temporary protection order is granted, calling the Safeline checks whether you are eligible for its help. That paperwork is often the step that feels least survivable, and it is the one TESSA walks people through.",
+    "Healing gets its own track through Clinical Services, where staff therapists provide counseling for survivors; intake is set up the same way, through the Safeline or the main office. Children and teens have dedicated programs of their own, because a household in crisis does not only have adults in it.",
+    "TESSA's main office line is (719) 633-1462, and the office is open Monday through Thursday 7:30 a.m. to 4:30 p.m. and Friday 7:30 a.m. to noon; the Safeline never closes. Its full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against tessacs.org."
+   ]
+  },
+  {
+   "slug": "marian-house-free-meals",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "The Marian House has served free hot meals downtown every day since 1985",
+   "dek": "No ID, no questions, no charge: lunch runs 10:30 a.m. to 1 p.m. all seven days at 14 W Bijou Street, and the family dining room makes room for the kids.",
+   "writer": "Sarah Jenkins",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "self help center",
+    "food",
+    "soup kitchen",
+    "marian house",
+    "colorado springs",
+    "catholic charities"
+   ],
+   "pub": "2026-12-21T12:24:29Z",
+   "upd": "2026-12-21T12:24:29Z",
+   "body": [
+    "The oldest standing answer to hunger in downtown Colorado Springs turns 41 this year. The Marian House Kitchen, run by Catholic Charities of Central Colorado, has served free hot meals out of 14 W Bijou Street every day since 1985, and it has never asked anyone to prove they deserve the plate: anyone who walks in eats.",
+    "The hours are simple and steady. Lunch is served from 10:30 a.m. to 1 p.m., Monday through Sunday, every day of the year, according to Catholic Charities' own food services page. Meals are nutritionally balanced, because for many guests this is the only meal of the day, and they run to a full spread: an entree, soup most days, side dishes, green and fruit salads, bread, dessert, and coffee, water or milk when available.",
+    "Families get their own corner. The Marian House seats children with their parents in a family dining room with high chairs, toys and books, and kids can take home a snack pack after the meal. Foods high in vitamin D, like yogurt, milk and cheese, go to the family tables first.",
+    "The kitchen runs on neighbors. About 50 volunteers a day, from churches, companies, the military and elsewhere, prepare and serve the meals, and the wider Marian House and Hanifen Center campus on Bijou Street also houses emergency services with case management, access to medical partners and the Hanifen Employment Center for job training and mentoring. Donations can be dropped at the west side of the building, Monday through Saturday from 8 a.m.",
+    "If you need a meal today, walk in at 14 W Bijou St, Colorado Springs, CO 80903, or call the general information line at (719) 475-7314 to confirm today's service. Details are at ccharitiescc.org. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
+   ]
+  },
+  {
+   "slug": "diversus-walk-in-crisis",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "No appointment, no wrong hour: Diversus Health's Lighthouse walk-in crisis center",
+   "dek": "The walk-in crisis center at 115 S. Parkside Dr is open 24/7/365 to all ages, regardless of insurance or ability to pay. Here is how it works.",
+   "writer": "Naomi Kim",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "self help center",
+    "mental health",
+    "crisis",
+    "diversus health",
+    "988",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T12:55:00Z",
+   "upd": "2026-12-21T12:55:00Z",
+   "body": [
+    "A crisis does not keep business hours, and neither does Diversus Health's Lighthouse Walk-In Crisis Center at 115 S. Parkside Dr in Colorado Springs. The door is open 24 hours a day, 7 days a week, 365 days a year, with no appointment needed. The center serves all ages, regardless of insurance provider or ability to pay, and its staff is used to seeing veterans and military members, people without housing and anyone else who walks in needing help.",
+    "If you are in immediate danger, call 911. For anything else, walking in is enough: crisis counselors and trained peer specialists are on site, and the center also provides 24-hour acute care for mental wellness. If getting there is the hard part, call the office at (719) 572-6100; the same number handles questions, and the emergency crisis line at (844) 493-8255 answers around the clock.",
+    "The Lighthouse is one door into Diversus Health's wider system. For people who are not in crisis but have waited long enough already, Same Day Access finishes an initial intake and assessment in a single visit: call (719) 572-6100 or visit the Ruskin location at 220 Ruskin Dr, Monday through Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 3 p.m., and you are matched to care instead of sitting on a weeks-long waitlist.",
+    "Once you are in the system, Diversus provides ongoing therapy, psychiatric care and addiction treatment, with a sliding fee scale for the uninsured. Providers are licensed in Colorado, and the same Lighthouse building connects people from a bad night to a treatment plan.",
+    "Diversus also runs the crisis line Colorado lists at 988, so text or call 988 if typing or dialing from home is easier, or 741741 with the word HOME if text is your comfort zone. The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against diversushealth.org."
+   ]
+  },
+  {
+   "slug": "peak-vista-community-health",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Peak Vista treats patients with or without insurance, and the fee slides with income",
+   "dek": "The Pikes Peak region's community health center runs medical, dental and behavioral health clinics across Colorado Springs, with a nurse line answered around the clock.",
+   "writer": "Owen Brooks",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "self help center",
+    "health care",
+    "peak vista",
+    "clinics",
+    "colorado springs",
+    "sliding fee"
+   ],
+   "pub": "2026-12-21T13:29:51Z",
+   "upd": "2026-12-21T13:29:51Z",
+   "body": [
+    "For families without health insurance in El Paso County, the front door to care is Peak Vista Community Health Centers, a nonprofit federally qualified health center serving the Pikes Peak region. The rule that matters most: everyone is treated, insured or not. Medicare and Medicaid are welcome, and patients without coverage pay through a sliding fee discount program tied to income.",
+    "The discount is not a promise buried in fine print. Peak Vista's own sliding scale page explains that patients whose income falls between 100 and 200 percent of the federal poverty level qualify for reduced fees, and applications go through the Enrollment Services Department, reachable at (719) 344-6889 or in person. Questions about an application go to the customer service center at (719) 632-5700.",
+    "The clinic list is broad. Peak Vista locations cover Colorado Springs and the surrounding area, including a downtown health center at 111 E Las Vegas Street and its Academy campus at 3205 N Academy Boulevard, Suite 130, and the services span primary medical care, dental and behavioral health for all ages. Its pediatric walk-in center takes children and young adults from birth through age 21 without an appointment, open Monday through Saturday, 8 a.m. to 8 p.m.",
+    "One resource many patients miss is the nurse line. Peak Vista's registered nurses answer (719) 632-5700 around the clock for non-urgent medical questions, which can save a late-night drive to an emergency room for something that can wait until morning. True emergencies still belong to 911 first.",
+    "To enroll or book an appointment, call (719) 632-5700 or visit peakvista.org. This article is part of the AxxPOC Self-Help Center series covering free and low-cost resources around El Paso County."
+   ]
+  },
+  {
+   "slug": "mt-carmel-veterans-center",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "One roof for everything after the uniform: Mt. Carmel Veterans Service Center",
+   "dek": "Behavioral health, jobs, benefits, housing, legal and GI Bill help under one roof at 530 Communication Circle, (719) 772-7000, for veterans and their families.",
+   "writer": "Owen Brooks",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "self help center",
+    "veterans",
+    "mt carmel",
+    "employment",
+    "benefits",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T13:58:00Z",
+   "upd": "2026-12-21T13:58:00Z",
+   "body": [
+    "For a veteran, the hardest part of getting help has always been the shuffle: one office for counseling, another for a resume, a third for a benefits form. Mt. Carmel Veterans Service Center puts all of it under one roof at 530 Communication Circle in Colorado Springs, open Monday through Friday, 8 a.m. to 5 p.m., and reachable at (719) 772-7000. It serves veterans of all eras, service members, Guard and Reserve, and their families.",
+    "Walk in and staff route you to whatever fits. The list is long and practical: behavioral health counseling, employment and transition support, job placement and internships, benefits support, non-clinical case management and resource navigation, housing assistance, financial coaching and classes, legal assistance, and education help, including making sense of your GI Bill.",
+    "No VA enrollment is required to walk in. The center was designed to be the first door a veteran or military family knocks on, and staff connect you to community partners when the help you need lives somewhere else. That routing matters as much as the services themselves, because the difference between a list of programs and a person who knows which one applies to your week is the difference between help and a bookmark.",
+    "Mt. Carmel's reach goes beyond the Springs. It also runs offices in Pueblo at 1925 E Orman Avenue, Suite 148, (719) 309-4719, and in Trinidad at (719) 845-4872, so the same front door exists down the corridor.",
+    "Family members are covered too, not just the veteran, and events the center hosts often require no registration at all. The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against Mt. Carmel's own information."
+   ]
+  },
+  {
+   "slug": "pikes-peak-workforce-center-jobs",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Free help finding work in the Springs, and paid training for in-demand careers",
+   "dek": "The Pikes Peak Workforce Center on Garden of the Gods Road helps job seekers at no cost, and WIOA funding can cover the bill for career training.",
+   "writer": "Naomi Kim",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "self help center",
+    "jobs",
+    "training",
+    "wioa",
+    "pikes peak workforce center",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T14:40:11Z",
+   "upd": "2026-12-21T14:40:11Z",
+   "body": [
+    "Job hunting costs nothing at the Pikes Peak Workforce Center, which serves El Paso and Teller counties from its main office at 1675 Garden of the Gods Road in Colorado Springs. The center is open Monday through Friday, 8 a.m. to 4:30 p.m., and a job seeker can walk in on a weekday, call (719) 667-3700 or start online with the interest form at ppwfc.org/jobseekers.",
+    "What the center covers reads like a career services office that normally charges: resume writing, interview preparation, career coaching, job fairs, and workshops that range from basic computer skills to LinkedIn and networking. Staff also answer basic questions about unemployment insurance and point people to the right state resources.",
+    "The training money is the part most people miss. Through the federal Workforce Innovation and Opportunity Act, eligible job seekers can get financial assistance to pay for training in in-demand careers. To find out what is available and whether you qualify, call the center at (719) 667-3700 or email PPWPrograms@elpasoco.com.",
+    "Younger job seekers get their own desk. Young Adult Services, for ages 16 through 24, is reachable directly at (719) 667-3860, and employers looking to post openings or tap the center's hiring pipeline can call (719) 667-3814. A smaller satellite office in Woodland Park, at 701 Gold Hill Place South, keeps Tuesday through Thursday hours from noon to 4 p.m.",
+    "Anyone entering the workforce, changing careers or returning after a gap can start the same day. The Pikes Peak Workforce Center is at 1675 Garden of the Gods Rd, Colorado Springs, CO 80907, online at ppwfc.org. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
+   ]
+  },
+  {
+   "slug": "care-and-share-food-bank",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "The warehouse behind every pantry table: how Care and Share feeds 29 counties",
+   "dek": "The regional food bank supplies hundreds of pantries across Southern Colorado. Here is how to find the one near you, and what the warehouse itself does.",
+   "writer": "Sarah Jenkins",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "self help center",
+    "food bank",
+    "care and share",
+    "food pantry",
+    "211",
+    "southern colorado"
+   ],
+   "pub": "2026-12-21T15:00:00Z",
+   "upd": "2026-12-21T15:00:00Z",
+   "body": [
+    "Behind almost every free pantry table in the Pikes Peak region stands the same warehouse: Care and Share Food Bank for Southern Colorado, the regional food bank at 2605 Preamble Point in Colorado Springs. It gathers donated and low-cost food from grocers, growers, community partners and federal programs, sorts it with staff and volunteers, and supplies a network of hundreds of partner agencies across 29 counties of Southern Colorado: the soup kitchens, pantries, emergency shelters and mobile distributions you will actually visit.",
+    "One thing to know before you drive there: the Colorado Springs distribution center does not hand out food to the public. It is the hub, not the pantry. To find the pantry, mobile market or meal program closest to you, use the Find Food tool at careandshare.org or dial 2-1-1, and call ahead, because pantry hours change.",
+    "The scale is bigger than people guess. Last year Care and Share distributed about 21 million pounds of food, and 366,236 people received food through its network of partners and programs. Partner pantries are free and generally ask for a zip code, not proof of income.",
+    "For families, the Send Hunger Packing program sends a bag of food home with kids each week through their school; 18,488 bags went out last year. Sunny Side Market, the food bank's neighborhood market, offers a new kind of pantry where free groceries are set out for a warm, dignified shopping experience, and mobile markets reach communities with limited access to grocery stores.",
+    "If you are in a position to give instead, the math the food bank publishes is blunt: $2 provides about 5 meals, and every donated dollar and hour of volunteer time moves food through the same network. The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against careandshare.org."
+   ]
+  },
+  {
+   "slug": "el-paso-county-benefits",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "SNAP, Medicaid and winter heating help all start at one county counter",
+   "dek": "El Paso County Human Services runs the assistance programs most households touch, and an application can go in online, by mail or at the lobby on Garden of the Gods Road.",
+   "writer": "Sarah Jenkins",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "self help center",
+    "snap",
+    "medicaid",
+    "leap",
+    "benefits",
+    "el paso county"
+   ],
+   "pub": "2026-12-21T15:28:33Z",
+   "upd": "2026-12-21T15:28:33Z",
+   "body": [
+    "The counter most El Paso County households eventually stand at belongs to the county's Department of Human Services, at the Citizens Service Center on the first floor of 1675 West Garden of the Gods Road in Colorado Springs. Its assistance programs cover the basics when money runs short: SNAP food benefits, Health First Colorado (Medicaid), child care assistance through CCCAP, and the Low-income Energy Assistance Program, LEAP, which pays a portion of winter home heating bills.",
+    "Applying does not require a trip. Applications go in online through the state's Colorado PEAK portal at co.gov/PEAK, which also handles screening for medical, food, cash and early childhood programs, in person at the DHS lobby or other DHS sites, or by mail to El Paso County Department of Human Services, P.O. Box 2692, Colorado Springs, CO 80901. SNAP benefits land on an EBT card that works like a debit card at authorized grocery stores.",
+    "The phones are split by program. The county's general customer service line is (719) 636-0000, and Medicaid questions go to a dedicated Health First Colorado line at (719) 444-8200, open Monday through Friday, 8 a.m. to 5 p.m. County office phone lines run 7:30 a.m. to 4:30 p.m. on weekdays and close on county holidays.",
+    "One shortcut is worth knowing before any hold music: dial 2-1-1. Pikes Peak United Way's 2-1-1 line routes callers to the same county programs and to community partners, often faster than working through the county switchboard, and it is the quickest way to find emergency help with rent or utilities when a shutoff or eviction is imminent.",
+    "To start an application or check what a household qualifies for, visit humanservices.elpasoco.com, call (719) 636-0000 or use Colorado PEAK online. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
+   ]
+  },
+  {
+   "slug": "partners-in-housing-families",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "A year, not a night: Partners in Housing builds families a runway out of homelessness",
+   "dek": "One-year transitional housing plus case support for families with children at 21 S Wahsatch Ave. Who qualifies and how to apply by phone at (719) 473-8890.",
+   "writer": "Naomi Kim",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "self help center",
+    "homelessness",
+    "families",
+    "transitional housing",
+    "partners in housing",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T15:55:00Z",
+   "upd": "2026-12-21T15:55:00Z",
+   "body": [
+    "An emergency shelter gets a family through a night. Partners in Housing is built for what comes after: it provides one-year transitional housing and supportive services so homeless families with children can become self-sufficient, guiding them from housing insecurity to stability and self-reliance. Its intake home is the Colorado House & Resource Center at 21 S Wahsatch Ave downtown, with the main office at 455 Gold Pass Heights, and the front desk answers at (719) 473-8890.",
+    "Who qualifies is spelled out plainly: a family with children that is currently experiencing homelessness, is in imminent danger of becoming homeless, or is fleeing domestic violence. If that is your situation, the application is available to download and print on partnersinhousing.org; bring the completed application in, or call (719) 473-8890 for more information and to check the status of an application you already filed.",
+    "The model is a program, not just a bed. Over the year, supportive services work the practical problems that keep a family homeless: budgeting, employment, childcare, and the search for an apartment of their own at the end. The point of the twelve-month runway is that a family leaves with a lease in their own name and the habits and income to hold it.",
+    "For families who need a bed tonight rather than a program, the Self-Help Center lists the nearby alternatives: Springs Rescue Mission takes people in around the clock, and the Salvation Army's Family Hope Center works with families specifically.",
+    "Volunteers and donors keep the transitional homes running, and the organization accepts inquiries through office@partnersinhousing.org. The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against partnersinhousing.org."
+   ]
+  },
+  {
+   "slug": "salvation-army-family-hope-center",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "The Family Hope Center keeps families with kids under one roof, kids included",
+   "dek": "Shelter rooms for families with children, a food pantry, clothing vouchers and help with rent and utility bills, all from the Salvation Army campus on Sierra Madre Street.",
+   "writer": "Naomi Kim",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-packages.jpg",
+   "tags": [
+    "self help center",
+    "shelter",
+    "families",
+    "salvation army",
+    "rent assistance",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T16:37:10Z",
+   "upd": "2026-12-21T16:37:10Z",
+   "body": [
+    "When a family with children loses its housing in Colorado Springs, the door designed for exactly that situation belongs to The Salvation Army: the Family Hope Center at 709 S Sierra Madre Street. The center keeps families together under one roof, with rooms set aside for households that include at least one adult and one child under 18, and the city's homelessness response page counts roughly 30 family rooms and up to 80 beds across the campus.",
+    "The rhythm of the day matters if you are heading there. The city's guide lists intake generally beginning at 6 p.m., and the center typically closes to guests during daytime hours, from about 10 a.m. to 4 p.m., when day services elsewhere in town take over. Staff recommend calling ahead at (719) 578-9190, because the family rooms are usually full.",
+    "The center is more than beds. Families staying there get meals and case management aimed at the root causes of their crisis, and the wider Salvation Army campus runs a food pantry that also offers hygiene and infant items as available, plus clothing vouchers redeemable at Salvation Army family stores. Last year the organization provided more than 68,000 bed nights of shelter in El Paso County.",
+    "The same number answers the bill most families call about first. The center's staff handle emergency assistance with rent and utility bills when a shutoff or eviction notice has arrived, and during severe cold they can step in with motel vouchers for families with children when temperatures are forecast below 20 degrees and no other shelter option is open, according to the city's cold-weather plan.",
+    "Call (719) 578-9190 and describe the situation; staff will book you into the right program. The Family Hope Center is at 709 S Sierra Madre St, Colorado Springs, CO 80903, with details at coloradosprings.salvationarmy.org. This article is part of the AxxPOC Self-Help Center series covering free resources around El Paso County."
+   ]
+  },
+  {
+   "slug": "nami-colorado-springs",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Not a crisis line, a lifeline: NAMI Colorado Springs runs free peer support for you and your family",
+   "dek": "No-cost peer-led groups and classes for people living with mental health conditions and their loved ones. Office at 1615 S. Murray Blvd, (719) 473-8477.",
+   "writer": "Owen Brooks",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "self help center",
+    "mental health",
+    "support groups",
+    "nami",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T17:00:00Z",
+   "upd": "2026-12-21T17:00:00Z",
+   "body": [
+    "The hardest part of a mental health struggle is often the silence around it. NAMI Colorado Springs, the local affiliate of the National Alliance on Mental Illness serving the Pikes Peak region, exists to break that: no-cost peer support groups, education and connection for people living with a mental health condition and for the family and friends who love them.",
+    "Peer-led is the point. NAMI's teachers and facilitators have faced their own mental health challenges, personally or as family members, and come out stronger, so everyone in the room has actually lived the journey. Signature classes include Peer-to-Peer for people living with a condition and Family-to-Family for loved ones, and the free drop-in Family Support Group meets Thursdays from 7:00 to 8:30 PM at First United Methodist Church, 420 N. Nevada Ave, Room 204, with an arrive-15-minutes-early custom.",
+    "Everything happens at your own pace. The office at 1615 S. Murray Blvd runs weekdays 9:00 AM to 5:00 PM at (719) 473-8477 and info@namicos.org, while groups and classes tend to meet on nights and weekends, when work and family actually leave room. Register for a group at namicoloradosprings.org/register, or call the same number to ask which group or class fits your situation. NAMI's national helpline is 1-800-950-6264 (NAMI).",
+    "One thing to know plainly: NAMI is not a crisis line and does not provide treatment. If you or someone with you is in crisis right now, call or text 988, or use the In Crisis page on their website for the fastest local route to help.",
+    "The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against namicoloradosprings.org and nami.org."
+   ]
+  },
+  {
+   "slug": "988-crisis-lifeline",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "One number for the hardest hours: call or text 988, any hour, free and confidential",
+   "dek": "Colorado's mental health crisis line answers around the clock for suicidal thoughts, emotional distress and substance use crises, and it works for the person worried about someone else too.",
+   "writer": "Sarah Jenkins",
+   "date": "December 21, 2026",
+   "read": 4,
+   "image": "/assets/news/news-highwind.jpg",
+   "tags": [
+    "self help center",
+    "mental health",
+    "crisis",
+    "988",
+    "colorado springs"
+   ],
+   "pub": "2026-12-21T17:23:17Z",
+   "upd": "2026-12-21T17:23:17Z",
+   "body": [
+    "Not every crisis needs an ambulance, but every crisis deserves a trained voice on the line. That is the job of the 988 Suicide and Crisis Lifeline: call or text 988 from any phone, at any hour of any day, and a trained counselor answers. The call is free and confidential, and it is built for more than the worst moment, covering suicidal thoughts, overwhelming emotional distress and substance use crises.",
+    "The line works for the person worried about someone else, too. Callers can reach out on behalf of a friend, a teenager or a parent and get guidance on what to do next. Colorado runs its own behavioral health administration page for the service at bha.colorado.gov/988, and the national chat sits at 988lifeline.org, with a Colorado chat option at 988colorado.com.",
+    "There are two shortcuts worth memorizing. Veterans, service members and their families can press 1 at 988 or text 838255 to reach the Veterans Crisis Line. Pressing 2 connects to help in Spanish. And for people who would rather type, texting HOME to 741741 reaches the Crisis Text Line, a separate service that is also free and staffed 24/7.",
+    "When a crisis needs more than a phone call, Colorado's 988 network connects to walk-in locations throughout the state, and locally the Diversus Health walk-in center on North Union Boulevard takes people 24 hours a day. The rule the whole system starts with is simple: if someone is in immediate physical danger or has already harmed themselves, call 911 first.",
+    "Dial 988 or text 988, any day of the year. For the directory entry with all the numbers in one place, see the AxxPOC Self-Help Center, where this article is part of an ongoing series covering free resources around El Paso County."
+   ]
+  }
+ ],
+ "updated": "2026-12-21T10:43:49-07:00"
 }
