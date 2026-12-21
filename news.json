@@ -1113,7 +1113,41 @@
         "The office is at 1283 Kelly Johnson Blvd, Colorado Springs, CO 80920, and the main line is (719) 452-4803, or email contact@mayfieldcounseling.com to get matched with a counselor. Ask about fees when you book; the AxxPOC Self-Help Center listing notes sliding-scale fees and income-based scholarships.",
         "The full listing is in the AxxPOC Self-Help Center at axxpoc.com/self-help.html. Details verified December 2026 against mayfieldcounseling.com."
       ]
+    },
+    {
+      "slug": "project-cope",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "One program keeps the lights on when a Colorado Springs Utilities bill can't be paid",
+      "dek": "Project COPE has helped neighbors facing shutoff for more than 20 years, and it starts with one call to 2-1-1.",
+      "writer": "Sarah Jenkins",
+      "date": "December 21, 2026",
+      "read": 4,
+      "image": "/assets/news/news-blackrock.jpg",
+      "tags": [
+        "self help center",
+        "utilities",
+        "rent assistance",
+        "project cope",
+        "211",
+        "colorado springs"
+      ],
+      "pub": "2026-12-21T19:18:05Z",
+      "upd": "2026-12-21T19:18:05Z",
+      "body": [
+        "A shutoff notice is one of the most urgent pieces of paper in any mailbox, and Colorado Springs has a program whose whole job is that piece of paper: Project COPE, the emergency utility assistance fund set up to keep Colorado Springs Utilities customers connected through a personal crisis. It has run for more than 20 years and works year-round, not only in the winter heating season.",
+        "The door is 2-1-1, answered around the clock by Pikes Peak United Way. Callers describe their situation, and 2-1-1 records the request and routes it to the right Project COPE intake agency. The program's own guidance says to call before visiting, because most agencies do not take walk-ins. The intake line is also reachable at (719) 632-1543.",
+        "Three things put a household in range: being a Colorado Springs Utilities customer, carrying a past-due balance, and facing an emergency, which the program's site lists among its requirements. An approved household can receive Project COPE help once every 12 months, so it is aimed at the crisis, not the ongoing budget.",
+        "Winter adds one step to know about. Between November 1 and April 30, eligible customers are asked to apply for LEAP, the state's low-income energy assistance program, first, and anyone who qualifies for LEAP needs that approval before asking Project COPE for additional help. Applicants also fill out a short online pre-registration form before submitting their utility assistance application.",
+        "Start at 2-1-1, any hour, or call (719) 632-1543 to reach the program's partners. Details and the pre-registration form sit at projectcopecs.org. This article is part of the AxxPOC Self-Help Center series covering free and low-cost resources around El Paso County."
+      ]
     }
   ],
-  "updated": "2026-12-21T19:02:00Z"
+  "updated": "2026-12-21T19:18:05Z"
 }
