@@ -161,3 +161,23 @@ footer.site .cols{grid-template-columns:1fr 1fr}
 .newsupd{margin:0 0 10px}
 .newsupd strong{font-size:12.5px;color:#9aa3b2;display:block;margin-bottom:2px}
 .byline a{color:inherit;text-decoration:underline}
+
+/* AxxPOC Weather */
+.wxbar{margin-bottom:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.wxnow{padding:26px;text-align:center}
+.wx-temp{font-size:56px;font-weight:800;line-height:1}
+.wx-cond{font-size:20px;font-weight:700;margin-top:6px}
+.wx-sub{color:#9aa3b2;margin-top:6px;font-size:15px}
+.wxday{padding:18px;text-align:center}
+.wxd-day{font-weight:800;font-size:16px}
+.wxd-date{font-size:12.5px;color:#9aa3b2;margin-bottom:8px}
+.wxd-cond{font-size:14.5px;margin-bottom:10px;min-height:36px}
+.wxd-hl{font-size:22px;font-weight:800;margin-bottom:10px}
+.wxd-hl .lo{color:#9ec5ff}
+.wxd-hl .sep{color:#5b6472;font-weight:400}
+.wxd-rows{text-align:left;margin:0;font-size:13.5px}
+.wxd-rows div{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-top:1px solid rgba(255,255,255,.08)}
+.wxd-rows dt{color:#9aa3b2}
+.wxd-rows dd{margin:0;font-weight:700}
+.wxpollen{padding:22px;max-width:820px}
+.wxtracked{font-size:13.5px;color:#9aa3b2}
