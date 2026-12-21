@@ -399,7 +399,7 @@ function sCashout(){
 /* ---- customer account ---- */
 function vAcct(){
   var cr='<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; Account</div>';
-  if(!TOK())return cr+'<div class="plan"><h1 style="margin:0 0 10px">Your ZAVO account</h1><p class="note">One account for ZAVO, Axx Express and axxpoc.com: orders, addresses, balance and saved payment types everywhere.</p><div id="acct"></div><div class="form">'+acForm('signup')+'</div></div>';
+  if(!TOK())return cr+'<div class="plan"><h1 style="margin:0 0 10px">Your ZAVO account</h1><p class="note">One account for ZAVO, Axx Express and axxpoc.com: orders, addresses, balance and saved payment types everywhere.</p><div id="acct"></div><div class="form">'+acForm(zget('zatab')||'signup')+'</div></div>';
   return cr+'<div id="acct"><p class="note">Loading your account...</p></div>';
 }
 function acForm(which){
