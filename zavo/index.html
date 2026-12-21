@@ -134,7 +134,7 @@ function vHome(){
  var list=filtered();
  return '<div class="hero"><h1>Shop everything. Sellers you can trust.</h1>'+
  '<p>ZAVO brings every seller onto one storefront: tactical gear, toys, home goods and holiday finds. Compare sellers on every product, checkout once.</p></div>'+
- '<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px"><h2 class="h2" style="margin:0">'+list.length+' products</h2><a href="#/sell">Become a seller &rarr;</a></div>'+
+ '<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px"><h2 class="h2" style="margin:0">'+list.length+' products</h2></div>'+
  grid(list)}
 function vProduct(slug){
  var p=P(slug);if(!p)return '<div class="empty">Product not found. <a href="#/">Back to ZAVO</a></div>';
