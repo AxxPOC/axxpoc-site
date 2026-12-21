@@ -21,3 +21,5 @@
     el.removeAttribute('hidden');
   }).catch(function(){});
 })();
+/* chat CTA buttons open the dispatch chat */
+document.addEventListener('click',function(e){var t=e.target;while(t&&t!==document.body){if(t.classList&&t.classList.contains('chatcta')){e.preventDefault();if(window.axxchatOpen){window.axxchatOpen();return}return}t=t.parentNode}});

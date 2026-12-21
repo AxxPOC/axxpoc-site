@@ -13,3 +13,8 @@
 .axxchat-form input{flex:1;min-width:0;background:var(--panel2,#1a2029);border:1px solid var(--line,#232a33);border-radius:8px;color:var(--txt,#e8ecf1);padding:9px 10px;font-size:14px}
 .axxchat-form button{background:#9ADB0A;color:#10130a;border:none;border-radius:8px;padding:9px 13px;font-weight:700;cursor:pointer}
 @media(max-width:560px){#axxchat-panel{right:12px;left:12px;bottom:12px;width:auto}}
+.axxchat-headbtns{margin-left:auto;display:flex;align-items:center;gap:8px}
+#axxchat-end{background:none;border:0;color:#9fb3c8;font:600 11px/1 inherit;padding:6px 0;cursor:pointer;text-decoration:underline}
+#axxchat-end:hover{color:#e8f0f7}
+#axxchat-btn em.axxchat-badge,em#axxchat-badge{position:absolute;top:-4px;right:-4px;min-width:16px;height:16px;border-radius:8px;background:#e5484d;color:#fff;font:700 10px/16px system-ui;text-align:center;font-style:normal;padding:0 4px}
+.axxchat-sys{color:#8ba3b8;font-size:12px;text-align:center;margin:6px 0}
