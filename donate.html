@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Donate | AxxPOC</title><meta name="description" content="Support the Axx Public Operations Center: 24/7 dispatch, community response and public assistance."><link rel="icon" href="/assets/logo.jpg"><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/chat.css"></head><body><main>
+<section class="hero" style="padding-bottom:20px"><div class="wrap"><div class="eyebrow">Support AxxPOC</div><h1>Donate</h1><p class="lead">Your support helps keep AxxPOC running: 24/7 dispatch, community response and public assistance for Colorado communities.</p></div></section>
+<section><div class="wrap">
+<div class="card" id="thanks" style="display:none;max-width:560px;margin:0 auto 18px"><div class="eyebrow">Thank you</div><h3 style="margin:6px 0">Your donation went through.</h3><p>A receipt is on its way from Stripe. Thank you for backing the mission.</p></div>
+<div class="card" id="canceled" style="display:none;max-width:560px;margin:0 auto 18px"><p style="margin:0">Checkout was canceled. Nothing was charged.</p></div>
+<div class="card" style="max-width:560px;margin:0 auto">
+<div class="eyebrow">One-time or monthly</div>
+<h3 style="margin-bottom:12px">Choose an amount</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px" id="amt-chips">
+<button class="btn amt" data-amt="5" style="padding:10px 16px">$5</button>
+<button class="btn amt" data-amt="10" style="padding:10px 16px">$10</button>
+<button class="btn amt" data-amt="25" style="padding:10px 16px">$25</button>
+<button class="btn amt" data-amt="50" style="padding:10px 16px">$50</button>
+</div>
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px">
+<input id="amt-custom" type="number" min="1" max="10000" step="1" placeholder="Or enter an amount" style="background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:11px 12px;font-size:15px;width:200px">
+<label style="display:flex;gap:8px;align-items:center;color:var(--muted);font-size:14px"><input id="monthly" type="checkbox"> Make it monthly</label>
+</div>
+<button id="donate-go" class="btn" style="justify-content:center">Donate securely</button>
+<p id="donate-err" style="color:var(--red);margin:10px 0 0;display:none"></p>
+<p class="sub" style="margin-top:14px">Payments are processed by Stripe. Donations are not tax-deductible. Questions? <a href="mailto:dispatch.axxguard@gmail.com">Email dispatch</a> or call <a href="tel:+17194255297">+1 (719) 425-5297</a>.</p>
+</div>
+</div></section>
+</main><footer class="site"><div class="wrap"><div class="cols"><div><h4>Axx Public Operations Center</h4><p>A 24/7 mission-critical dispatch and public assistance hub connecting Colorado communities with local professionals for urgent, non-life-threatening needs.</p><div class="socials"><a href="https://www.facebook.com/profile.php?id=61591743189981">Facebook</a><a href="https://townsy.directify.page/listings/business.the-axx-public-operations-center/">Townsy</a></div></div><div><h4>Services</h4><a href="/dispatch.html">Dispatch</a><br><a href="/roadside.html">Roadside &amp; Towing</a><br><a href="/community-response.html">Community Response</a><br><br><a href="/express.html">Axx Express Delivery</a><br><a href="/shop.html">Shop</a><br><a href="/gift-cards.html">Gift Cards</a></div><div><h4>Company</h4><a href="/stations.html">Stations</a><br><a href="/about.html">About Us</a><br><a href="/reviews.html">Reviews</a><br><a href="/careers.html">Careers</a><br><a href="/partners.html">Partners</a><br><a href="/alerts.html">Alerts</a><br><a href="/donate.html">Donate</a></div><div><h4>Contact</h4><a href="tel:+17194255297">+1 (719) 425-5297</a><br><a href="mailto:dispatch.axxguard@gmail.com">dispatch.axxguard@gmail.com</a><br><br><a href="https://express.axxpoc.com">Axx Express</a><br><a href="/portal.html">Employee Portal</a><br><a href="https://map.axxpoc.com">PXTH Map</a></div></div><div class="legal">Axx Public Operations Center is a private dispatch and public assistance service. We are not a government agency and we do not replace 911. For life-threatening emergencies, always dial 911.<br>&copy; <span id="yr">2026</span> Axx Nation LLC. All rights reserved.</div></div></footer><script src="/js/main.js"></script><script src="/js/forms.js"></script><script>
+fetch('alerts.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
+  var f=document.getElementById('alerts-feed'), e=document.getElementById('alerts-empty');
+  if(!d.alerts||!d.alerts.length){return}
+  e.style.display='none';
+  d.alerts.forEach(function(a){
+    var el=document.createElement('div');el.className='card';
+    var t=a.title, meta=(a.time||'')+(a.area?' &middot; '+a.area:'');
+    el.innerHTML='<div class="eyebrow">'+meta+'</div><h3>'+t+'</h3>'+(a.detail?'<p>'+a.detail+'</p>':'')+(a.source_url?'<a href="'+a.source_url+'">'+(a.source_name||'Source')+' &rarr;</a>':'');
+    f.appendChild(el);
+  });
+}).catch(function(){});
+</script><script src="/js/chat.js" defer></script></body></html><script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  if(q.get('thanks')==='1')document.getElementById('thanks').style.display='';
+  if(q.get('canceled')==='1')document.getElementById('canceled').style.display='';
+  var API='https://axx-express-pay.jacobuslucasbrandt.workers.dev';
+  var sel=null;
+  document.querySelectorAll('.amt').forEach(function(b){
+    b.addEventListener('click',function(){
+      sel=Number(b.getAttribute('data-amt'));
+      document.querySelectorAll('.amt').forEach(function(x){x.style.outline=''});
+      b.style.outline='2px solid #9ADB0A';
+      document.getElementById('amt-custom').value='';
+    });
+  });
+  function err(m){var e=document.getElementById('donate-err');e.textContent=m;e.style.display='';}
+  document.getElementById('donate-go').addEventListener('click',function(){
+    var amt=sel||Number(document.getElementById('amt-custom').value);
+    if(!isFinite(amt)||amt<1){err('Choose a donation of $1 or more.');return}
+    var b=document.getElementById('donate-go');b.disabled=true;b.textContent='Opening checkout...';
+    fetch(API+'/api/donate/session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({amount:amt,monthly:document.getElementById('monthly').checked})}).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d}})}).then(function(x){
+      if(x.ok&&x.d.url){location.href=x.d.url;return}
+      b.disabled=false;b.textContent='Donate securely';
+      err((x.d&&x.d.error)||'Could not start checkout. Try again.');
+    }).catch(function(){b.disabled=false;b.textContent='Donate securely';err('Could not start checkout. Try again.')});
+  });
+})();
+</script><script src="/js/chat.js" defer></script></body></html>

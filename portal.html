@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Employee Portal | AxxPOC</title><meta name="description" content="Internal AxxPOC employee portal: tools and resources for AxxPOC personnel."><meta name="robots" content="noindex"><link rel="icon" href="/assets/logo.jpg"><link rel="stylesheet" href="/css/style.css"></head><body><main>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Employee Portal | AxxPOC</title><meta name="description" content="Internal AxxPOC employee portal: tools and resources for AxxPOC personnel."><meta name="robots" content="noindex"><link rel="icon" href="/assets/logo.jpg"><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/chat.css"></head><body><main>
 <section class="hero" style="padding-bottom:20px"><div class="wrap"><div class="eyebrow">Employees</div><h1>Employee Portal</h1><p class="lead">Internal tools and resources for AxxPOC personnel. Sign in with your Axx account to continue.</p></div></section>
 <section><div class="wrap" id="portal-gate">
 <div class="card" style="max-width:520px;margin:0 auto">
@@ -38,7 +38,7 @@ fetch('alerts.json?v='+Date.now()).then(function(r){return r.json()}).then(funct
     f.appendChild(el);
   });
 }).catch(function(){});
-</script></body></html><script>
+</script><script src="/js/chat.js" defer></script></body></html><script>
 var PT='axxportal_token';
 function pfShow(me){
   document.getElementById('portal-gate').style.display='none';
@@ -65,4 +65,4 @@ function pfErr(m){var e=document.getElementById('pf-err');e.textContent=m;e.styl
     }).catch(function(){pfErr('Could not reach the sign-in service. Try again.')});
   });
 })();
-</script></body></html>
+</script><script src="/js/chat.js" defer></script></body></html>

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import json,os
 PHONE='+1 (719) 425-5297';TELL='tel:+17194255297';MAIL='dispatch.axxguard@gmail.com'
-DONATE='https://givebutter.com/apoc';FB='https://www.facebook.com/profile.php?id=61591743189981'
+DONATE='/donate.html';FB='https://www.facebook.com/profile.php?id=61591743189981'
 YT='https://www.youtube.com/@AxxNationLLC';TOWNSY='https://townsy.directify.page/listings/business.the-axx-public-operations-center/'
 EXPRESS='https://express.axxpoc.com';CAD='https://cad.axxpoc.com';MAP='https://map.axxpoc.com'
 
@@ -12,7 +12,7 @@ FOOT='''<footer class="site"><div class="wrap"><div class="cols"><div><h4>Axx Pu
 def page(fn,title,desc,body,extra='',noindex=False):
     head='<title>'+title+'</title><meta name="description" content="'+desc+'">'
     if noindex:head+='<meta name="robots" content="noindex">'
-    html='<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+head+'<link rel="icon" href="/assets/logo.jpg"><link rel="stylesheet" href="/css/style.css">'+extra+'</head><body>'+NAV+'<main>'+body+'</main>'+FOOT+'<script src="/js/main.js"></script><script src="/js/forms.js"></script>'+('<script src="/js/shop.js"></script>' if fn=='shop.html' else '')+'</body></html>'
+    html='<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+head+'<link rel="icon" href="/assets/logo.jpg"><link rel="stylesheet" href="/css/style.css">'+extra+'</head><body>'+NAV+'<main>'+body+'</main>'+FOOT+'<script src="/js/main.js"></script><script src="/js/forms.js"></script><link rel="stylesheet" href="/css/chat.css"><script src="/js/chat.js" defer></script>'+('<script src="/js/shop.js"></script>' if fn=='shop.html' else '')+'</body></html>'
     open(fn,'w').write(html)
     return fn
 
