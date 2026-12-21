@@ -2,7 +2,7 @@
   "writers": {
     "elena": {
       "name": "Kate Sullivan",
-      "beat": "Weather",
+      "beat": "weather",
       "title": "Day Meteorologist",
       "bio": "Elena tracks Front Range weather around the clock and turns every watch and warning into plain-English guidance for the Pikes Peak region.",
       "img": "/assets/news/writer-elena.jpg",
@@ -10,7 +10,7 @@
     },
     "dana": {
       "name": "Dan Booker",
-      "beat": "Traffic & Transit",
+      "beat": "traffic",
       "title": "Day Transportation Reporter",
       "bio": "Dan covers the roads: crashes, closures, commutes and construction from the I-25 corridor to the mountain passes.",
       "img": "/assets/news/writer-dana.jpg",
@@ -18,7 +18,7 @@
     },
     "marcus": {
       "name": "Marcus Reyes",
-      "beat": "Public Safety",
+      "beat": "public-safety",
       "title": "Day Public Safety Correspondent",
       "bio": "Marcus writes about staying safe: emergency prep, road safety and the everyday hazards that keep dispatch busy.",
       "img": "/assets/news/writer-marcus.jpg",
@@ -26,7 +26,7 @@
     },
     "pete": {
       "name": "Pete Sandoval",
-      "beat": "Crime & Courts",
+      "beat": "crime",
       "title": "Day Senior Correspondent",
       "bio": "Pete spent two decades in newsrooms before joining the AxxPOC newsroom, where he covers scams, investigations and court matters.",
       "img": "/assets/news/writer-pete.jpg",
@@ -34,7 +34,7 @@
     },
     "sarah": {
       "name": "Sarah Jenkins",
-      "beat": "Local Events",
+      "beat": "events",
       "title": "Day Community & Events Editor",
       "bio": "Sarah keeps a running list of everything happening around the Springs and Pueblo, from festivals to food drives.",
       "img": "/assets/news/writer-sarah.jpg",
@@ -42,7 +42,7 @@
     },
     "naomi": {
       "name": "Naomi Kim",
-      "beat": "Community",
+      "beat": "community",
       "title": "Day Staff Writer",
       "bio": "Naomi tells the stories behind the region: the people, the businesses and the practical know-how that makes life here work.",
       "img": "/assets/news/writer-naomi.jpg",
