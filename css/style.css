@@ -28,7 +28,8 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(14,17,22,.92);backd
 .burger{display:none;margin-left:auto;background:none;border:0;color:var(--txt);font-size:24px;cursor:pointer}
 .callbtn{white-space:nowrap}
 .banner911{background:var(--red);color:#fff;text-align:center;font-size:13.5px;padding:6px 12px;font-weight:600}
-.banner2{display:block;background:var(--amber);color:#fff;text-align:center;font-size:13.5px;padding:6px 12px;font-weight:600;text-decoration:none}
+.banner2{background:var(--amber);color:#fff;text-align:center;font-size:13.5px;padding:6px 12px;font-weight:600;text-decoration:none}
+.banner2:not([hidden]){display:block}
 main{min-height:60vh}
 .hero{padding:72px 0 40px;background:radial-gradient(1200px 420px at 50% -80px,#1c2412 0%,var(--bg) 70%)}
 .hero h1{font-size:44px;line-height:1.12;letter-spacing:-.5px;max-width:760px}
