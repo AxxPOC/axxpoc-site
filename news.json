@@ -1,370 +1,370 @@
 {
- "writers": {
-  "elena": {
-   "name": "Elena Vasquez",
-   "beat": "Weather",
-   "title": "Meteorologist & Staff Writer",
-   "bio": "Elena tracks Front Range weather around the clock and turns every watch and warning into plain-English guidance for the Pikes Peak region.",
-   "img": "/assets/news/writer-elena.jpg"
+  "writers": {
+    "elena": {
+      "name": "Elena Vasquez",
+      "beat": "Weather",
+      "title": "Meteorologist",
+      "bio": "Elena tracks Front Range weather around the clock and turns every watch and warning into plain-English guidance for the Pikes Peak region.",
+      "img": "/assets/news/writer-elena.jpg"
+    },
+    "dana": {
+      "name": "Dan Whitfield",
+      "beat": "Traffic & Transit",
+      "title": "Transportation Reporter",
+      "bio": "Dan covers the roads: crashes, closures, commutes and construction from the I-25 corridor to the mountain passes.",
+      "img": "/assets/news/writer-dana.jpg"
+    },
+    "marcus": {
+      "name": "Marcus Reyes",
+      "beat": "Public Safety",
+      "title": "Public Safety Correspondent",
+      "bio": "Marcus writes about staying safe: emergency prep, road safety and the everyday hazards that keep dispatch busy.",
+      "img": "/assets/news/writer-marcus.jpg"
+    },
+    "pete": {
+      "name": "Pete Callahan",
+      "beat": "Crime & Courts",
+      "title": "Senior Correspondent",
+      "bio": "Pete spent two decades in newsrooms before joining the AxxPOC newsroom, where he covers scams, investigations and court matters.",
+      "img": "/assets/news/writer-pete.jpg"
+    },
+    "sarah": {
+      "name": "Sarah Okafor",
+      "beat": "Local Events",
+      "title": "Community & Events Editor",
+      "bio": "Sarah keeps a running list of everything happening around the Springs and Pueblo, from festivals to food drives.",
+      "img": "/assets/news/writer-sarah.jpg"
+    },
+    "naomi": {
+      "name": "Naomi Kim",
+      "beat": "Community",
+      "title": "Staff Writer",
+      "bio": "Naomi tells the stories behind the region: the people, the businesses and the practical know-how that makes life here work.",
+      "img": "/assets/news/writer-naomi.jpg"
+    }
   },
-  "dana": {
-   "name": "Dana Whitfield",
-   "beat": "Traffic & Transit",
-   "title": "Transportation Reporter",
-   "bio": "Dana covers the roads: crashes, closures, commutes and construction from the I-25 corridor to the mountain passes.",
-   "img": "/assets/news/writer-dana.jpg"
-  },
-  "marcus": {
-   "name": "Marcus Reyes",
-   "beat": "Public Safety",
-   "title": "Public Safety Correspondent",
-   "bio": "Marcus writes about staying safe: emergency prep, road safety and the everyday hazards that keep dispatch busy.",
-   "img": "/assets/news/writer-marcus.jpg"
-  },
-  "pete": {
-   "name": "Pete Callahan",
-   "beat": "Crime & Courts",
-   "title": "Senior Correspondent",
-   "bio": "Pete spent two decades in newsrooms before joining the AxxPOC newsroom, where he covers scams, investigations and court matters.",
-   "img": "/assets/news/writer-pete.jpg"
-  },
-  "sarah": {
-   "name": "Sarah Okafor",
-   "beat": "Local Events",
-   "title": "Community & Events Editor",
-   "bio": "Sarah keeps a running list of everything happening around the Springs and Pueblo, from festivals to food drives.",
-   "img": "/assets/news/writer-sarah.jpg"
-  },
-  "naomi": {
-   "name": "Naomi Kim",
-   "beat": "Community",
-   "title": "Staff Writer",
-   "bio": "Naomi tells the stories behind the region: the people, the businesses and the practical know-how that makes life here work.",
-   "img": "/assets/news/writer-naomi.jpg"
-  }
- },
- "articles": [
-  {
-   "slug": "red-flag-warning-monday",
-   "category": "weather",
-   "counties": [
-    "El Paso",
-    "Fremont",
-    "Pueblo",
-    "Huerfano",
-    "Las Animas"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "Red Flag Warning: extreme fire danger Monday across the Pikes Peak region",
-   "dek": "Gusts to 55 mph and humidity as low as 12% mean any fire that starts can spread fast. Here is what the warning covers and what to do about it.",
-   "writer": "Elena Vasquez",
-   "date": "December 20, 2026",
-   "read": 4,
-   "image": "/assets/news/news-redflag.jpg",
-   "tags": [
-    "red flag warning",
-    "fire weather",
-    "national weather service",
-    "el paso county",
-    "fremont county",
-    "pueblo county",
-    "huerfano county",
-    "las animas county"
-   ],
-   "body": [
-    "The National Weather Service has issued a Red Flag Warning for parts of the Pikes Peak region from 9 a.m. to 6 p.m. Monday, and the conditions behind it are about as flammable as Colorado grass gets in December.",
-    "Forecasters expect wind gusts up to 55 mph paired with relative humidity dropping as low as 12 percent. When those two meet dry fuels, the math is simple: any fire that starts will spread rapidly and will be difficult to control until the wind lies down.",
-    "The warning covers southern El Paso County, Fremont County, Pueblo County, Huerfano County and western Las Animas County. That stretch includes communities from the Fountain Valley south through Pueblo and west toward the Arkansas Valley.",
-    "What does a Red Flag Warning actually ask of you? In short: do not give a fire a chance to start. That means no outdoor burning of any kind, no campfires, no burning of yard waste or ditch trash, and no fireworks, which are illegal anyway but worth repeating on a day like this.",
-    "Everyday activity matters more than most people realize. A trailer chain dragging and throwing sparks, a hot exhaust pipe parked over dry grass, or a cigarette tossed from a car window can all start a grass fire in seconds in conditions like Monday's. If you are towing or driving through grassy country, check your equipment and use your ashtray.",
-    "Around the house and property, the checklist is quick. Move vehicles and equipment off dry vegetation. Secure or roll up tarps, flags and anything else the wind can tear loose. Keep a garden hose connected and reachable, and make sure you know how to shut off gas and electricity if a fire gets close.",
-    "If you see smoke and you are not sure where it is coming from, call 911 first. Fire agencies would rather roll on a false alarm than lose twenty minutes to a late report. For non-life-threatening questions or help coordinating a response, our dispatch line at (719) 425-5297 is staffed around the clock.",
-    "The AxxPOC dispatch center will be watching conditions through the warning window, and any change to the fire weather picture will show up first on our alerts page. Stay aware Monday, and keep anything that can burn far away from anything that burns hot."
-   ]
-  },
-  {
-   "slug": "high-wind-warning-front-range",
-   "category": "weather",
-   "counties": [
-    "El Paso",
-    "Pueblo"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "Damaging winds up to 60 mph take aim at El Paso and Pueblo counties Monday",
-   "dek": "The High Wind Warning runs 10 a.m. to 7 p.m. Power outages, downed trees and hazardous driving are all on the table.",
-   "writer": "Elena Vasquez",
-   "date": "December 20, 2026",
-   "read": 4,
-   "image": "/assets/news/news-highwind.jpg",
-   "tags": [
-    "high wind warning",
-    "wind",
-    "power outage",
-    "el paso county",
-    "pueblo county",
-    "i-25"
-   ],
-   "body": [
-    "A High Wind Warning is in effect for El Paso and Pueblo counties from 10 a.m. to 7 p.m. Monday, and forecasters are calling for gusts near 60 mph at the strongest spots along the Front Range.",
-    "Wind at that strength is more than a nuisance. Trees come down, power lines slap together and fail, semi trucks get shoved across lanes, and unsecured items around the yard turn into projectiles. The weather service flags power outages, downed trees and hazardous driving as the main threats in this warning.",
-    "The timing matters. The worst winds build through late morning and hold through the afternoon commute, which means the drive home Monday will be the hardest part of the day. High-profile vehicles, including box trucks, campers and anything towing a trailer, will feel crosswinds hard, especially on open stretches of I-25 and east-west roads out on the plains.",
-    "Before the wind arrives, do a ten-minute walk around your property. Bring in trash cans, patio furniture, planters and anything else light enough to tumble. If you have a trampoline, anchor it or lay it flat; every windstorm produces a handful of trampoline-in-the-neighbor's-yard stories. Close and latch garage doors, which act like sails when the gusts hit.",
-    "If the power goes out, keep refrigerator and freezer doors closed and use flashlights rather than candles. Never run a generator indoors, in a garage or near a window, and keep space heaters three feet away from anything flammable. Report outages and downed lines to your utility, and never approach a line that is down, even if it looks dead.",
-    "On the road, two hands on the wheel and a lighter right foot go a long way. Watch for debris in the roadway, give trucks extra room, and if the wind is shoving your vehicle around at highway speed, slow down rather than white-knuckling through it.",
-    "Our dispatch line at (719) 425-5297 stays staffed through the storm for non-life-threatening needs: a downed branch blocking a driveway, a stranded driver who needs a hand, or damage you are not sure how to handle. For life-threatening emergencies, always call 911.",
-    "We will keep the alerts page updated through Monday evening as the wind builds and eases."
-   ]
-  },
-  {
-   "slug": "mountain-windstorm-teller",
-   "category": "weather",
-   "counties": [
-    "Teller"
-   ],
-   "station": [
-    "vanguard"
-   ],
-   "title": "Mountain windstorm: Teller County and Pikes Peak under high wind warning until midnight",
-   "dek": "Damaging winds tear through the mountains Monday, from the Rampart Range to the summit roads. Travel turns dangerous and power outages are likely.",
-   "writer": "Elena Vasquez",
-   "date": "December 20, 2026",
-   "read": 4,
-   "image": "/assets/news/news-mountain.jpg",
-   "tags": [
-    "high wind warning",
-    "teller county",
-    "pikes peak",
-    "rampart range",
-    "mountains",
-    "power outage"
-   ],
-   "body": [
-    "While the wind ramps up on the plains, it does something far worse in the mountains. A High Wind Warning covers Teller County, the Pikes Peak massif, the Rampart Range and portions of the southern Colorado mountains from 5 a.m. Monday straight through to midnight.",
-    "That is a nineteen-hour window of damaging winds, and it is exactly the kind of storm that closes mountain roads, snaps power feeds into isolated neighborhoods and leaves communities from Woodland Park to Cripple Creek and Divide without electricity for hours.",
-    "If your Monday takes you over Ute Pass, up the Frontage roads or anywhere on the Rampart Range corridor, plan around it. Motorhomes, campers, trailers and high-profile vehicles should stay off exposed mountain routes while the warning holds, and everyone else should expect debris, gusts that grab the wheel, and sudden reduced visibility when the wind picks up dust and snow off the ridgelines.",
-    "At home, the same rules as the plains apply but with sharper stakes: anything left loose becomes airborne faster in terrain funnels, so secure items the evening before, and keep phones and backup batteries charged before the wind knocks power out.",
-    "If a power line comes down near your property, stay far away and call your utility. Do not try to move a line with anything, including a pole or a vehicle. If a tree limb drops onto a house or vehicle, get people clear first and then call for help.",
-    "Our dispatch center stays staffed through the night for non-life-threatening needs across the mountain communities. For anything that threatens life or property, call 911 first.",
-    "The warning runs until midnight Monday night, so give the evening drive the same respect as the morning one."
-   ]
-  },
-  {
-   "slug": "fire-weather-watch-douglas-elbert",
-   "category": "weather",
-   "counties": [
-    "Douglas",
-    "Elbert"
-   ],
-   "station": [
-    "vanguard"
-   ],
-   "title": "Fire weather watch issued for Douglas and Elbert counties",
-   "dek": "Low humidity and strong winds Monday could let fires take off quickly in the southern metro fringes. Here is the difference between a watch and a warning.",
-   "writer": "Elena Vasquez",
-   "date": "December 20, 2026",
-   "read": 3,
-   "image": "/assets/news/news-firewatch.jpg",
-   "tags": [
-    "fire weather watch",
-    "douglas county",
-    "elbert county",
-    "fire danger"
-   ],
-   "body": [
-    "Portions of Douglas and Elbert counties are under a Fire Weather Watch for Monday morning through the afternoon, as low humidity and strong winds set the stage for fires to develop and spread rapidly.",
-    "A watch means conditions are favorable for fire weather; a warning means they are happening. Watches often get upgraded, so residents between Castle Rock and the Elbert County line should treat Monday as a fire-danger day even before any upgrade lands.",
-    "The same precautions apply: no outdoor burning, careful with equipment that throws sparks, and keep anything flammable away from heat sources. If you live on acreage, a little daylight Sunday evening spent clearing debris from around structures is worth more than any forecast.",
-    "When a fire does start in this kind of air, it moves fast and headwinds will not save you. Know two ways out of your neighborhood and keep vehicles fueled and backed in.",
-    "We will update this page and our alerts feed if the watch is upgraded to a warning."
-   ]
-  },
-  {
-   "slug": "hwy-115-fatal-crash-investigation",
-   "category": "traffic",
-   "counties": [
-    "El Paso"
-   ],
-   "station": [
-    "vanguard"
-   ],
-   "title": "Fatal crash under investigation on Highway 115 south of Colorado Springs",
-   "dek": "The collision in the Cheyenne Mountain area claimed a life and remains under investigation. What we know so far.",
-   "writer": "Dana Whitfield",
-   "date": "December 18, 2026",
-   "read": 3,
-   "image": "/assets/news/news-police.jpg",
-   "tags": [
-    "fatal crash",
-    "highway 115",
-    "cheyenne mountain",
-    "colorado state patrol",
-    "investigation"
-   ],
-   "body": [
-    "A fatal crash on Highway 115 in the Cheyenne Mountain area of El Paso County is under investigation, according to information relayed through the AxxPOC dispatch watch.",
-    "The collision was reported December 18 in the corridor south of Colorado Springs. Authorities have not released the identity of the person who died, and details about the vehicles involved and the sequence of events have not been made public. As with any crash of this kind, investigators will reconstruct the scene before releasing findings.",
-    "Highway 115 is a fast, two-to-four lane corridor that carries commuter and through traffic between Colorado Springs and the Arkansas Valley, and its curves and crossings demand full attention in any season.",
-    "That stretch has seen serious crashes before, and the pattern in the aftermath is always the same: a few days of careful driving, then habits slide back. The AxxPOC watch continues to monitor El Paso County roads for incidents, and our dispatch line answers around the clock for drivers who need non-emergency help, from a tow to a welfare check on a stalled vehicle.",
-    "If you were in the area or witnessed anything that may help investigators, contact Colorado State Patrol. For life-threatening emergencies, always call 911 first."
-   ]
-  },
-  {
-   "slug": "monday-morning-commute-winds",
-   "category": "traffic",
-   "counties": [
-    "El Paso",
-    "Teller",
-    "Douglas",
-    "Elbert",
-    "Pueblo",
-    "Fremont"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "High winds set to batter Monday's commute across the Front Range",
-   "dek": "Gusts to 60 mph arrive right on top of the morning drive. High-profile vehicles are the biggest risk, and blowing dust will cut visibility.",
-   "writer": "Dana Whitfield",
-   "date": "December 20, 2026",
-   "read": 3,
-   "image": "/assets/news/news-commute.jpg",
-   "tags": [
-    "commute",
-    "wind",
-    "high profile vehicles",
-    "i-25",
-    "us-24",
-    "road safety"
-   ],
-   "body": [
-    "Monday's morning commute is going to fight back. The wind arrives in force right on top of the drive window, with gusts building toward 60 mph in the warned counties and staying strong through the evening commute.",
-    "The most at-risk vehicles are the tall ones: box trucks, delivery vans, utility trailers, campers and anything else with a big side profile. Crosswinds on open stretches of I-25, US-24 and the plains highways will push these vehicles across lanes, and drivers unfamiliar with a loaded trailer are the ones who end up in the median.",
-    "Blowing dust is the quiet hazard. When strong winds sweep across dry December grass, visibility on east-west roads can drop from miles to car lengths in a gust, with no warning other than the sky turning brown ahead of you. If you drive into a dust wall, slow down, turn on headlights and pull fully off the roadway if you cannot see.",
-    "Give yourself an extra fifteen minutes Monday morning and check your route before you leave. Secure anything on a roof rack, close windows fully, and remember that a gust at a stoplight can shove an open car door hard enough to bend it.",
-    "AxxPOC dispatch stays on the road with you through the storm: if you end up stranded, stalled or stuck behind a hazard that needs attention, our line at (719) 425-5297 is answered 24/7. Emergencies always go to 911."
-   ]
-  },
-  {
-   "slug": "holiday-lights-pikes-peak-region",
-   "category": "events",
-   "counties": [
-    "El Paso",
-    "Teller"
-   ],
-   "station": [
-    "vanguard"
-   ],
-   "title": "Where to catch holiday lights around the Pikes Peak region this week",
-   "dek": "From downtown glow-ups to neighborhood drive-through routes, the region is lit for the season. Here is how to see it without fighting traffic.",
-   "writer": "Sarah Okafor",
-   "date": "December 20, 2026",
-   "read": 3,
-   "image": "/assets/news/news-holiday.jpg",
-   "tags": [
-    "holiday lights",
-    "christmas",
-    "events",
-    "colorado springs",
-    "manitou springs",
-    "old colorado city",
-    "family"
-   ],
-   "body": [
-    "The Pikes Peak region does not do anything halfway, and that includes holiday lights. With Christmas days away, the shopping districts and neighborhoods from Colorado Springs to Manitou Springs are glowing nightly, and there is still plenty of time to see them.",
-    "The easiest tour is the one you can walk. Old Colorado City's brick storefronts glow with string lights strung along the avenue, and the mix of shops, galleries and late-open restaurants makes it a natural evening stroll. Downtown Colorado Springs runs a similar play: lit trees, decorated storefronts and the kind of blocks where you park once and wander for an hour.",
-    "Manitou Springs turns the whole thing up a notch. The narrow streets, the lit lampposts and the mountain sitting behind town make for the most photogenic Christmas card in the region, and the walk from the eastern entrance through the downtown strips is short enough for even the smallest kids in the family.",
-    "If you would rather stay in the car, neighborhood light drives are their own tradition. Several subdivisions around the Springs go all-in every year, and a slow loop with the radio on costs nothing. Pick an area, go slow, and let the kids call the turns.",
-    "Two practical notes from the dispatch desk: the busiest light-viewing nights run the two or three evenings before Christmas, so go early in the evening rather than late, and keep an eye on parking, since the popular districts fill fast. And with Monday's windstorm on the schedule, give crews a day to re-hang anything the wind tears down before you make the trip.",
-    "Wherever you end up, if you spot a hazard, an obstruction or someone who needs help, our dispatch line at (719) 425-5297 is answered around the clock."
-   ]
-  },
-  {
-   "slug": "package-theft-season-holiday-deliveries",
-   "category": "public-safety",
-   "counties": [
-    "El Paso",
-    "Teller",
-    "Elbert",
-    "Douglas",
-    "Pueblo",
-    "Otero",
-    "Fremont",
-    "Las Animas",
-    "Huerfano",
-    "Crowley",
-    "Bent"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "Package theft season: how to keep holiday deliveries off porches and out of sight",
-   "dek": "December is prime time for porch pirates. These are the habits that actually cut your risk, from dispatchers who see the aftermath.",
-   "writer": "Marcus Reyes",
-   "date": "December 20, 2026",
-   "read": 3,
-   "image": "/assets/news/news-packages.jpg",
-   "tags": [
-    "package theft",
-    "porch pirates",
-    "holidays",
-    "home security",
-    "deliveries",
-    "crime prevention"
-   ],
-   "body": [
-    "Every December the same crime wave rolls through the region, and it does not need a crowbar: porch pirates follow delivery trucks and take packages off porches within minutes of a drop. Dispatchers across the Front Range hear about it all season, and the pattern is always the same, so the prevention list is worth an annual refresher.",
-    "First, shrink the window. Most thefts happen within minutes of delivery, so the goal is simple: do not let a package sit visible overnight. Track your deliveries, ask a neighbor to grab them, or have packages held for pickup at the shipper's counter or a locker. If you order at work, ship to work.",
-    "Second, manage what the street can see. A box with a brand name through the window is an invitation. Signs of nobody home, an overflowing mailbox and a pile of newspapers do the rest. Pause newspaper and mail delivery when you travel, and put lights on a timer so the house does not go dark.",
-    "Third, use your people. Neighborhood group chats work: a simple 'I am expecting a delivery today' heads-up means someone keeps an eye out, and most recovered packages on any street were rescued by a neighbor who saw someone acting off.",
-    "Fourth, if a theft happens anyway, report it. File a police report for the record, ask the shipper about a claim, and share what you saw with your neighbors so the next street does not get hit the same way. Check for cameras, including doorbell video from nearby homes, before the footage rolls off.",
-    "And one dispatcher's note for the season: if you see someone taking packages off a porch that is not theirs, do not confront them. Note the description, the vehicle and the direction of travel, and call 911. For everything else, AxxPOC dispatch answers around the clock at (719) 425-5297."
-   ]
-  },
-  {
-   "slug": "windstorm-prep-checklist",
-   "category": "community",
-   "counties": [
-    "El Paso",
-    "Teller",
-    "Elbert",
-    "Douglas",
-    "Pueblo",
-    "Fremont"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "Windstorm prep: a ten-minute checklist for your home and family",
-   "dek": "Damaging winds arrive Monday. This is the short list that keeps your property, your car and your plans intact.",
-   "writer": "Naomi Kim",
-   "date": "December 20, 2026",
-   "read": 3,
-   "image": "/assets/news/news-redflag.jpg",
-   "tags": [
-    "windstorm",
-    "preparedness",
-    "home safety",
-    "checklist",
-    "power outage"
-   ],
-   "body": [
-    "A windstorm is the rare emergency that gives you a full evening of warning, which makes the prep easy and the regret avoidable. With warnings covering most of the region Monday, here is the short version of the list our dispatchers would run if they had your address.",
-    "Outside, walk the yard. Trash cans, patio chairs, planters, garden tools, recycling bins and anything plastic or light goes inside the garage or strapped down. Close and latch the garage door. Take down or secure flags, banners, tarps and awnings. If you have a trampoline, flip or anchor it; unsecured trampolines are the region's unofficial windstorm weathervane.",
-    "Inside, think about power. Charge phones, laptops and battery banks tonight, and find your flashlights before you need them rather than by phone-light. Keep the refrigerator and freezer closed if power fails, and if anyone in the house relies on powered medical equipment, make a plan tonight, not during the outage.",
-    "For the car, fuel up or charge up Sunday night, park away from trees if you can, and clear the loose items out of the truck bed. On the road Monday, expect debris, watch for high-profile vehicles wrestling with crosswinds, and slow down when the gusts start steering.",
-    "Finally, know how to reach help. Life-threatening emergencies go to 911, always. For everything else, including downed limbs, blocked driveways, stranded drivers and damage you are not sure how to handle, AxxPOC dispatch answers around the clock at (719) 425-5297, and the alerts page carries every warning and update as conditions change.",
-    "Ten minutes Sunday night is cheap insurance. Do the walk, charge the batteries, and let Monday do its worst."
-   ]
-  }
- ],
- "updated": "2026-12-21T00:16:00-07:00"
+  "articles": [
+    {
+      "slug": "red-flag-warning-monday",
+      "category": "weather",
+      "counties": [
+        "El Paso",
+        "Fremont",
+        "Pueblo",
+        "Huerfano",
+        "Las Animas"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Red Flag Warning: extreme fire danger Monday across the Pikes Peak region",
+      "dek": "Gusts to 55 mph and humidity as low as 12% mean any fire that starts can spread fast. Here is what the warning covers and what to do about it.",
+      "writer": "Elena Vasquez",
+      "date": "December 20, 2026",
+      "read": 4,
+      "image": "/assets/news/news-redflag.jpg",
+      "tags": [
+        "red flag warning",
+        "fire weather",
+        "national weather service",
+        "el paso county",
+        "fremont county",
+        "pueblo county",
+        "huerfano county",
+        "las animas county"
+      ],
+      "body": [
+        "The National Weather Service has issued a Red Flag Warning for parts of the Pikes Peak region from 9 a.m. to 6 p.m. Monday, and the conditions behind it are about as flammable as Colorado grass gets in December.",
+        "Forecasters expect wind gusts up to 55 mph paired with relative humidity dropping as low as 12 percent. When those two meet dry fuels, the math is simple: any fire that starts will spread rapidly and will be difficult to control until the wind lies down.",
+        "The warning covers southern El Paso County, Fremont County, Pueblo County, Huerfano County and western Las Animas County. That stretch includes communities from the Fountain Valley south through Pueblo and west toward the Arkansas Valley.",
+        "What does a Red Flag Warning actually ask of you? In short: do not give a fire a chance to start. That means no outdoor burning of any kind, no campfires, no burning of yard waste or ditch trash, and no fireworks, which are illegal anyway but worth repeating on a day like this.",
+        "Everyday activity matters more than most people realize. A trailer chain dragging and throwing sparks, a hot exhaust pipe parked over dry grass, or a cigarette tossed from a car window can all start a grass fire in seconds in conditions like Monday's. If you are towing or driving through grassy country, check your equipment and use your ashtray.",
+        "Around the house and property, the checklist is quick. Move vehicles and equipment off dry vegetation. Secure or roll up tarps, flags and anything else the wind can tear loose. Keep a garden hose connected and reachable, and make sure you know how to shut off gas and electricity if a fire gets close.",
+        "If you see smoke and you are not sure where it is coming from, call 911 first. Fire agencies would rather roll on a false alarm than lose twenty minutes to a late report. For non-life-threatening questions or help coordinating a response, our dispatch line at (719) 425-5297 is staffed around the clock.",
+        "The AxxPOC dispatch center will be watching conditions through the warning window, and any change to the fire weather picture will show up first on our alerts page. Stay aware Monday, and keep anything that can burn far away from anything that burns hot."
+      ]
+    },
+    {
+      "slug": "high-wind-warning-front-range",
+      "category": "weather",
+      "counties": [
+        "El Paso",
+        "Pueblo"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Damaging winds up to 60 mph take aim at El Paso and Pueblo counties Monday",
+      "dek": "The High Wind Warning runs 10 a.m. to 7 p.m. Power outages, downed trees and hazardous driving are all on the table.",
+      "writer": "Elena Vasquez",
+      "date": "December 20, 2026",
+      "read": 4,
+      "image": "/assets/news/news-highwind.jpg",
+      "tags": [
+        "high wind warning",
+        "wind",
+        "power outage",
+        "el paso county",
+        "pueblo county",
+        "i-25"
+      ],
+      "body": [
+        "A High Wind Warning is in effect for El Paso and Pueblo counties from 10 a.m. to 7 p.m. Monday, and forecasters are calling for gusts near 60 mph at the strongest spots along the Front Range.",
+        "Wind at that strength is more than a nuisance. Trees come down, power lines slap together and fail, semi trucks get shoved across lanes, and unsecured items around the yard turn into projectiles. The weather service flags power outages, downed trees and hazardous driving as the main threats in this warning.",
+        "The timing matters. The worst winds build through late morning and hold through the afternoon commute, which means the drive home Monday will be the hardest part of the day. High-profile vehicles, including box trucks, campers and anything towing a trailer, will feel crosswinds hard, especially on open stretches of I-25 and east-west roads out on the plains.",
+        "Before the wind arrives, do a ten-minute walk around your property. Bring in trash cans, patio furniture, planters and anything else light enough to tumble. If you have a trampoline, anchor it or lay it flat; every windstorm produces a handful of trampoline-in-the-neighbor's-yard stories. Close and latch garage doors, which act like sails when the gusts hit.",
+        "If the power goes out, keep refrigerator and freezer doors closed and use flashlights rather than candles. Never run a generator indoors, in a garage or near a window, and keep space heaters three feet away from anything flammable. Report outages and downed lines to your utility, and never approach a line that is down, even if it looks dead.",
+        "On the road, two hands on the wheel and a lighter right foot go a long way. Watch for debris in the roadway, give trucks extra room, and if the wind is shoving your vehicle around at highway speed, slow down rather than white-knuckling through it.",
+        "Our dispatch line at (719) 425-5297 stays staffed through the storm for non-life-threatening needs: a downed branch blocking a driveway, a stranded driver who needs a hand, or damage you are not sure how to handle. For life-threatening emergencies, always call 911.",
+        "We will keep the alerts page updated through Monday evening as the wind builds and eases."
+      ]
+    },
+    {
+      "slug": "mountain-windstorm-teller",
+      "category": "weather",
+      "counties": [
+        "Teller"
+      ],
+      "station": [
+        "vanguard"
+      ],
+      "title": "Mountain windstorm: Teller County and Pikes Peak under high wind warning until midnight",
+      "dek": "Damaging winds tear through the mountains Monday, from the Rampart Range to the summit roads. Travel turns dangerous and power outages are likely.",
+      "writer": "Elena Vasquez",
+      "date": "December 20, 2026",
+      "read": 4,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "high wind warning",
+        "teller county",
+        "pikes peak",
+        "rampart range",
+        "mountains",
+        "power outage"
+      ],
+      "body": [
+        "While the wind ramps up on the plains, it does something far worse in the mountains. A High Wind Warning covers Teller County, the Pikes Peak massif, the Rampart Range and portions of the southern Colorado mountains from 5 a.m. Monday straight through to midnight.",
+        "That is a nineteen-hour window of damaging winds, and it is exactly the kind of storm that closes mountain roads, snaps power feeds into isolated neighborhoods and leaves communities from Woodland Park to Cripple Creek and Divide without electricity for hours.",
+        "If your Monday takes you over Ute Pass, up the Frontage roads or anywhere on the Rampart Range corridor, plan around it. Motorhomes, campers, trailers and high-profile vehicles should stay off exposed mountain routes while the warning holds, and everyone else should expect debris, gusts that grab the wheel, and sudden reduced visibility when the wind picks up dust and snow off the ridgelines.",
+        "At home, the same rules as the plains apply but with sharper stakes: anything left loose becomes airborne faster in terrain funnels, so secure items the evening before, and keep phones and backup batteries charged before the wind knocks power out.",
+        "If a power line comes down near your property, stay far away and call your utility. Do not try to move a line with anything, including a pole or a vehicle. If a tree limb drops onto a house or vehicle, get people clear first and then call for help.",
+        "Our dispatch center stays staffed through the night for non-life-threatening needs across the mountain communities. For anything that threatens life or property, call 911 first.",
+        "The warning runs until midnight Monday night, so give the evening drive the same respect as the morning one."
+      ]
+    },
+    {
+      "slug": "fire-weather-watch-douglas-elbert",
+      "category": "weather",
+      "counties": [
+        "Douglas",
+        "Elbert"
+      ],
+      "station": [
+        "vanguard"
+      ],
+      "title": "Fire weather watch issued for Douglas and Elbert counties",
+      "dek": "Low humidity and strong winds Monday could let fires take off quickly in the southern metro fringes. Here is the difference between a watch and a warning.",
+      "writer": "Elena Vasquez",
+      "date": "December 20, 2026",
+      "read": 3,
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "fire weather watch",
+        "douglas county",
+        "elbert county",
+        "fire danger"
+      ],
+      "body": [
+        "Portions of Douglas and Elbert counties are under a Fire Weather Watch for Monday morning through the afternoon, as low humidity and strong winds set the stage for fires to develop and spread rapidly.",
+        "A watch means conditions are favorable for fire weather; a warning means they are happening. Watches often get upgraded, so residents between Castle Rock and the Elbert County line should treat Monday as a fire-danger day even before any upgrade lands.",
+        "The same precautions apply: no outdoor burning, careful with equipment that throws sparks, and keep anything flammable away from heat sources. If you live on acreage, a little daylight Sunday evening spent clearing debris from around structures is worth more than any forecast.",
+        "When a fire does start in this kind of air, it moves fast and headwinds will not save you. Know two ways out of your neighborhood and keep vehicles fueled and backed in.",
+        "We will update this page and our alerts feed if the watch is upgraded to a warning."
+      ]
+    },
+    {
+      "slug": "hwy-115-fatal-crash-investigation",
+      "category": "traffic",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard"
+      ],
+      "title": "Fatal crash under investigation on Highway 115 south of Colorado Springs",
+      "dek": "The collision in the Cheyenne Mountain area claimed a life and remains under investigation. What we know so far.",
+      "writer": "Dan Whitfield",
+      "date": "December 18, 2026",
+      "read": 3,
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "fatal crash",
+        "highway 115",
+        "cheyenne mountain",
+        "colorado state patrol",
+        "investigation"
+      ],
+      "body": [
+        "A fatal crash on Highway 115 in the Cheyenne Mountain area of El Paso County is under investigation, according to information relayed through the AxxPOC dispatch watch.",
+        "The collision was reported December 18 in the corridor south of Colorado Springs. Authorities have not released the identity of the person who died, and details about the vehicles involved and the sequence of events have not been made public. As with any crash of this kind, investigators will reconstruct the scene before releasing findings.",
+        "Highway 115 is a fast, two-to-four lane corridor that carries commuter and through traffic between Colorado Springs and the Arkansas Valley, and its curves and crossings demand full attention in any season.",
+        "That stretch has seen serious crashes before, and the pattern in the aftermath is always the same: a few days of careful driving, then habits slide back. The AxxPOC watch continues to monitor El Paso County roads for incidents, and our dispatch line answers around the clock for drivers who need non-emergency help, from a tow to a welfare check on a stalled vehicle.",
+        "If you were in the area or witnessed anything that may help investigators, contact Colorado State Patrol. For life-threatening emergencies, always call 911 first."
+      ]
+    },
+    {
+      "slug": "monday-morning-commute-winds",
+      "category": "traffic",
+      "counties": [
+        "El Paso",
+        "Teller",
+        "Douglas",
+        "Elbert",
+        "Pueblo",
+        "Fremont"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "High winds set to batter Monday's commute across the Front Range",
+      "dek": "Gusts to 60 mph arrive right on top of the morning drive. High-profile vehicles are the biggest risk, and blowing dust will cut visibility.",
+      "writer": "Dan Whitfield",
+      "date": "December 20, 2026",
+      "read": 3,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "commute",
+        "wind",
+        "high profile vehicles",
+        "i-25",
+        "us-24",
+        "road safety"
+      ],
+      "body": [
+        "Monday's morning commute is going to fight back. The wind arrives in force right on top of the drive window, with gusts building toward 60 mph in the warned counties and staying strong through the evening commute.",
+        "The most at-risk vehicles are the tall ones: box trucks, delivery vans, utility trailers, campers and anything else with a big side profile. Crosswinds on open stretches of I-25, US-24 and the plains highways will push these vehicles across lanes, and drivers unfamiliar with a loaded trailer are the ones who end up in the median.",
+        "Blowing dust is the quiet hazard. When strong winds sweep across dry December grass, visibility on east-west roads can drop from miles to car lengths in a gust, with no warning other than the sky turning brown ahead of you. If you drive into a dust wall, slow down, turn on headlights and pull fully off the roadway if you cannot see.",
+        "Give yourself an extra fifteen minutes Monday morning and check your route before you leave. Secure anything on a roof rack, close windows fully, and remember that a gust at a stoplight can shove an open car door hard enough to bend it.",
+        "AxxPOC dispatch stays on the road with you through the storm: if you end up stranded, stalled or stuck behind a hazard that needs attention, our line at (719) 425-5297 is answered 24/7. Emergencies always go to 911."
+      ]
+    },
+    {
+      "slug": "holiday-lights-pikes-peak-region",
+      "category": "events",
+      "counties": [
+        "El Paso",
+        "Teller"
+      ],
+      "station": [
+        "vanguard"
+      ],
+      "title": "Where to catch holiday lights around the Pikes Peak region this week",
+      "dek": "From downtown glow-ups to neighborhood drive-through routes, the region is lit for the season. Here is how to see it without fighting traffic.",
+      "writer": "Sarah Okafor",
+      "date": "December 20, 2026",
+      "read": 3,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "holiday lights",
+        "christmas",
+        "events",
+        "colorado springs",
+        "manitou springs",
+        "old colorado city",
+        "family"
+      ],
+      "body": [
+        "The Pikes Peak region does not do anything halfway, and that includes holiday lights. With Christmas days away, the shopping districts and neighborhoods from Colorado Springs to Manitou Springs are glowing nightly, and there is still plenty of time to see them.",
+        "The easiest tour is the one you can walk. Old Colorado City's brick storefronts glow with string lights strung along the avenue, and the mix of shops, galleries and late-open restaurants makes it a natural evening stroll. Downtown Colorado Springs runs a similar play: lit trees, decorated storefronts and the kind of blocks where you park once and wander for an hour.",
+        "Manitou Springs turns the whole thing up a notch. The narrow streets, the lit lampposts and the mountain sitting behind town make for the most photogenic Christmas card in the region, and the walk from the eastern entrance through the downtown strips is short enough for even the smallest kids in the family.",
+        "If you would rather stay in the car, neighborhood light drives are their own tradition. Several subdivisions around the Springs go all-in every year, and a slow loop with the radio on costs nothing. Pick an area, go slow, and let the kids call the turns.",
+        "Two practical notes from the dispatch desk: the busiest light-viewing nights run the two or three evenings before Christmas, so go early in the evening rather than late, and keep an eye on parking, since the popular districts fill fast. And with Monday's windstorm on the schedule, give crews a day to re-hang anything the wind tears down before you make the trip.",
+        "Wherever you end up, if you spot a hazard, an obstruction or someone who needs help, our dispatch line at (719) 425-5297 is answered around the clock."
+      ]
+    },
+    {
+      "slug": "package-theft-season-holiday-deliveries",
+      "category": "public-safety",
+      "counties": [
+        "El Paso",
+        "Teller",
+        "Elbert",
+        "Douglas",
+        "Pueblo",
+        "Otero",
+        "Fremont",
+        "Las Animas",
+        "Huerfano",
+        "Crowley",
+        "Bent"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Package theft season: how to keep holiday deliveries off porches and out of sight",
+      "dek": "December is prime time for porch pirates. These are the habits that actually cut your risk, from dispatchers who see the aftermath.",
+      "writer": "Marcus Reyes",
+      "date": "December 20, 2026",
+      "read": 3,
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "package theft",
+        "porch pirates",
+        "holidays",
+        "home security",
+        "deliveries",
+        "crime prevention"
+      ],
+      "body": [
+        "Every December the same crime wave rolls through the region, and it does not need a crowbar: porch pirates follow delivery trucks and take packages off porches within minutes of a drop. Dispatchers across the Front Range hear about it all season, and the pattern is always the same, so the prevention list is worth an annual refresher.",
+        "First, shrink the window. Most thefts happen within minutes of delivery, so the goal is simple: do not let a package sit visible overnight. Track your deliveries, ask a neighbor to grab them, or have packages held for pickup at the shipper's counter or a locker. If you order at work, ship to work.",
+        "Second, manage what the street can see. A box with a brand name through the window is an invitation. Signs of nobody home, an overflowing mailbox and a pile of newspapers do the rest. Pause newspaper and mail delivery when you travel, and put lights on a timer so the house does not go dark.",
+        "Third, use your people. Neighborhood group chats work: a simple 'I am expecting a delivery today' heads-up means someone keeps an eye out, and most recovered packages on any street were rescued by a neighbor who saw someone acting off.",
+        "Fourth, if a theft happens anyway, report it. File a police report for the record, ask the shipper about a claim, and share what you saw with your neighbors so the next street does not get hit the same way. Check for cameras, including doorbell video from nearby homes, before the footage rolls off.",
+        "And one dispatcher's note for the season: if you see someone taking packages off a porch that is not theirs, do not confront them. Note the description, the vehicle and the direction of travel, and call 911. For everything else, AxxPOC dispatch answers around the clock at (719) 425-5297."
+      ]
+    },
+    {
+      "slug": "windstorm-prep-checklist",
+      "category": "public-safety",
+      "counties": [
+        "El Paso",
+        "Teller",
+        "Elbert",
+        "Douglas",
+        "Pueblo",
+        "Fremont"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Windstorm prep: a ten-minute checklist for your home and family",
+      "dek": "Damaging winds arrive Monday. This is the short list that keeps your property, your car and your plans intact.",
+      "writer": "Marcus Reyes",
+      "date": "December 20, 2026",
+      "read": 3,
+      "image": "/assets/news/news-redflag.jpg",
+      "tags": [
+        "windstorm",
+        "preparedness",
+        "home safety",
+        "checklist",
+        "power outage"
+      ],
+      "body": [
+        "A windstorm is the rare emergency that gives you a full evening of warning, which makes the prep easy and the regret avoidable. With warnings covering most of the region Monday, here is the short version of the list our dispatchers would run if they had your address.",
+        "Outside, walk the yard. Trash cans, patio chairs, planters, garden tools, recycling bins and anything plastic or light goes inside the garage or strapped down. Close and latch the garage door. Take down or secure flags, banners, tarps and awnings. If you have a trampoline, flip or anchor it; unsecured trampolines are the region's unofficial windstorm weathervane.",
+        "Inside, think about power. Charge phones, laptops and battery banks tonight, and find your flashlights before you need them rather than by phone-light. Keep the refrigerator and freezer closed if power fails, and if anyone in the house relies on powered medical equipment, make a plan tonight, not during the outage.",
+        "For the car, fuel up or charge up Sunday night, park away from trees if you can, and clear the loose items out of the truck bed. On the road Monday, expect debris, watch for high-profile vehicles wrestling with crosswinds, and slow down when the gusts start steering.",
+        "Finally, know how to reach help. Life-threatening emergencies go to 911, always. For everything else, including downed limbs, blocked driveways, stranded drivers and damage you are not sure how to handle, AxxPOC dispatch answers around the clock at (719) 425-5297, and the alerts page carries every warning and update as conditions change.",
+        "Ten minutes Sunday night is cheap insurance. Do the walk, charge the batteries, and let Monday do its worst."
+      ]
+    }
+  ],
+  "updated": "2026-12-21T00:16:00-07:00"
 }
