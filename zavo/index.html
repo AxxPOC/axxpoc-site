@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZAVO - Shop everything. Sellers you can trust.</title>
+<meta name="description" content="ZAVO is a multi-seller marketplace from AxxPOC: tactical gear, toys, home goods and holiday finds from sellers you can trust.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23b6ff2e'/><text x='16' y='22' font-size='16' font-weight='800' text-anchor='middle' fill='%230b0b0b'>Z</text></svg>">
+<style>
+:root{--bg:#0b0b0b;--panel:#131313;--panel2:#181818;--line:#262626;--txt:#f2f2f2;--mut:#9a9a9a;--acc:#b6ff2e;--acc-d:#8fd417;--red:#ff5a4e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:20;background:#0e0e0e;border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:14px;padding:10px 18px;max-width:1280px;margin:0 auto}
+.logo{font-size:22px;font-weight:800;letter-spacing:2px;color:var(--txt)}.logo b{color:var(--acc)}
+.logo small{display:block;font-size:10px;font-weight:400;letter-spacing:.5px;color:var(--mut);margin-top:-2px}
+#q{flex:1;max-width:560px;padding:10px 14px;border-radius:9px;border:1px solid var(--line);background:#0b0b0b;color:var(--txt);font-size:15px}
+.hbtn{padding:9px 14px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);color:var(--txt);font-weight:600;cursor:pointer;white-space:nowrap}
+.hbtn.acc{background:var(--acc);color:#0b0b0b;border-color:var(--acc)}
+.badge{display:inline-block;min-width:18px;text-align:center;background:var(--acc);color:#0b0b0b;border-radius:9px;padding:0 5px;font-size:12px;font-weight:800;margin-left:4px}
+nav.cats{display:flex;gap:8px;padding:10px 18px;max-width:1280px;margin:0 auto;overflow-x:auto}
+.chip{padding:7px 14px;border-radius:20px;border:1px solid var(--line);background:var(--panel);color:var(--txt);cursor:pointer;font-size:13.5px;white-space:nowrap}
+.chip.on{background:var(--acc);color:#0b0b0b;border-color:var(--acc);font-weight:700}
+main{max-width:1280px;margin:0 auto;padding:18px}
+.hero{background:linear-gradient(135deg,#141414,#1c1c05);border:1px solid var(--line);border-radius:14px;padding:26px 24px;margin-bottom:18px}
+.hero h1{margin:0 0 6px;font-size:26px}.hero p{margin:0;color:var(--mut);max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:border-color .15s}
+.card:hover{border-color:var(--acc-d)}
+.card .im{background:#fff;display:block;aspect-ratio:1/1}.card .im img{width:100%;height:100%;object-fit:cover;display:block}
+.card .bd{padding:10px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .nm{font-weight:600;font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .pr{font-size:17px;font-weight:800;color:var(--acc)}
+.card .of{font-size:12px;color:var(--mut)}
+.card .br{font-size:11.5px;color:var(--mut)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:12px}
+.pd{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:26px}
+.pd .im{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.pd .im img{width:100%;display:block}
+.pd h1{font-size:24px;margin:0 0 6px}
+.big{font-size:30px;font-weight:800;color:var(--acc)}
+.offers{margin-top:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.offers h3{margin:0;padding:10px 14px;background:var(--panel2);font-size:13px;letter-spacing:.5px;color:var(--mut);border-bottom:1px solid var(--line)}
+.orow{display:flex;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.orow:last-child{border-bottom:0}
+.orow .sn{font-weight:700}
+.orow .rt{color:#e8c34a;font-size:13px}
+.orow .sh{color:var(--mut);font-size:13px}
+.orow .op{margin-left:auto;font-weight:800}
+.obtn{padding:7px 14px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#0b0b0b;font-weight:700;cursor:pointer}
+.h2{font-size:20px;margin:26px 0 10px}
+.note{color:var(--mut);font-size:13px}
+.slist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:12px}
+.scard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.scard .nm{font-weight:800;font-size:16px}
+.scard .rt{color:#e8c34a;font-size:13px;margin:2px 0 6px}
+.scard p{margin:0;font-size:13px;color:var(--mut)}
+.plan{max-width:640px}
+.plan .box{background:var(--panel);border:1px solid var(--acc);border-radius:14px;padding:22px}
+.plan .big{font-size:34px}
+.plan ul{margin:12px 0;padding-left:20px;color:var(--mut)}
+.plan li{margin:5px 0}
+.form{display:flex;flex-direction:column;gap:10px;max-width:420px;margin-top:16px}
+.form input,.form textarea{padding:11px 13px;border-radius:9px;border:1px solid var(--line);background:#0b0b0b;color:var(--txt);font:inherit}
+.form .err{color:var(--red);font-size:13px}
+.form .ok{color:var(--acc);font-size:14px;font-weight:600}
+table.cart{width:100%;border-collapse:collapse}
+table.cart td,table.cart th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.qty{display:inline-flex;align-items:center;gap:8px}
+.qty button{width:26px;height:26px;border-radius:7px;border:1px solid var(--line);background:var(--panel2);color:var(--txt);cursor:pointer;font-weight:700}
+.cartwrap{display:grid;grid-template-columns:1fr 300px;gap:20px;align-items:start}
+.sumbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;position:sticky;top:70px}
+.sumbox .row{display:flex;justify-content:space-between;margin:6px 0}
+.sumbox .tot{font-size:19px;font-weight:800;color:var(--acc);border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.empty{color:var(--mut);padding:30px 0;text-align:center}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 18px;color:var(--mut);font-size:13px}
+footer .fin{max-width:1280px;margin:0 auto;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+@media(max-width:860px){.pd{grid-template-columns:1fr}.cartwrap{grid-template-columns:1fr}.sumbox{position:static}.hrow{flex-wrap:wrap}}
+</style></head><body>
+<header>
+ <div class="hrow">
+  <a class="logo" href="#/">ZAV<b>O</b><small>an AxxPOC marketplace</small></a>
+  <input id="q" placeholder="Search ZAVO" oninput="onSearch()">
+  <a class="hbtn" href="#/sell">Sell on ZAVO</a>
+  <button class="hbtn acc" onclick="go('#/cart')">Cart<span class="badge" id="cbadge">0</span></button>
+ </div>
+ <nav class="cats" id="cats"></nav>
+</header>
+<main id="view"></main>
+<footer><div class="fin">
+ <b style="color:var(--txt)">ZAVO</b><span>an AxxPOC marketplace</span>
+ <a href="#/sell">Sell on ZAVO</a><a href="https://axxpoc.com">AxxPOC</a><a href="https://express.axxpoc.com">Axx Express</a>
+ <span style="margin-left:auto">Questions? Dispatch line (719) 425-5297</span>
+</div></footer>
+<script>
+var D=null,CAT='All',SORT='featured';
+var API='https://axx-express-pay.jacobuslucasbrandt.workers.dev';
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function money(n){return '$'+n.toFixed(2)}
+function cart(){try{return JSON.parse(localStorage.getItem('zavo_cart')||'{}')}catch(e){return{}}}
+function saveCart(c){localStorage.setItem('zavo_cart',JSON.stringify(c));renderBadge()}
+function cartCount(){var c=cart(),n=0;for(var k in c)n+=c[k];return n}
+function renderBadge(){document.getElementById('cbadge').textContent=cartCount()}
+function addToCart(slug,qty){var c=cart();c[slug]=(c[slug]||0)+(qty||1);saveCart(c);toast('Added to cart')}
+function toast(msg){var t=document.createElement('div');t.textContent=msg;t.style.cssText='position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--acc);color:#0b0b0b;font-weight:700;padding:10px 18px;border-radius:20px;z-index:99';document.body.appendChild(t);setTimeout(function(){t.remove()},1600)}
+function go(h){location.hash=h}
+function P(slug){return (D&&D.products||[]).find(function(p){return p.slug===slug})}
+function BR(slug){return (D&&D.brands||[]).find(function(b){return b.slug===slug})}
+function SL(slug){return (D&&D.sellers||[]).find(function(s){return s.slug===slug})}
+function stars(r){return '&#9733;'.repeat(Math.round(r))+'<span style="color:var(--mut)">'+r.toFixed(1)+'</span>'}
+function onSearch(){CAT='All';renderCats();route()}
+function filtered(){
+ var q=(document.getElementById('q').value||'').toLowerCase().trim();
+ var list=(D.products||[]).filter(function(p){
+  if(CAT!=='All'&&p.cat!==CAT)return false;
+  if(!q)return true;
+  var b=(BR(p.brand)||{}).name||'';
+  return (p.name+' '+p.desc+' '+b).toLowerCase().indexOf(q)!==-1;
+ });
+ if(SORT==='plow')list.sort(function(a,b){return a.price-b.price});
+ if(SORT==='phigh')list.sort(function(a,b){return b.price-a.price});
+ return list}
+function card(p){var n=(p.offers||[]).length;
+ return '<div class="card" onclick="go(\'#/p/'+p.slug+'\')">'+
+ '<span class="im"><img loading="lazy" src="'+esc(p.img)+'" alt="'+esc(p.name)+'"></span>'+
+ '<div class="bd"><div class="nm">'+esc(p.name)+'</div><div class="pr">'+money(p.price)+'</div>'+
+ '<div class="of">'+(n>1?n+' sellers':'1 seller')+'</div><div class="br">'+esc((BR(p.brand)||{}).name||'')+'</div></div></div>'}
+function grid(list){return '<div class="grid">'+list.map(card).join('')+'</div>'}
+function renderCats(){
+ var cats=['All'].concat((D.cats||[]));
+ document.getElementById('cats').innerHTML=cats.map(function(c){
+  return '<button class="chip'+(CAT===c?' on':'')+'" onclick="CAT=\''+esc(c)+'\';renderCats();route()">'+esc(c)+'</button>'}).join('')+
+ '<span style="margin-left:auto"><select id="sortsel" onchange="SORT=this.value;route()" style="background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:7px 10px">'+
+ [['featured','Featured'],['plow','Price: low to high'],['phigh','Price: high to low']].map(function(o){return '<option value="'+o[0]+'"'+(SORT===o[0]?' selected':'')+'>'+o[1]+'</option>'}).join('')+'</select></span>'}
+function vHome(){
+ var list=filtered();
+ return '<div class="hero"><h1>Shop everything. Sellers you can trust.</h1>'+
+ '<p>ZAVO brings every seller onto one storefront: tactical gear, toys, home goods and holiday finds. Compare sellers on every product, checkout once.</p></div>'+
+ '<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px"><h2 class="h2" style="margin:0">'+list.length+' products</h2><a href="#/sell">Become a seller &rarr;</a></div>'+
+ grid(list)}
+function vProduct(slug){
+ var p=P(slug);if(!p)return '<div class="empty">Product not found. <a href="#/">Back to ZAVO</a></div>';
+ var b=BR(p.brand);
+ var offers=(p.offers||[]).slice().sort(function(x,y){return (x.prime===y.prime)?0:(x.prime?-1:1)});
+ return '<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; <a href="#/b/'+p.brand+'">'+esc(b?b.name:'')+'</a> &rsaquo; '+esc(p.name)+'</div>'+
+ '<div class="pd"><div class="im"><img src="'+esc(p.img)+'" alt="'+esc(p.name)+'"></div>'+
+ '<div><h1>'+esc(p.name)+'</h1><div style="margin:4px 0">by <a href="#/b/'+p.brand+'">'+esc(b?b.name:'')+'</a></div>'+
+ '<div class="big">'+money(p.price)+'</div><div class="note">'+(p.offers||[]).length+' seller'+((p.offers||[]).length>1?'s':'')+' &middot; '+esc(p.cat)+'</div>'+
+ '<div class="offers"><h3>OTHER SELLERS ON ZAVO</h3>'+offers.map(function(o){var s=SL(o.s)||{name:o.s,rating:4.5};
+  return '<div class="orow"><div><div class="sn"><a href="#/s/'+o.s+'">'+esc(s.name)+'</a></div>'+
+  '<div class="rt">'+stars(s.rating||4.5)+'</div><div class="sh">'+esc(o.ship)+(o.prime?' &middot; fulfilled by ZAVO':'')+'</div></div>'+
+  '<div class="op">'+money(p.price)+'</div><button class="obtn" onclick="addToCart(\''+p.slug+'\')">Add to cart</button></div>'}).join('')+'</div>'+
+ '<h2 class="h2">About this item</h2><p style="max-width:640px">'+esc(p.desc)+'</p></div></div>'}
+function vBrand(slug){
+ var b=BR(slug);if(!b)return '<div class="empty">Brand not found. <a href="#/">Back to ZAVO</a></div>';
+ var list=(D.products||[]).filter(function(p){return p.brand===slug});
+ return '<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; Brands</div><h1 style="margin:0">'+esc(b.name)+'</h1>'+
+ '<p class="note">'+esc(b.blurb||'')+'</p><h2 class="h2">'+list.length+' products</h2>'+grid(list)}
+function vSeller(slug){
+ var s=SL(slug);if(!s)return '<div class="empty">Seller not found. <a href="#/">Back to ZAVO</a></div>';
+ var list=(D.products||[]).filter(function(p){return (p.offers||[]).some(function(o){return o.s===slug})});
+ return '<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; Sellers</div>'+
+ '<h1 style="margin:0">'+esc(s.name)+'</h1><div class="rt" style="color:#e8c34a">'+stars(s.rating||4.5)+'</div>'+
+ '<p class="note">'+esc(s.blurb||'')+'</p><h2 class="h2">'+list.length+' listings</h2>'+grid(list)}
+function vSellersAll(){
+ return '<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; Sellers</div><h1 style="margin:0">All sellers</h1>'+
+ '<div class="slist">'+(D.sellers||[]).map(function(s){return '<div class="scard" onclick="go(\'#/s/'+s.slug+'\')" style="cursor:pointer"><div class="nm">'+esc(s.name)+'</div><div class="rt">'+stars(s.rating||4.5)+'</div><p>'+esc(s.blurb||'')+'</p></div>'}).join('')+'</div>'}
+function vSell(){
+ return '<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; Sell</div><div class="plan"><h1 style="margin:0 0 10px">Sell on ZAVO</h1>'+
+ '<div class="box"><div style="display:flex;gap:24px;flex-wrap:wrap;align-items:baseline"><div><div class="big">$9.99<span style="font-size:15px;color:var(--mut)">/mo</span></div><div class="note">flat monthly plan</div></div>'+
+ '<div><div class="big">5%<span style="font-size:15px;color:var(--mut)"> per sale</span></div><div class="note">seller fee, nothing hidden</div></div></div>'+
+ '<ul><li>Your own seller page on ZAVO with your ratings</li><li>List on any product and price your own offers</li><li>ZAVO handles checkout, payment and order routing</li><li>No listing fees, no listing caps</li></ul>'+
+ '<div id="sellwrap"><div class="form"><input id="sn" placeholder="Store name"><input id="se" type="email" placeholder="Email"><input id="sp" placeholder="Phone (optional)">'+
+ '<div class="err" id="serr"></div><button class="hbtn acc" onclick="sellSubmit()" style="align-self:flex-start">Start selling</button></div></div></div>'+
+ '<p class="note" style="margin-top:12px">Questions? Call dispatch at (719) 425-5297.</p></div>'}
+function sellSubmit(){
+ var n=document.getElementById('sn').value.trim(),e=document.getElementById('se').value.trim();
+ var err=document.getElementById('serr');
+ if(!n||!/.+@.+\..+/.test(e)){err.textContent='Enter a store name and a valid email.';return}
+ err.textContent='';
+ try{var a=JSON.parse(localStorage.getItem('zavo_sellers')||'[]');a.push({n:n,e:e,t:Date.now()});localStorage.setItem('zavo_sellers',JSON.stringify(a))}catch(x){}
+ document.getElementById('sellwrap').innerHTML='<div class="ok">Application received. We will reach out at '+esc(e)+' to finish setting up your store.</div>'}
+function vCart(){
+ var c=cart(),slugs=Object.keys(c);
+ if(!slugs.length)return '<div class="empty">Your cart is empty. <a href="#/">Shop ZAVO</a></div>';
+ var rows='',tot=0;
+ slugs.forEach(function(sg){var p=P(sg);if(!p)return;var q=c[sg],lt=p.price*q;tot+=lt;
+  rows+='<tr><td style="width:64px"><img src="'+esc(p.img)+'" style="width:56px;height:56px;object-fit:cover;border-radius:8px" alt=""></td>'+
+  '<td><b>'+esc(p.name)+'</b><br><span class="note">sold by '+esc(SL((p.offers||[])[0].s).name)+'</span></td>'+
+  '<td><span class="qty"><button onclick="bump(\''+sg+'\',-1)">&minus;</button>'+q+'<button onclick="bump(\''+sg+'\',1)">+</button></span></td>'+
+  '<td style="text-align:right"><b>'+money(lt)+'</b><br><a href="#" onclick="drop(\''+sg+'\');return false" style="font-size:12.5px">remove</a></td></tr>'});
+ return '<h1 style="margin:0 0 12px">Cart</h1><div class="cartwrap"><table class="cart">'+rows+'</table>'+
+ '<div class="sumbox"><div class="row"><span>Items</span><b>'+cartCount()+'</b></div>'+
+ '<div class="row"><span>Shipping</span><span class="note">calculated at checkout</span></div>'+
+ '<div class="row tot"><span>Subtotal</span><span>'+money(tot)+'</span></div>'+
+ '<button class="hbtn acc" style="width:100%;margin-top:10px" onclick="go(\'#/checkout\')">Checkout</button></div></div>'}
+function bump(sg,d){var c=cart();c[sg]=(c[sg]||0)+d;if(c[sg]<=0)delete c[sg];saveCart(c);route()}
+function drop(sg){var c=cart();delete c[sg];saveCart(c);route()}
+function vCheckout(){
+ var c=cart(),slugs=Object.keys(c);
+ if(!slugs.length)return '<div class="empty">Your cart is empty. <a href="#/">Shop ZAVO</a></div>';
+ var tot=0,items=[];slugs.forEach(function(sg){var p=P(sg);if(!p)return;tot+=p.price*c[sg];items.push({id:sg,qty:c[sg]})});
+ return '<h1 style="margin:0 0 12px">Checkout</h1><div class="cartwrap">'+
+ '<div class="form" style="max-width:none"><b style="font-size:16px">Contact &amp; delivery</b>'+
+ '<input id="cnm" placeholder="Full name"><input id="cem" type="email" placeholder="Email"><input id="cph" placeholder="Phone">'+
+ '<input id="ca1" placeholder="Street address"><input id="cct" placeholder="City"><div style="display:flex;gap:10px"><input id="cst" placeholder="State" style="flex:1"><input id="czp" placeholder="ZIP" style="flex:1"></div>'+
+ '<div class="err" id="cerr"></div><button class="hbtn acc" style="align-self:flex-start" onclick="placeOrder()">Place order &middot; '+money(tot)+'</button>'+
+ '<div class="note">You will confirm the total on the secure payment page.</div></div>'+
+ '<div class="sumbox">'+items.map(function(it){var p=P(it.id);return '<div class="row"><span style="flex:1">'+esc(p.name)+' &times;'+it.qty+'</span><b>'+money(p.price*it.qty)+'</b></div>'}).join('')+
+ '<div class="row tot"><span>Total</span><span>'+money(tot)+'</span></div></div></div>'}
+function placeOrder(){
+ var g=function(i){return (document.getElementById(i).value||'').trim()};
+ var err=document.getElementById('cerr');
+ if(!g('cnm')||!/.+@.+\..+/.test(g('cem'))||!g('ca1')||!g('cct')||!g('cst')||!g('czp')){err.textContent='Fill in name, email and the full delivery address.';return}
+ err.textContent='Placing your order...';
+ var c=cart(),items=[];Object.keys(c).forEach(function(sg){if(P(sg))items.push({id:sg,qty:c[sg]})});
+ fetch(API+'/shop-checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:items,source:'zavo',contact:{name:g('cnm'),email:g('cem'),phone:g('cph'),address:g('ca1'),city:g('cct'),state:g('cst'),zip:g('czp')}})})
+ .then(function(r){return r.json()}).then(function(j){
+  if(j&&j.url){saveCart({});location.href=j.url}
+  else{err.textContent=(j&&j.error)||'Could not start checkout. Try again.'}} )
+ .catch(function(){err.textContent='Could not reach checkout. Try again.'})}
+function route(){
+ var h=location.hash||'#/',v='';
+ if(h==='#/'||h==='#')v=vHome();
+ else if(h.indexOf('#/p/')===0)v=vProduct(h.slice(4));
+ else if(h.indexOf('#/b/')===0)v=vBrand(h.slice(4));
+ else if(h==='#/sellers')v=vSellersAll();
+ else if(h.indexOf('#/s/')===0)v=vSeller(h.slice(4));
+ else if(h==='#/sell')v=vSell();
+ else if(h==='#/cart')v=vCart();
+ else if(h==='#/checkout')v=vCheckout();
+ else v=vHome();
+ document.getElementById('view').innerHTML=v;window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+fetch('data.json').then(function(r){return r.json()}).then(function(j){
+ D=j;
+ var seen={};(j.products||[]).forEach(function(p){seen[p.cat]=1});j.cats=Object.keys(seen);
+ renderCats();renderBadge();route()});
+renderBadge();
+</script></body></html>
