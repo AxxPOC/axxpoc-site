@@ -79,6 +79,7 @@ footer .fin{max-width:1280px;margin:0 auto;display:flex;gap:18px;flex-wrap:wrap;
  <div class="hrow">
   <a class="logo" href="#/">ZAV<b>O</b><small>an AxxPOC marketplace</small></a>
   <input id="q" placeholder="Search ZAVO" oninput="onSearch()">
+  <a class="hbtn" href="#/acct" id="abtn">Account</a>
   <a class="hbtn" href="#/sell">Sell on ZAVO</a>
   <button class="hbtn acc" onclick="go('#/cart')">Cart<span class="badge" id="cbadge">0</span></button>
  </div>
@@ -235,4 +236,321 @@ fetch('data.json').then(function(r){return r.json()}).then(function(j){
  var seen={};(j.products||[]).forEach(function(p){seen[p.cat]=1});j.cats=Object.keys(seen);
  renderCats();renderBadge();route()});
 renderBadge();
+
+/* ===== ZAVO v2: seller dashboard, shared accounts, reviews ===== */
+var CATN2={'toys-kids':'Toys & Kids','tactical-workwear':'Tactical & Workwear','auto-tools':'Auto & Tools','home-outdoor':'Home & Outdoor','apparel':'Apparel','holiday':'Holiday'};
+function zget(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+function zput(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function ME(){return zget('axx_me')}
+function TOK(){return zget('axx_tok')}
+function SMEF(){return zget('zavo_sme')}
+function renderUser(){var a=document.getElementById('abtn');if(!a)return;var m=ME();a.textContent=m?(m.name||m.email||'Account').split('@')[0]:'Account'}
+function zf(url,method,body,bearer){
+  var o={method:method||'GET',headers:{'Content-Type':'application/json'}};
+  if(bearer)o.headers.Authorization='Bearer '+bearer;
+  if(body)o.body=JSON.stringify(body);
+  return fetch(url,o).then(function(r){return r.json()});
+}
+function zavoMerge(){
+  zf(API+'/api/zavo/listings').then(function(z){
+    if(!z||!z.ok)return;
+    (z.products||[]).forEach(function(p){if(!P(p.slug)){p.cat=CATN2[p.cat]||p.cat;D.products.push(p);if((D.cats||[]).indexOf(p.cat)<0)D.cats.push(p.cat)}});
+    (z.sellers||[]).forEach(function(s){if(!SL(s.slug))D.sellers.push(s)});
+    renderCats();route();
+  }).catch(function(){});
+}
+function zavoPaid(){
+  var m=location.search.match(/[?&]paid=(cs_[A-Za-z0-9]+)/);
+  if(!m)return;
+  history.replaceState(null,'','/zavo/');
+  zf(API+'/api/zavo/confirm?session_id='+encodeURIComponent(m[1])).then(function(j){
+    if(j&&j.ok&&!j.already){saveCart({});toast('Order confirmed. Thanks!')}
+    else if(j&&j.already){saveCart({});}
+  }).catch(function(){});
+}
+/* ---- seller side ---- */
+var SDT='listings',SME_D=null;
+function vSell(){
+  var cr='<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; Sell</div>';
+  if(SMEF())return vDash(cr);
+  var tab=zget('zstab')||'signup';
+  var f=tab==='login'
+   ?'<div class="form"><input id="sle" type="email" placeholder="Email"><input id="slp" type="password" placeholder="Password"><div class="err" id="serr"></div><button class="hbtn acc" onclick="sLogin()" style="align-self:flex-start">Sign in to your store</button><p class="note">New here? <a href="#" onclick="zput(\'zstab\',\'signup\');route();return false">Create a store</a></p></div>'
+   :'<div class="form"><input id="ssn" placeholder="Store name"><input id="sse" type="email" placeholder="Email"><input id="ssp" type="password" placeholder="Password (6+ characters)"><div class="err" id="serr"></div><button class="hbtn acc" onclick="sSignup()" style="align-self:flex-start">Create my store</button><p class="note">Already selling? <a href="#" onclick="zput(\'zstab\',\'login\');route();return false">Sign in</a></p></div>';
+  return cr+'<div class="plan"><h1 style="margin:0 0 10px">Sell on ZAVO</h1>'+
+  '<div class="box"><div style="display:flex;gap:24px;flex-wrap:wrap;align-items:baseline"><div><div class="big">$9.99<span style="font-size:15px;color:var(--mut)">/mo</span></div><div class="note">flat monthly plan</div></div>'+
+  '<div><div class="big">5%<span style="font-size:15px;color:var(--mut)"> per sale</span></div><div class="note">seller fee, nothing hidden</div></div></div></div>'+
+  '<ul><li>Your own seller page on ZAVO with your ratings</li><li>Add products with photos, or import them from a link</li><li>ZAVO handles checkout, payment and order routing</li><li>Earnings build up in your balance. Cash out to your bank anytime</li></ul>'+
+  '<div id="sellwrap">'+f+'</div>'+
+  '<p class="note" style="margin-top:12px">Questions? Call dispatch at (719) 425-5297.</p></div>';
+}
+function sSignup(){
+  var n=document.getElementById('ssn').value.trim(),e=document.getElementById('sse').value.trim(),p=document.getElementById('ssp').value;
+  var err=document.getElementById('serr');
+  if(!n||!/.+@.+\..+/.test(e)||p.length<6){err.textContent='Store name, a valid email and a 6+ character password are required.';return}
+  err.textContent='Creating your store...';
+  zf(API+'/api/zavo/signup','POST',{store:n,email:e,password:p}).then(function(j){
+    if(j&&j.ok){zput('zavo_stok',j.token);zput('zavo_sme',{store:j.store,slug:j.slug});toast('Store created. Welcome to ZAVO');route()}
+    else err.textContent=(j&&j.error)||'Could not create the store. Try again.';
+  }).catch(function(){err.textContent='Could not reach the server. Try again.'});
+}
+function sLogin(){
+  var e=document.getElementById('sle').value.trim(),p=document.getElementById('slp').value;
+  var err=document.getElementById('serr');
+  err.textContent='Signing in...';
+  zf(API+'/api/zavo/login','POST',{email:e,password:p}).then(function(j){
+    if(j&&j.ok){zput('zavo_stok',j.token);zput('zavo_sme',{store:j.store,slug:j.slug});route()}
+    else err.textContent=(j&&j.error)||'Could not sign in. Try again.';
+  }).catch(function(){err.textContent='Could not reach the server. Try again.'});
+}
+function sLogout(){localStorage.removeItem('zavo_stok');localStorage.removeItem('zavo_sme');SME_D=null;route()}
+function sTab(t){SDT=t;route()}
+function vDash(cr){
+  return cr+'<div id="dash"></div><style>.dtab{display:inline-flex;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--txt);cursor:pointer;font:inherit;font-weight:600;margin:0 8px 12px 0}.dtab.on{background:var(--acc);color:#0b0b0b;border-color:var(--acc)}.stat{display:inline-block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 12px 12px 0;min-width:130px}.stat .big{font-size:22px}.lrow{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0;flex-wrap:wrap}.lrow img{width:54px;height:54px;object-fit:cover;border-radius:8px;background:#111}</style>';
+}
+function sLoad(){
+  var d=document.getElementById('dash');if(!d)return;
+  d.innerHTML='<p class="note">Loading your store...</p>';
+  zf(API+'/api/zavo/me','GET',null,zget('zavo_stok')).then(function(j){
+    if(!j||!j.ok){d.innerHTML='<div class="empty">Session expired. <a href="#" onclick="sLogout();return false">Sign in again</a></div>';return}
+    SME_D=j;
+    var head='<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px"><h1 style="margin:0">'+esc(j.store)+' <span class="note" style="font-weight:400">seller dashboard</span></h1><div><button class="hbtn" onclick="go(\'#/s/'+j.slug+'\')">View my page</button> <button class="hbtn" onclick="sLogout()">Sign out</button></div></div>';
+    var tabs='<div style="margin:14px 0"><button class="dtab'+(SDT==='listings'?' on':'')+'" onclick="sTab(\'listings\')">Listings ('+j.listings.length+')</button><button class="dtab'+(SDT==='store'?' on':'')+'" onclick="sTab(\'store\')">Store page</button><button class="dtab'+(SDT==='earn'?' on':'')+'" onclick="sTab(\'earn\')">Earnings</button></div>';
+    var body='';
+    if(SDT==='listings'){
+      var rows=j.listings.map(function(l){return '<div class="lrow"><img src="'+(l.img?API+'/api/zavo/img/'+l.img:esc(l.url||''))+'" alt=""><div style="flex:1"><b>'+esc(l.title)+'</b><br><span class="note">$'+(l.c/100).toFixed(2)+' &middot; '+esc(CATN2[l.cat]||l.cat)+'</span></div>'+(l.active?'<button class="hbtn" onclick="sTog(\''+l.id+'\',0)">Take off sale</button>':'<button class="hbtn acc" onclick="sTog(\''+l.id+'\',1)">Relist</button>')+'</div>'}).join('');
+      body='<h2 class="h2">Your listings</h2>'+(rows||'<p class="note">No products yet. Add your first one below.</p>')+
+      '<h2 class="h2" style="margin-top:24px">Add a product</h2><div class="form" style="max-width:520px">'+
+      '<input id="lt" placeholder="Product name"><input id="lp" type="number" step="0.01" min="0.5" placeholder="Price (USD)"><select id="lc" style="padding:11px 13px;border-radius:9px;border:1px solid var(--line);background:#0b0b0b;color:var(--txt)">'+Object.keys(CATN2).map(function(k){return '<option value="'+k+'">'+CATN2[k]+'</option>'}).join('')+'</select>'+
+      '<textarea id="ld" rows="4" placeholder="Description"></textarea><input id="lu" placeholder="Or paste an image URL (optional)"><input id="lf" type="file" accept="image/*" onchange="sPrev(this)"><img id="lprev" style="display:none;max-width:180px;border-radius:8px">'+
+      '<div class="err" id="lerr"></div><button class="hbtn acc" onclick="sAdd()" style="align-self:flex-start">List it on ZAVO</button></div>'+
+      '<h2 class="h2" style="margin-top:24px">Import from a marketplace link</h2><div class="form" style="max-width:520px"><input id="imp" placeholder="Paste a product link (eBay, Amazon, any store)"><div class="err" id="ierr"></div><button class="hbtn acc" onclick="sImport()" style="align-self:flex-start">Fetch details</button><p class="note">We pull the title, photo, description and price as a starting point. You edit and confirm before it goes live.</p></div>';
+    } else if(SDT==='store'){
+      var p=j.page||{};
+      body='<h2 class="h2">Your seller page</h2><div class="form" style="max-width:520px"><textarea id="pb" rows="4" placeholder="Tell shoppers about your store">'+esc(p.blurb||'')+'</textarea><input id="pp" placeholder="Phone (optional)" value="'+esc(p.phone||'')+'"><input id="pw" placeholder="Website (optional)" value="'+esc(p.website||'')+'"><input id="ph" placeholder="Pickup or shipping hours (optional)" value="'+esc(p.hours||'')+'"><div class="err" id="perr"></div><button class="hbtn acc" onclick="sSavePage()" style="align-self:flex-start">Save store page</button></div>';
+    } else {
+      var e=j.earnings;
+      body='<h2 class="h2">Earnings</h2><div><span class="stat"><span class="big">$'+e.gross.toFixed(2)+'</span><br><span class="note">sales</span></span><span class="stat"><span class="big">$'+e.fee5.toFixed(2)+'</span><br><span class="note">5% fees collected</span></span><span class="stat"><span class="big">$'+e.monthly.toFixed(2)+'</span><br><span class="note">monthly plan due</span></span></div>'+
+      '<div style="margin:10px 0"><span class="stat"><span class="big">$'+e.available.toFixed(2)+'</span><br><span class="note">available to cash out</span></span>'+(e.held>0?'<span class="stat"><span class="big">$'+e.held.toFixed(2)+'</span><br><span class="note">payout pending</span></span>':'')+'</div>'+
+      '<button class="hbtn acc" onclick="sCashout()">Cash out</button><p class="note">Minimum $10. Fees come off first, then the rest goes to your bank.</p>'+
+      '<h2 class="h2" style="margin-top:20px">Payout history</h2>'+(j.payouts.map(function(x){return '<div class="lrow"><div style="flex:1"><b>$'+x.amt.toFixed(2)+'</b> <span class="note">'+esc(x.ts)+'</span></div><span class="note">'+esc(x.st)+'</span></div>'}).join('')||'<p class="note">No payouts yet.</p>');
+    }
+    d.innerHTML=head+tabs+body;
+  }).catch(function(){d.innerHTML='<div class="empty">Could not reach the server. Try again.</div>'});
+}
+var sImgB64='';
+function sPrev(inp){
+  var f=inp.files&&inp.files[0];if(!f)return;
+  var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){
+    var c=document.createElement('canvas'),m=800,sc=Math.min(1,m/Math.max(img.width,img.height));
+    c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
+    c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+    sImgB64=c.toDataURL('image/jpeg',0.82);
+    var pv=document.getElementById('lprev');pv.src=sImgB64;pv.style.display='';
+  };img.src=r.result};r.readAsDataURL(f);
+}
+function sAdd(){
+  var err=document.getElementById('lerr');
+  var t=document.getElementById('lt').value.trim(),pr=parseFloat(document.getElementById('lp').value),dsc=document.getElementById('ld').value.trim(),cat=document.getElementById('lc').value,u=document.getElementById('lu').value.trim();
+  if(t.length<3){err.textContent='Give the product a name.';return}
+  if(!(pr>=0.5)){err.textContent='Price must be at least $0.50.';return}
+  err.textContent='Listing it...';
+  zf(API+'/api/zavo/listing','POST',{title:t,price:pr,desc:dsc,cat:cat,imgB64:sImgB64||undefined,imgUrl:u||undefined},zget('zavo_stok')).then(function(j){
+    if(j&&j.ok){sImgB64='';toast('Listed on ZAVO');sLoad()}
+    else err.textContent=(j&&j.error)||'Could not list it. Try again.';
+  }).catch(function(){err.textContent='Could not reach the server. Try again.'});
+}
+function sImport(){
+  var err=document.getElementById('ierr');
+  var u=document.getElementById('imp').value.trim();
+  if(!/^https?:\/\//.test(u)){err.textContent='Paste a full product link.';return}
+  err.textContent='Fetching...';
+  zf(API+'/api/zavo/import','POST',{url:u},zget('zavo_stok')).then(function(j){
+    if(j&&j.ok&&j.found&&j.prefill){
+      document.getElementById('lt').value=j.prefill.title||'';
+      document.getElementById('ld').value=j.prefill.desc||'';
+      if(j.prefill.price)document.getElementById('lp').value=j.prefill.price;
+      if(j.prefill.img)document.getElementById('lu').value=j.prefill.img;
+      sTab('listings');
+      var pv=document.getElementById('lprev');if(pv&&j.prefill.img){pv.src=j.prefill.img;pv.style.display=''}
+      err.textContent='Loaded. Check the details, then list it.';err.style.color='var(--acc)';
+    } else {err.style.color='';err.textContent='Could not read that page. Copy the details in manually.'}
+  }).catch(function(){err.style.color='';err.textContent='Could not reach the server. Try again.'});
+}
+function sTog(id,on){
+  zf(API+'/api/zavo/'+(on?'relist':'unlist'),'POST',{id:id},zget('zavo_stok')).then(function(){sLoad()}).catch(function(){});
+}
+function sSavePage(){
+  var err=document.getElementById('perr');
+  err.textContent='Saving...';
+  zf(API+'/api/zavo/page','POST',{blurb:document.getElementById('pb').value,phone:document.getElementById('pp').value,website:document.getElementById('pw').value,hours:document.getElementById('ph').value},zget('zavo_stok')).then(function(j){
+    if(j&&j.ok){err.textContent='Saved.';err.style.color='var(--acc)';toast('Store page saved')}
+    else{err.style.color='';err.textContent=(j&&j.error)||'Could not save. Try again.'}
+  }).catch(function(){err.style.color='';err.textContent='Could not reach the server. Try again.'});
+}
+function sCashout(){
+  zf(API+'/api/zavo/cashout','POST',{},zget('zavo_stok')).then(function(j){
+    if(j&&j.needs){window.open(j.needs,'_blank');toast('Finish setup in the new tab, then cash out again')}
+    else if(j&&j.st==='paid'){toast('$'+j.amt.toFixed(2)+' sent to your bank');sLoad()}
+    else if(j&&j.st==='requested'){toast('Cash-out requested. It lands after review');sLoad()}
+    else if(j&&j.error){toast(j.error)}
+  }).catch(function(){toast('Could not reach the server')});
+}
+/* ---- customer account ---- */
+function vAcct(){
+  var cr='<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; Account</div>';
+  if(!TOK())return cr+'<div class="plan"><h1 style="margin:0 0 10px">Your ZAVO account</h1><p class="note">One account for ZAVO, Axx Express and axxpoc.com: orders, addresses, balance and saved payment types everywhere.</p><div id="acct"></div><div class="form">'+acForm('signup')+'</div></div>';
+  return cr+'<div id="acct"><p class="note">Loading your account...</p></div>';
+}
+function acForm(which){
+  return which==='login'
+  ?'<input id="ae" type="email" placeholder="Email"><input id="ap" type="password" placeholder="Password"><div class="err" id="aerr"></div><button class="hbtn acc" onclick="aLogin()" style="align-self:flex-start">Sign in</button><p class="note">New here? <a href="#" onclick="zput(\'zatab\',\'signup\');route();return false">Create an account</a></p>'
+  :'<input id="an" placeholder="Full name"><input id="ae" type="email" placeholder="Email"><input id="aph" placeholder="Phone"><input id="ap" type="password" placeholder="Password (6+ characters)"><div class="err" id="aerr"></div><button class="hbtn acc" onclick="aSignup()" style="align-self:flex-start">Create account</button><p class="note">Have an account? <a href="#" onclick="zput(\'zatab\',\'login\');route();return false">Sign in</a></p>';
+}
+function aSignup(){
+  var err=document.getElementById('aerr');
+  var b={name:document.getElementById('an').value.trim(),email:document.getElementById('ae').value.trim(),phone:document.getElementById('aph').value.trim(),password:document.getElementById('ap').value};
+  if(!b.name||!/.+@.+\..+/.test(b.email)||b.password.length<6){err.textContent='Name, a valid email and a 6+ character password are required.';return}
+  err.textContent='Creating your account...';
+  zf(API+'/api/signup','POST',b).then(function(j){
+    if(j&&j.ok){zput('axx_tok',j.token);zput('axx_me',j);renderUser();route()}
+    else err.textContent=(j&&j.error)||'Could not create the account. Try again.';
+  }).catch(function(){err.textContent='Could not reach the server. Try again.'});
+}
+function aLogin(){
+  var err=document.getElementById('aerr');
+  var b={email:document.getElementById('ae').value.trim(),password:document.getElementById('ap').value};
+  err.textContent='Signing in...';
+  zf(API+'/api/login','POST',b).then(function(j){
+    if(j&&j.ok){zput('axx_tok',j.token);zput('axx_me',j);renderUser();route()}
+    else err.textContent=(j&&j.error)||'Could not sign in. Try again.';
+  }).catch(function(){err.textContent='Could not reach the server. Try again.'});
+}
+function aLogout(){localStorage.removeItem('axx_tok');localStorage.removeItem('axx_me');renderUser();route()}
+function vAcctLoad(){
+  var box=document.getElementById('acct');if(!box||!TOK())return;
+  zf(API+'/api/me','POST',{token:TOK()}).then(function(j){
+    if(!j||!j.ok||j.error){localStorage.removeItem('axx_tok');localStorage.removeItem('axx_me');renderUser();route();return}
+    var orders=(j.orders||[]).slice(0,10);
+    var olist=orders.length?orders.map(function(o){return '<div class="lrow"><div style="flex:1"><b>'+esc(o.brand||'Order')+'</b>'+(o.brand==='ZAVO'?' <span class="note">(ZAVO)</span>':'')+'<br><span class="note">'+esc(o.date||'')+'</span></div><b>'+(o.total?'$'+Number(o.total).toFixed(2):'')+'</b></div>'}).join(''):'<p class="note">No orders yet.</p>';
+    var ads=j.addresses||[];
+    var alist=ads.length?ads.map(function(x){return '<div class="lrow"><div style="flex:1">'+esc(x.street+(x.apt?', '+x.apt:'')+', '+x.city+' '+x.zip)+'</div><button class="hbtn" onclick="aDelAddr(\''+x.id+'\')">Remove</button></div>'}).join(''):'<p class="note">No saved addresses yet.</p>';
+    box.innerHTML='<div class="plan"><h1 style="margin:0 0 10px">Hi, '+esc(j.name||j.email)+'</h1>'+
+    '<div style="display:flex;gap:12px;flex-wrap:wrap"><span class="stat"><span class="big">$'+(j.bal||0).toFixed(2)+'</span><br><span class="note">balance</span></span><span class="stat"><span class="big">'+orders.length+'</span><br><span class="note">orders</span></span><span class="stat"><span class="big">'+ads.length+'</span><br><span class="note">addresses</span></span></div>'+
+    '<p class="note" style="margin-top:8px">Signed in as '+esc(j.email)+' &middot; <a href="#" onclick="aLogout();return false">Sign out</a></p>'+
+    '<h2 class="h2" style="margin-top:20px">Orders</h2>'+olist+
+    '<h2 class="h2" style="margin-top:20px">Addresses</h2>'+alist+
+    '<div class="form" style="max-width:420px;margin-top:10px"><input id="na1" placeholder="Street address"><input id="nct" placeholder="City"><input id="nzp" placeholder="ZIP"><div class="err" id="naerr"></div><button class="hbtn acc" onclick="aAddAddr()" style="align-self:flex-start">Save address</button></div></div>';
+  }).catch(function(){});
+}
+function aAddAddr(){
+  var err=document.getElementById('naerr');
+  zf(API+'/api/addr','POST',{token:TOK(),a:{street:document.getElementById('na1').value.trim(),city:document.getElementById('nct').value.trim(),zip:document.getElementById('nzp').value.trim()}}).then(function(j){
+    if(j&&j.ok){route()}else err.textContent=(j&&j.error)||'Enter a street address and ZIP.';
+  }).catch(function(){err.textContent='Could not reach the server.'});
+}
+function aDelAddr(id){
+  zf(API+'/api/addr-del','POST',{token:TOK(),id:id}).then(function(){route()}).catch(function(){});
+}
+/* ---- checkout with balance ---- */
+function vCheckout(){
+  var c=cart(),slugs=Object.keys(c);
+  if(!slugs.length)return '<div class="empty">Your cart is empty. <a href="#/">Shop ZAVO</a></div>';
+  var tot=0,items=[];slugs.forEach(function(sg){var p=P(sg);if(!p)return;tot+=p.price*c[sg];items.push({id:sg,qty:c[sg]})});
+  var m=ME(),pre=m||{};
+  var pre1=(pre.addresses&&pre.addresses[0])||{};
+  var balrow=m&&Number(m.bal)>0
+   ?'<label style="display:flex;gap:8px;align-items:center;margin-top:4px"><input type="checkbox" id="usebal" checked> Use my ZAVO balance ($'+Number(m.bal).toFixed(2)+')</label>':'';
+  var sig=m?'<p class="note">Signed in as '+esc(m.name||m.email)+' &middot; <a href="#" onclick="aLogout();return false">switch</a></p>'
+   :'<p class="note">Have an account? <a href="#/acct">Sign in</a> for order history, saved addresses and balance.</p>';
+  return '<h1 style="margin:0 0 12px">Checkout</h1><div class="cartwrap">'+
+  '<div class="form" style="max-width:none"><b style="font-size:16px">Contact &amp; delivery</b>'+sig+
+  '<input id="cnm" placeholder="Full name" value="'+esc(m?(m.name||''):'')+'"><input id="cem" type="email" placeholder="Email" value="'+esc(m?(m.email||''):'')+'"><input id="cph" placeholder="Phone" value="'+esc(m?(m.phone||''):'')+'">'+
+  '<input id="ca1" placeholder="Street address" value="'+esc(pre1.street||'')+'"><input id="cct" placeholder="City" value="'+esc(pre1.city||'')+'"><div style="display:flex;gap:10px"><input id="cst" placeholder="State" value="'+esc(pre1.state||'CO')+'" style="flex:1"><input id="czp" placeholder="ZIP" value="'+esc(pre1.zip||'')+'" style="flex:1"></div>'+balrow+
+  '<div class="err" id="cerr"></div><button class="hbtn acc" style="align-self:flex-start" onclick="placeOrder()">Place order &middot; '+money(tot)+'</button>'+
+  '<div class="note">You will confirm the total on the secure payment page.</div></div>'+
+  '<div class="sumbox">'+items.map(function(it){var p=P(it.id);return '<div class="row"><span style="flex:1">'+esc(p.name)+' &times;'+it.qty+'</span><b>'+money(p.price*it.qty)+'</b></div>'}).join('')+
+  '<div class="row tot"><span>Total</span><span>'+money(tot)+'</span></div></div></div>';
+}
+var zOrderKey=null;
+function placeOrder(){
+  var g=function(i){return (document.getElementById(i).value||'').trim()};
+  var err=document.getElementById('cerr');
+  if(!g('cnm')||!/.+@.+\..+/.test(g('cem'))||!g('ca1')||!g('cct')||!g('cst')||!g('czp')){err.textContent='Fill in name, email and the full delivery address.';return}
+  err.textContent='Placing your order...';
+  if(!zOrderKey)zOrderKey='ok'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  var c=cart(),items=[];Object.keys(c).forEach(function(sg){if(P(sg))items.push({id:sg,qty:c[sg]})});
+  var t=TOK(),ub=(document.getElementById('usebal')&&document.getElementById('usebal').checked)?999999:0;
+  zf(API+'/shop-checkout','POST',{items:items,source:'zavo',contact:{name:g('cnm'),email:g('cem'),phone:g('cph'),address:g('ca1'),city:g('cct'),state:g('cst'),zip:g('czp')},acct:t||undefined,useBal:ub,orderKey:zOrderKey}).then(function(j){
+    if(j&&j.free){saveCart({});zOrderKey=null;toast('Order placed. Paid with your balance');go('#/')}
+    else if(j&&j.url){zOrderKey=null;location.href=j.url}
+    else{err.textContent=(j&&j.error)||'Could not start checkout. Try again.'}
+  }).catch(function(){err.textContent='Could not reach checkout. Try again.'});
+}
+/* ---- reviews ---- */
+function loadRev(){
+  var box=document.getElementById('revbox');if(!box)return;
+  var h=location.hash,m=null,kind='',slug='';
+  if(h.indexOf('#/p/')===0){kind='product';slug=h.slice(4)}
+  else if(h.indexOf('#/s/')===0){kind='seller';slug=h.slice(4)}
+  else if(h.indexOf('#/b/')===0){kind='brand';slug=h.slice(4)}
+  if(!kind){box.innerHTML='';return}
+  zf(API+'/api/zavo/reviews?kind='+kind+'&slug='+encodeURIComponent(slug)).then(function(j){
+    if(!j||!j.ok)return;
+    var t=TOK();
+    var list=j.reviews||[];
+    var items=list.map(function(x){return '<div class="orow" style="border:0"><div><div class="sn">'+esc(x.n)+'</div><div class="rt">'+stars(x.r)+'</div></div><div style="flex:1;min-width:200px">'+esc(x.txt||'')+'</div></div>'}).join('');
+    var form=t?'<div class="form" style="max-width:480px;margin-top:10px"><select id="rstar" style="padding:11px 13px;border-radius:9px;border:1px solid var(--line);background:#0b0b0b;color:var(--txt)">'+[5,4,3,2,1].map(function(n){return '<option value="'+n+'">'+n+' star'+(n>1?'s':'')+'</option>'}).join('')+'</select><textarea id="rtxt" rows="3" placeholder="Write a short review"></textarea><div class="err" id="rerr"></div><button class="hbtn acc" onclick="sReview(\''+kind+'\',\''+slug+'\')" style="align-self:flex-start">Post review</button></div>':'<p class="note"><a href="#/acct">Sign in</a> to write a review.</p>';
+    box.innerHTML='<div class="offers"><h3>RATINGS &amp; REVIEWS</h3>'+(j.count?'<div style="margin-bottom:8px">'+stars(j.rating)+' <span class="note">'+j.count+' review'+(j.count>1?'s':'')+'</span></div>':'')+(items||'')+(list.length?'':'<p class="note">No reviews yet.</p>')+form+'</div>';
+  }).catch(function(){});
+}
+function sReview(kind,slug){
+  var err=document.getElementById('rerr');
+  err.textContent='Posting...';
+  zf(API+'/api/zavo/review','POST',{tok:TOK(),kind:kind,slug:slug,rating:document.getElementById('rstar').value,text:document.getElementById('rtxt').value}).then(function(j){
+    if(j&&j.ok){toast('Review posted');loadRev()}
+    else err.textContent=(j&&j.error)||'Could not post. Try again.';
+  }).catch(function(){err.textContent='Could not reach the server.'});
+}
+/* ---- product/seller views with seller links + reviews ---- */
+var _vProduct=vProduct;
+vProduct=function(slug){
+  var p=P(slug);if(!p)return '<div class="empty">Product not found. <a href="#/">Back to ZAVO</a></div>';
+  if(!p.zl)return _vProduct(slug);
+  var s=SL(p.seller)||{name:'ZAVO seller',rating:0,rn:0};
+  return '<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; <a href="#/sellers">Sellers</a> &rsaquo; '+esc(p.name)+'</div>'+
+  '<div class="pd"><div class="im"><img src="'+esc(p.img)+'" alt="'+esc(p.name)+'"></div>'+
+  '<div><h1>'+esc(p.name)+'</h1><div style="margin:4px 0">Sold by <a href="#/s/'+esc(p.seller)+'">'+esc(s.name)+'</a></div>'+
+  '<div class="big">'+money(p.price)+'</div><div class="note">'+esc(CATN2[p.cat]||p.cat)+'</div>'+
+  '<div class="offers"><h3>SOLD BY</h3><div class="orow"><div><div class="sn"><a href="#/s/'+esc(p.seller)+'">'+esc(s.name)+'</a></div><div class="rt">'+stars(s.rating||0)+'</div><div class="sh">ships from the seller</div></div><div class="op">'+money(p.price)+'</div><button class="obtn" onclick="addToCart(\''+p.slug+'\')">Add to cart</button></div></div>'+
+  '<h2 class="h2">About this item</h2><p style="max-width:640px">'+esc(p.desc)+'</p><div id="revbox"></div></div></div>';
+};
+var _vSeller=vSeller;
+vSeller=function(slug){
+  var s=SL(slug);if(!s)return '<div class="empty">Seller not found. <a href="#/">Back to ZAVO</a></div>';
+  var list=(D.products||[]).filter(function(p){return (p.offers||[]).some(function(o){return o.s===slug})});
+  var info=(s.phone?'<div class="note">'+esc(s.phone)+'</div>':'')+(s.website?'<div class="note"><a href="'+esc(s.website)+'" target="_blank" rel="noopener">'+esc(s.website)+'</a></div>':'')+(s.hours?'<div class="note">'+esc(s.hours)+'</div>':'');
+  return '<div class="crumb"><a href="#/">ZAVO</a> &rsaquo; Sellers</div>'+
+  '<h1 style="margin:0">'+esc(s.name)+'</h1><div class="rt" style="color:#e8c34a">'+stars(s.rating||0)+(s.rn?' <span class="note">'+s.rn+' review'+(s.rn>1?'s':'')+'</span>':'')+'</div>'+
+  '<p class="note">'+esc(s.blurb||'')+'</p>'+info+
+  '<h2 class="h2">'+list.length+' listings</h2>'+grid(list)+'<div id="revbox"></div>';
+};
+var _vBrand=vBrand;
+vBrand=function(slug){
+  var base=_vBrand(slug);
+  return base+'<div id="revbox"></div>';
+};
+/* ---- wiring ---- */
+var _route=route;
+route=function(){
+  var h=location.hash||'#/';
+  if(h==='#/sell'){document.getElementById('view').innerHTML=vSell();window.scrollTo(0,0);sLoad();return}
+  if(h==='#/acct'){document.getElementById('view').innerHTML=vAcct();window.scrollTo(0,0);vAcctLoad();return}
+  _route();
+  loadRev();
+};
+var _boot=null;
+renderBadge();renderUser();
+zavoPaid();
+zavoMerge();
 </script></body></html>
