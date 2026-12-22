@@ -2833,7 +2833,41 @@
         "The right way to handle a fireworks complaint is the police non-emergency line, (719) 444-7000, the Colorado Springs Dispatch Center. Call 911 only for an immediate threat that requires police, fire or medical response, such as a fire that has started.",
         "For people who want the show without the citation, professional displays remain the legal route. Public firework shows are regulated and permitted through the city's Division of the Fire Marshal, and the Colorado Springs area has drawn on permitted holiday shows in past years for exactly that reason: everybody gets the fireworks, and nobody lights them off in their own neighborhood."
       ]
+    },
+    {
+      "slug": "christmas-eve-fire-risk-nfpa",
+      "category": "public-safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Christmas Eve and Christmas Day are two of the year's worst days for house fires, and most of them start in the kitchen or next to a candle",
+      "dek": "National fire data puts the holidays at the top of the risk calendar: tree fires peak in the evening, candles burn at two and a half times their normal rate on Christmas, and cooking fires rank right behind Thanksgiving.",
+      "writer": "Owen Brooks",
+      "date": "December 22, 2026",
+      "read": 4,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "public safety",
+        "fire safety",
+        "christmas",
+        "nfpa",
+        "cooking",
+        "candles"
+      ],
+      "pub": "2026-12-22T17:28:38Z",
+      "upd": "2026-12-22T17:28:38Z",
+      "body": [
+        "With Christmas Eve a day away, the National Fire Protection Association's fire data is worth a look: December is a leading month for home fires in the United States, and Christmas Day and Christmas Eve rank second and third behind Thanksgiving as the peak days of the year for home cooking fires. Candle fires peak in the same stretch; Christmas is the single worst day for candle fires, running roughly two and a half times the daily average, with Christmas Eve second and 12 percent of all candle fires landing in December.",
+        "Christmas trees themselves are rare but severe. U.S. fire departments responded to an average of 143 home fires a year started by Christmas trees between 2020 and 2024, causing an estimated seven deaths and $15 million in damage annually. Nearly half started in the living room, and the fires cluster between 3 p.m. and midnight. The tree's own condition matters most: the longer a cut tree stays up past Christmas, the drier it gets, and a dry tree ignites far faster than a watered one.",
+        "Decorations beyond the tree add up too. NFPA counts an average of 835 home structure fires a year started by decorations other than Christmas trees, with about 47 percent of them involving decorations placed too close to a heat source, a candle or heat-producing equipment. Nearly one in four tree fires were started by lamps or bulbs, and 11 percent by candles.",
+        "The habits that prevent almost all of it are short ones. Keep trees watered daily and at least three feet from fireplaces, radiators and space heaters; turn tree lights off when leaving the house or going to bed; keep candles a foot clear of anything that can burn and never leave one burning in an unattended room; and stay in the kitchen while anything is on the stove, because unattended cooking is the leading cause of kitchen fires on the holidays themselves.",
+        "Working smoke alarms are the other half of the protection: test them before the holiday, put one inside and outside each sleeping area, and plan how everyone gets out if one sounds. Colorado Springs households who need to retire an old tree afterward can use the county's Christmas tree drop-off recycling sites, which take trees through early January."
+      ]
     }
   ],
-  "updated": "2026-12-22T17:08:00Z"
+  "updated": "2026-12-22T17:28:38Z"
 }
