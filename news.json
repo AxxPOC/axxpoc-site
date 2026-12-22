@@ -1623,7 +1623,41 @@
         "The library covers the rest of the week. All Pikes Peak Library District locations are closed Thursday, Dec. 24 and Friday, Dec. 25, but otherwise run their normal schedules, and the events calendar is full of free programs for kids on break. The eLibrary never closes, which matters on a snow day when the drive across town feels longer than the movie.",
         "One planning note from the forecast: the coldest stretch is Wednesday morning, with single digits before the day warms toward the mid 20s. Tuesday brings the snow. That makes Wednesday morning a museum-and-library morning and the rink, which is indoors, a fine afternoon plan any day of the week."
       ]
+    },
+    {
+      "slug": "cos-airport-holiday-travel",
+      "category": "events",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Flying out for Christmas week: Colorado Springs Airport braces for its two busiest days",
+      "dek": "TSA expects 4,700 to 5,000 travelers through COS screening on Dec. 23 and Dec. 26, and the airport's long-term lots drop to $6 a day through Dec. 27.",
+      "writer": "Sarah Jenkins",
+      "date": "December 21, 2026",
+      "read": 4,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "events",
+        "travel",
+        "colorado springs airport",
+        "parking",
+        "holiday travel",
+        "tsa"
+      ],
+      "pub": "2026-12-22T00:11:26Z",
+      "upd": "2026-12-22T00:11:26Z",
+      "body": [
+        "The post-Christmas travel rush begins this week at the Colorado Springs Airport, and the numbers explain why airport staff call it the busiest stretch of the year. TSA predicts the two heaviest screening days through COS will be Wednesday, Dec. 23 and Saturday, Dec. 26, with 4,700 to 5,000 people expected through security on each of those days.",
+        "The airport's advice for those days is specific: arrive two hours before your flight, have your ID ready, download your airline's app for gate and delay updates, and consider TSA PreCheck if you fly more than once a year. All security lanes at COS will be open on the busiest travel days, which helps, but there is no substitute for the buffer.",
+        "Parking is the other math problem. Short-term and long-term lots fill up quickly during the holiday window, so build in extra time in case you are waved to the overflow lot west of the terminal. There is good news on price: through Sunday, Dec. 27, the Long-Term and Overflow lots are discounted to $6 per day, down from the regular $8, with no coupon needed. The discount does not apply to Short-Term or Valet parking, and the overflow lot is card only, no cash.",
+        "The discounted window opened Monday, Dec. 21 and runs through the weekend, covering most of the Christmas week departures and returns. If your trip stretches past Dec. 27, budget for the regular rate on the tail days rather than assuming every day is $6.",
+        "One more cold-weather note as the arctic front moves through the region: allow extra drive time to the airport on icy mornings, and check your flight status before leaving home, since de-icing and weather holds can shift departure boards quickly. Safe travels, and this article is part of the AxxPOC newsroom's coverage of the holiday week."
+      ]
     }
   ],
-  "updated": "2026-12-21T23:59:00Z"
+  "updated": "2026-12-22T00:11:26Z"
 }
