@@ -1758,7 +1758,41 @@
         "The clock is worth remembering this week specifically. Snow is forecast to taper through Tuesday, and the 24-hour window starts when the snow stops, so a walk cleared mid-morning Tuesday is well inside the line while the same task put off to Wednesday is not. Shaded spots and the strip where a plow berm lands in front of the driveway are the places that stay icy after the visible snow is gone.",
         "It is also a liability question, not only a code one. The city's own guidance notes that sidewalks get used by people who cannot opt out, including schoolchildren, seniors, people using wheelchairs and mail carriers, and that a fall on an uncleared stretch can land on the property owner and occupant. Twenty-four hours, a shovel and a bucket of ice melt is the whole assignment."
       ]
+    },
+    {
+      "slug": "black-ice-arctic-front",
+      "category": "weather",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The road that looks merely wet is the one to fear: black ice and the arctic front",
+      "dek": "Bridges freeze first, shaded curves stay icy longest, and the state's winter-driving playbook says slow down before you ever see the gloss. Here is what CDOT and the safety experts actually advise.",
+      "writer": "Owen Brooks",
+      "date": "December 21, 2026",
+      "read": 4,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "weather",
+        "driving",
+        "black ice",
+        "safety",
+        "winter",
+        "colorado springs"
+      ],
+      "pub": "2026-12-22T02:21:23Z",
+      "upd": "2026-12-22T02:21:23Z",
+      "body": [
+        "Black ice is the road hazard that announces itself the latest. It forms a thin, clear glaze that reads as slightly wet pavement, and it shows up when temperatures hover around freezing or below, exactly the window the arctic front arriving across the Front Range is about to open. The Colorado Department of Transportation keeps its winter-driving playbook at codot.gov and live road conditions at COtrip.org, and both are worth a check before the first cold-morning drive.",
+        "Location matters more than luck. CDOT and safety instructors put bridges and overpasses at the top of the list, because cold air reaches the deck from above and below and they freeze first and melt last; the dry pavement leading up to a bridge is no promise about the bridge. Shaded curves, canyon stretches and intersections where traffic has polished packed snow into ice run icy long after open road has thawed.",
+        "The playbook is mostly about not needing to react. Slow down before bridges, overpasses and shaded stretches rather than once you are on them, leave far more following distance than summer instinct suggests, and skip cruise control on any road that could be slick. Treat glossy or wet-looking pavement as suspect when it is near freezing, and slow down immediately at brake lights, fishtailing cars or flashers ahead.",
+        "If a patch does catch you, the advice is the opposite of instinct: lift off the gas, hold the wheel straight, and let the anti-lock brakes do their job rather than standing hard on the pedal. Sudden braking or steering is what turns a slide into a spin. Colorado's traction and chain laws can activate on I-25 and the corridors during storms, so a vehicle that barely clears dry pavement in summer may not be legal or safe on an ice night.",
+        "CDOT's own figures attribute a large share of Colorado crashes each year to snow, ice and freezing rain, and the worst of it clusters on the first storms of the season, before habits reset. With subfreezing nights here through the week, the morning commute is the window to plan around: check COtrip.org, give the roads their space, and let the first hard freeze pass from the driver's seat, not behind a tow truck."
+      ]
     }
   ],
-  "updated": "2026-12-22T01:45:00Z"
+  "updated": "2026-12-22T02:21:23Z"
 }
