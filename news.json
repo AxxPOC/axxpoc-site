@@ -2532,7 +2532,40 @@
         "For anyone hoping to climb along, the window has closed for this year: the guest climber application process for the 2026 climb closed and selected applicants were notified in early November, though the club reopens applications for the next climb later in 2027. Watching from town costs nothing, and the best vantage is anywhere with an open sightline toward the summit; the club posts climb updates on its site at adaman.org.",
         "The club's century is also documented in print: the 100th-anniversary book, \"AdAmAn: One Hundred Years of Ice, Wind, and Fire,\" is sold locally at Mountain Chalet, Hooked on Books, Poor Richard's, Clausen Books, the Manitou Springs Heritage Center and the Old Colorado City Historical Society. And when the fireworks end just after midnight, the climbers themselves head down in the dark, driven off the mountain by members of the Colorado Springs four-wheel drive club who have long ferried the party home."
       ]
+    },
+    {
+      "slug": "stranded-in-snow-car-safety",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Stuck in the snow: the National Weather Service's stranded-driver playbook, ten minutes of engine at a time",
+      "dek": "The safest place in a blizzard is usually the car you are sitting in. Hazards on, exhaust clear, engine run about ten minutes an hour, and a survival kit assembled before the storm, not during it.",
+      "writer": "Owen Brooks",
+      "date": "December 21, 2026",
+      "read": 3,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "winter driving",
+        "stranded car",
+        "survival kit",
+        "national weather service",
+        "cold snap"
+      ],
+      "pub": "2026-12-22T12:55:00Z",
+      "upd": "2026-12-22T12:55:00Z",
+      "body": [
+        "Heavy snow and blizzard conditions trap drivers on Colorado roads every winter, and the National Weather Service's guidance starts with a counterintuitive call: stay with the vehicle. The car is shelter, and it is what rescuers are looking for. Turn on the hazard lights, hang a distress flag from the antenna or a window, and remain in the vehicle unless a shelter is very close indeed; walking out into wind-driven snow can leave a person disoriented within minutes.",
+        "The engine is the heater, run in controlled doses. The NWS recommends running the engine and heater about ten minutes every hour to stay warm, with two safeguards every single time: clear snow away from the exhaust pipe before the engine starts, and crack a downwind window slightly while it runs, because a buried tailpipe can push carbon monoxide into the cabin.",
+        "Staying found matters as much as staying warm. Call for help with your location down to the road, direction of travel and the last exit or mile marker, keep the phone charged with a car charger on hand, and leave the interior dome light on after dark so the car is findable. Once the snow stops falling, raise the hood to signal distress.",
+        "The kit is the difference between an uncomfortable wait and a dangerous one. The NWS's checklist fits in a plastic tote: a small snow shovel, brush and ice scraper, sand or cat litter for traction, blankets or sleeping bags, extra warm clothing, high-calorie food, water, a flashlight, jumper cables, a first aid kit and warning devices. If a kit already lives in the car, mid-season is the moment to restock it, since food and batteries have shelf lives.",
+        "Most of this work happens before the drive. Keep the fuel tank near full in winter, clear the whole vehicle of snow and ice including the roof and lights, and check tire tread, battery and washer fluid rated for freezing temperatures. A storm can strand anyone; the checklist is what turns a bad hour on the shoulder into a story instead of an emergency."
+      ]
     }
   ],
-  "updated": "2026-12-22T12:18:15Z"
+  "updated": "2026-12-22T12:55:00Z"
 }
