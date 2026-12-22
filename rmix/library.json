@@ -1,11 +1,15 @@
-{"songs":[{
- "slug":"never-gonna-give-you-up",
- "title":"Never Gonna Give You Up",
- "artist":"Rick Astley",
- "youtube":"https://www.youtube.com/watch?v=dQw4w9WgXcQ",
- "duration":213,
- "cover":"assets/never-gonna-give-you-up-bg.png",
- "audio":"assets/never-gonna-give-you-up-instrumental.mp3",
- "video":"assets/never-gonna-give-you-up-karaoke.mp4",
- "lrc":"assets/never-gonna-give-you-up.lrc",
- "added":"2026-12-21"}]}
+{
+ "songs": [
+  {
+   "slug": "never-gonna-give-you-up",
+   "title": "Never Gonna Give You Up",
+   "artist": "Rick Astley",
+   "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+   "duration": 213,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fcfca61ca4e05027612a1af865b2e03/1000x1000-000000-80-0-0.jpg",
+   "audio": "assets/never-gonna-give-you-up-instrumental.m4a",
+   "lrc": "assets/never-gonna-give-you-up.lrc",
+   "added": "2026-12-21"
+  }
+ ]
+}
