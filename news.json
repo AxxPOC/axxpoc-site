@@ -1960,7 +1960,41 @@
         "Riding itself needs nothing special for the holidays. The system runs on tap-and-go payment through the Metro Card and the RideMMT smartphone app, and fares ride the same on a holiday as any other day.",
         "If something gets left behind this week, the city's lost and found answers first at (719) 385-5974 to check whether the item made it off the bus. Route and schedule details stay online at coloradosprings.gov/mountainmetro, and the transit agency is not responsible for items left behind, so a quick call before the holiday rush is the cheap insurance."
       ]
+    },
+    {
+      "slug": "co-alarm-generator-safety",
+      "category": "public-safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The invisible risk of a power outage: carbon monoxide, generators and the alarm that has to outlast the lights",
+      "dek": "Colorado Springs fire guidance and federal safety data agree on the deadly winter pattern: an outage, a generator in the wrong place, and no working alarm. The fixes are specific and cheap.",
+      "writer": "Owen Brooks",
+      "date": "December 21, 2026",
+      "read": 4,
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "public safety",
+        "carbon monoxide",
+        "generators",
+        "winter",
+        "power outage",
+        "colorado springs"
+      ],
+      "pub": "2026-12-22T05:21:31Z",
+      "upd": "2026-12-22T05:21:31Z",
+      "body": [
+        "Carbon monoxide is the winter hazard that does not announce itself. The gas is colorless and odorless, its symptoms read like flu, headaches, dizziness, nausea and confusion, and high levels can be fatal within minutes. The Colorado Springs Fire Department's safety pages draw the line simply: never run vehicles, generators or gas grills indoors or in an attached garage, even with the door open.",
+        "Portable generators carry the largest share of the risk. The U.S. Consumer Product Safety Commission reports an average of nearly 100 consumer deaths a year from portable-generator carbon monoxide, and outages are when the machines come out. A generator belongs outdoors, far from windows, doors and vents, and the CPSC advises looking for models with a built-in CO shutoff feature when buying or renting one.",
+        "The alarm is the other half, and its placement has rules. Colorado Springs fire guidance calls for CO alarms in a central location outside each sleeping area and on every level of the home, chosen with a recognized testing laboratory's label and mounted per the manufacturer's instructions. One quiet failure mode: alarms hardwired into the house electrical system go silent with the power if the backup battery is missing or dead, exactly when they are needed most. CSFD says replace CO alarms every 7 years.",
+        "After a snowstorm, walk the outside of the house. The fire department asks residents to clear vents for the dryer, furnace, stove and fireplace of snow buildup, because a blocked vent can push combustion gases back inside. Space heaters that run through an outage need three feet of clearance from beds, curtains and upholstery on every side.",
+        "If a CO alarm sounds, the sequence is not debatable: get everyone to fresh air outside immediately, then call 911. Do not open windows and wait indoors to see whether it stops. And the backup rule for heating stands on its own: ovens, stoves and grills are cooking appliances, never home heat, whatever the thermostat reads."
+      ]
     }
   ],
-  "updated": "2026-12-22T05:10:00Z"
+  "updated": "2026-12-22T05:21:31Z"
 }
