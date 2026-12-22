@@ -3130,7 +3130,40 @@
         "The mechanics matter in an emergency, so they are worth knowing before one happens: text 911 in the number field, no area code, plain text with no photos, emojis or group threads, which the system cannot receive. Because dispatchers cannot see a texter's location, the first message should state the address or nearest cross streets and what is happening. Autocorrect and abbreviations are the enemy; a wrong street number in a first text is harder to fix than a slow, plain sentence.",
         "If the text fails, bounces back or goes unanswered, the fallback is always the voice call to 911, and the authority's non-emergency resources page lists online reporting options for incidents that do not need an officer dispatched at all. The authority's office at 2350 Airport Road in Colorado Springs can be reached at (719) 785-1900 for questions about the service, though emergencies themselves always go to 911."
       ]
+    },
+    {
+      "slug": "post-christmas-return-rules",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The day after Christmas is return season, and the rules are the store's: what the Better Business Bureau wants shoppers to know first",
+      "dek": "No law makes a store take back something you simply changed your mind about, so the posted policy decides. A quick checklist for the return line, and the gift card rules that apply everywhere.",
+      "writer": "Sarah Jenkins",
+      "date": "December 22, 2026",
+      "read": 3,
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "returns",
+        "consumer",
+        "Christmas",
+        "shopping",
+        "BBB"
+      ],
+      "pub": "2026-12-22T22:07:00Z",
+      "upd": "2026-12-22T22:07:00Z",
+      "body": [
+        "The line at the returns counter on December 26 runs on store policy, not statute. The Better Business Bureau is direct about it: stores set their own rules for refunds and exchanges, and they are not legally required to accept a return or give a refund unless the merchandise was defective or misrepresented. Some retailers even swap in stricter seasonal return windows for the holidays, which is exactly why the bureau says to check the policy before buying rather than at the counter.",
+        "A few questions settle most of it in advance. Does the store take returns at all, for how long, and does it pay back the original payment method or only issue an exchange or store credit? Is there a restocking fee on electronics or big-ticket items? The bureau also flags the no-receipt problem: without one, most retailers offer store credit or an exchange rather than a full refund, especially for items that have since been marked down, so the gift receipt that came in the box matters.",
+        "The federal protections that do exist get misread this time of year. The FTC's Cooling-Off Rule gives buyers three business days to cancel certain sales, but it applies mainly to door-to-door and other off-premises sales, not to a normal store or online purchase. Defective goods are the separate lane: warranty and merchantability obligations follow the product regardless of a no-returns sign.",
+        "Gift cards come with their own floor. Under federal rules, a gift card cannot expire for at least five years after it was loaded or activated, and dormancy or inactivity fees are restricted in the first year, so the card sitting in a stocking is not on a short clock. What varies is store-side: most retailers do not take gift cards back, and a handful of state laws govern small leftover balances.",
+        "The practical version for the week: dig out the gift receipt before leaving the house, check the store's posted window online, and go early, because the slowest week of the retail year for staffing is also the busiest for returns. And when a policy sounds harsher than expected, it is worth one calm ask, since holiday goodwill is a real thing stores exercise; it is just not something the law guarantees."
+      ]
     }
   ],
-  "updated": "2026-12-22T21:31:46Z"
+  "updated": "2026-12-22T22:07:00Z"
 }
