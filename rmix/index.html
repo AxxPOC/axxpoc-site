@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RMIX — YouTube link to karaoke</title>
-<meta name="description" content="Paste a YouTube link and sing along: RMIX remakes the song as a karaoke version with synced lyrics, bass boost and 8D audio.">
+<meta name="description" content="Paste a YouTube link and sing along: RMIX makes the karaoke version with synced lyrics, vocals-off or an instrumental cover of the same song.">
 <style>
 :root{--bg:#0a0a18;--panel:rgba(255,255,255,.05);--line:rgba(255,255,255,.09);--txt:#fff;--dim:#a9a3cf;--acc:#8b7bff;--acc2:#b7aeff}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -21,10 +21,17 @@ header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6
 .reqrow input::placeholder{color:#7d77a3}
 button{background:linear-gradient(90deg,#7c5cff,#5a8bff);border:0;color:#fff;font-weight:700;font-size:15px;padding:12px 20px;border-radius:10px;cursor:pointer}
 button:active{transform:scale(.98)}
+button:disabled{opacity:.5;cursor:default}
 .note{color:var(--dim);font-size:13px;margin-top:8px}
-.vrow{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
-.ck{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:14px;cursor:pointer}
-.ck input{width:17px;height:17px;accent-color:#7c5cff;cursor:pointer}
+.modes{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.mode{flex:1;min-width:180px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;color:var(--dim);font-weight:600;font-size:14px}
+.mode.on{border-color:#7c5cff;background:rgba(124,92,255,.18);color:#fff}
+.mode small{display:block;font-weight:400;color:var(--dim);margin-top:3px;font-size:12px}
+.prev{display:flex;gap:14px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.prev img{width:120px;border-radius:10px}
+.prev .t{font-weight:700;font-size:15px}
+.prev .a{color:var(--dim);font-size:13px}
+.lyrbox{width:100%;min-height:220px;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:#fff;font-size:13px;font-family:ui-monospace,Menlo,monospace;margin-top:10px;white-space:pre}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:8px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .15s}
 .card:hover{transform:translateY(-3px)}
@@ -58,8 +65,12 @@ footer{color:#6d6791;font-size:12px;margin-top:40px;text-align:center}
 .vid{position:fixed;inset:0;background:#08081a;z-index:60;display:none;flex-direction:column}
 .vid.on{display:flex}
 .vid video{flex:1;width:100%;background:#000}
+#vstage{flex:1;position:relative;display:none}
+#kcanvas{position:absolute;inset:0;width:100%;height:100%}
 .msg{font-size:14px;color:#9ff5c0;margin-top:10px;display:none}
 .err{color:#ff9f9f}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:sp 1s linear infinite;vertical-align:-2px;margin-right:8px}
+@keyframes sp{to{transform:rotate(360deg)}}
 @media(max-width:640px){.ly{font-size:22px}.ly.now{font-size:26px}}
 </style>
 </head>
@@ -69,17 +80,27 @@ footer{color:#6d6791;font-size:12px;margin-top:40px;text-align:center}
 
   <div class="panel">
     <h2>Make a karaoke version</h2>
-    <div class="reqrow">
+    <div class="reqrow" id="step1">
       <input id="url" type="url" placeholder="Paste a YouTube link">
-      <input id="ttl" type="text" placeholder="Song title (optional)">
-      <button id="go">Request it</button>
+      <button id="go">Make audio file</button>
     </div>
-    <div class="vrow">
-      <label class="ck"><input type="checkbox" id="v-karaoke" checked> karaoke video with synced lyrics</label>
-      <label class="ck"><input type="checkbox" id="v-bass"> bass boost version</label>
-      <label class="ck"><input type="checkbox" id="v-8d"> 8D audio version</label>
+    <div id="step2" style="display:none">
+      <div class="prev">
+        <img id="thumb" alt="">
+        <div><div class="t" id="ptitle"></div><div class="a" id="pauthor"></div></div>
+      </div>
+      <div class="modes">
+        <div class="mode on" id="m-vocals">Vocals off<small>the real track with the vocals stripped out</small></div>
+        <div class="mode" id="m-cover">Instrumental cover<small>same song, backing rebuilt with its own instruments</small></div>
+      </div>
+      <div style="margin-top:14px"><button id="mkvideo">Create video</button></div>
     </div>
-    <div class="note" id="note">Your request goes to the RMIX desk. Once it's processed, the karaoke version lands in the shared library below, ready for everyone.</div>
+    <div id="step3" style="display:none">
+      <div class="note" id="lyrnote"></div>
+      <textarea id="lyrtext" class="lyrbox" spellcheck="false" placeholder="Lyrics appear here when they're found. Edit them if you want, one line per line. Add [mm:ss] at the start of a line to pin its time, otherwise they sync automatically."></textarea>
+      <div style="margin-top:12px"><button id="syncsave">Sync &amp; save video</button> <button id="back2" style="background:rgba(255,255,255,.07)">Back</button></div>
+    </div>
+    <div class="note" id="note">Audio comes straight from the link. Pick vocals off for the real track with vocals stripped, or the instrumental cover rebuilt with its own instruments, same song.</div>
     <div class="msg" id="msg"></div>
   </div>
 
@@ -114,78 +135,216 @@ footer{color:#6d6791;font-size:12px;margin-top:40px;text-align:center}
 <div class="vid" id="vidbox">
   <button class="close" onclick="closeVideo()">Close</button>
   <video id="vid" controls playsinline></video>
+  <div id="vstage"><canvas id="kcanvas"></canvas></div>
 </div>
 
 <script>
-const WEB3FORMS_KEY = "bc0a3f87-df25-4a97-9532-0fd807411ddf";
+const API = "https://rmix-api.jacobuslucasbrandt.workers.dev";
 const $ = id => document.getElementById(id);
 
-async function loadLibrary(){
+/* ---------- generator ---------- */
+let job = null;
+function msg(text, err){ const m=$("msg"); m.style.display="block"; m.className="msg"+(err?" err":""); m.textContent=text; }
+function busy(btn, label){ btn.disabled=true; btn.innerHTML='<span class="spin"></span>'+label; }
+function unbusy(btn, label){ btn.disabled=false; btn.textContent=label; }
+function ytId(u){ const m=u.match(/(?:v=|youtu\.be\/|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/); return m?m[1]:null; }
+
+$("m-vocals").onclick = ()=>{ if(job){ job.mode="vocals"; } $("m-vocals").classList.add("on"); $("m-cover").classList.remove("on"); };
+$("m-cover").onclick = ()=>{ if(job){ job.mode="cover"; } $("m-cover").classList.add("on"); $("m-vocals").classList.remove("on"); };
+
+$("go").onclick = async () => {
+  const url = $("url").value.trim();
+  if(!ytId(url)){ msg("Paste a YouTube link first.", true); return; }
+  const btn=$("go"); busy(btn,"Reading the link...");
   try{
-    const r = await fetch("library.json", {cache:"no-store"});
-    const lib = await r.json();
-    const g = $("grid"); g.innerHTML = "";
-    $("empty").style.display = lib.songs.length ? "none" : "block";
-    if(!lib.songs.length) $("empty").textContent = "The library is warming up. Request a song above and it'll appear here.";
-    lib.songs.forEach((s,i)=>{
-      const c = document.createElement("div"); c.className = "card";
-      c.innerHTML = `<img loading="lazy" src="${s.cover}" alt="${s.title}">
-        <div class="meta"><div class="t">${s.title}</div><div class="a">${s.artist||""}</div>
-        <div class="row"><span class="chip">${fmt(s.duration)}</span><span class="chip">karaoke</span>
-        <span class="chip">lyrics synced</span></div></div>`;
-      c.onclick = ()=> openPlayer(i);
-      g.appendChild(c);
-    });
-    window.LIB = lib.songs;
-  }catch(e){ $("empty").textContent = "Library failed to load. Refresh to try again."; }
+    const meta = await (await fetch(API+"/meta?url="+encodeURIComponent(url))).json();
+    if(meta.error) throw new Error(meta.error);
+    job = {videoId:meta.videoId, title:meta.title, author:meta.author, thumb:meta.thumb, slug:meta.videoId, mode:"vocals"};
+    $("m-vocals").classList.add("on"); $("m-cover").classList.remove("on");
+    msg("Found it: "+meta.title+". Making the audio file...");
+    busy(btn,"Making the audio file...");
+    const r = await fetch(API+"/audio", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({url, slug:job.slug})});
+    const j = await r.json();
+    if(j.error) throw new Error(j.error);
+    job.duration = j.duration;
+    $("thumb").src = job.thumb; $("ptitle").textContent = job.title; $("pauthor").textContent = job.author;
+    $("step1").style.display="none"; $("step2").style.display="block";
+    msg("");
+  }catch(e){ msg("Couldn't make the audio file: "+e.message, true); unbusy(btn,"Make audio file"); }
+};
+
+$("mkvideo").onclick = async () => {
+  const btn=$("mkvideo"); busy(btn,"Finding the lyrics...");
+  let lrc = "", found = false;
+  try{
+    const r = await fetch(API+"/lyrics", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({title:job.title, artist:job.author, duration:job.duration})});
+    const j = await r.json();
+    if(j.found && j.synced){ lrc = j.synced; found = true; }
+    else if(j.found && j.plain){ lrc = j.plain; found = true; }
+  }catch(e){}
+  $("step2").style.display="none"; $("step3").style.display="block";
+  $("lyrtext").value = lrc;
+  $("lyrnote").textContent = found ? "Lyrics found and time-synced. Edit anything you want, then sync & save." : "Couldn't find lyrics automatically. Paste them in, one line per line, and they'll sync automatically.";
+  unbusy(btn,"Create video");
+};
+
+$("back2").onclick = ()=>{ $("step3").style.display="none"; $("step2").style.display="block"; };
+
+function parseLrcText(txt, dur){
+  const lines = txt.split("\n").map(s=>s.trim()).filter(Boolean);
+  const out=[]; let plain=[];
+  lines.forEach(l=>{
+    const m = l.match(/^\[(\d+):(\d+(?:\.\d+)?)\](.*)$/);
+    if(m) out.push({t:(+m[1])*60 + (+m[2]), txt:m[3].replace(/<[^>]*>/g,"").trim()});
+    else plain.push(l);
+  });
+  if(out.length) return out.sort((a,b)=>a.t-b.t);
+  const start = dur*0.06, span = dur*0.90, step = plain.length>1 ? span/(plain.length) : 3;
+  plain.forEach((l,i)=> out.push({t:+(start+i*step).toFixed(2), txt:l}));
+  return out;
+}
+
+$("syncsave").onclick = async () => {
+  const btn=$("syncsave"); busy(btn,"Syncing...");
+  try{
+    const lrc = parseLrcText($("lyrtext").value, job.duration||200);
+    const body = {slug:job.slug, title:job.title, artist:job.author, videoId:job.videoId, cover:job.thumb, duration:job.duration, lrc, mode:job.mode};
+    if(job.mode==="cover"){ busy(btn,"Building the backing track..."); body.beats = await analyzeBacking(API+"/audio/"+job.slug); }
+    const r = await fetch(API+"/song", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body)});
+    const j = await r.json();
+    if(j.error) throw new Error(j.error);
+    msg("Saved. Opening the video...");
+    await loadLibrary();
+    $("step3").style.display="none"; $("step1").style.display="flex"; $("url").value="";
+    unbusy(btn,"Sync & save video");
+    const i = window.LIB.findIndex(s=>s.slug===job.slug);
+    if(i>=0) openPlayer(i, true);
+  }catch(e){ msg("Couldn't save: "+e.message, true); unbusy(btn,"Sync & save video"); }
+};
+
+/* beat + bass analysis for the instrumental cover: reads the real track, finds its tempo, beat grid and bass notes so the rebuilt instruments follow the same song */
+async function analyzeBacking(aurl){
+  const ab = await (await fetch(aurl)).arrayBuffer();
+  const ac = new (window.AudioContext||window.webkitAudioContext)();
+  const buf = await ac.decodeAudioData(ab);
+  ac.close && ac.close();
+  const sr = buf.sampleRate;
+  const N = buf.numberOfChannels>1?2:1;
+  const Lc = buf.getChannelData(0), Rc = N>1?buf.getChannelData(1):Lc;
+  const hop = Math.round(sr*0.01);
+  const frames = Math.min(Math.floor(Lc.length/hop), Math.round(buf.duration*100));
+  const env = new Float32Array(frames), lowenv = new Float32Array(frames);
+  let lp=0; const a1 = Math.exp(-2*Math.PI*150/sr);
+  for(let f=0; f<frames; f++){
+    let e=0, el=0; const off=f*hop;
+    for(let i=0;i<hop;i++){ const s=(Lc[off+i]+Rc[off+i])*0.5; lp = a1*lp + (1-a1)*s; e+=s*s; el+=lp*lp; }
+    env[f]=Math.sqrt(e/hop); lowenv[f]=Math.sqrt(el/hop);
+  }
+  const flux=new Float32Array(frames);
+  for(let f=1;f<frames;f++) flux[f]=Math.max(0, lowenv[f]-lowenv[f-1]);
+  let best=110, bestv=-1;
+  for(let bpm=70; bpm<=180; bpm++){
+    const lag=Math.round(6000/bpm); let v=0;
+    for(let f=0; f+lag<frames; f++) v+=flux[f]*flux[f+lag];
+    if(v>bestv){ bestv=v; best=bpm; }
+  }
+  const spb=60/best, fps=100;
+  let bestPhase=0, bestPv=-1;
+  for(let k=0;k<20;k++){
+    const ph=k/20*spb; let v=0;
+    for(let b=0;;b++){ const f=Math.round((ph+b*spb)*fps); if(f>=frames)break; v+=flux[f]; }
+    if(v>bestPv){bestPv=v;bestPhase=ph;}
+  }
+  const beats=[]; for(let b=0;;b++){ const t=bestPhase+b*spb; if(t>buf.duration-0.1)break; beats.push(+t.toFixed(2)); }
+  // kick: low-band onset strength per beat
+  const lowAvg = lowenv.reduce((s,x)=>s+x,0)/frames;
+  const kicks = beats.map((t,i)=>{ const f=Math.round(t*fps); const str = flux[f]/(lowAvg+1e-6); return str>0.18; });
+  // bass note per beat: dominant low frequency via zero crossings of the lowpassed mono
+  let lp2=0; const a2=Math.exp(-2*Math.PI*250/sr);
+  const lpsig=new Float32Array(Lc.length);
+  for(let i=0;i<Lc.length;i++){ lp2 = a2*lp2 + (1-a2)*Lc[i]; lpsig[i]=lp2; }
+  const bass=[];
+  beats.forEach((t,i)=>{
+    const i0=Math.round(t*sr), w=Math.round(0.09*sr);
+    if(i0+w>=Lc.length) return;
+    let zc=0, en=0;
+    for(let j=i0;j<i0+w;j++){ en+=lpsig[j]*lpsig[j]; if((lpsig[j]>=0)!==(lpsig[j+1]>=0)) zc++; }
+    const rms=Math.sqrt(en/w);
+    const f = (zc/w)*sr/2;
+    if(rms>0.004 && f>40 && f<220) bass.push({b:i, f:+f.toFixed(1)});
+  });
+  return {bpm:+best.toFixed(1), beats, kicks: kicks.map((k,i)=>k?i:-1).filter(i=>i>=0), bass};
+}
+
+/* ---------- library ---------- */
+async function loadLibrary(){
+  let songs=[];
+  try{ const lib = await (await fetch("library.json",{cache:"no-store"})).json(); songs = lib.songs.slice(); }catch(e){}
+  try{
+    const kv = await (await fetch(API+"/songs",{cache:"no-store"})).json();
+    kv.forEach(s=>{ if(!songs.find(x=>x.slug===s.slug)) songs.push({slug:s.slug,title:s.title,artist:s.artist,cover:s.cover,duration:s.duration,mode:s.mode,kv:true}); });
+  }catch(e){}
+  const g=$("grid"); g.innerHTML="";
+  $("empty").style.display = songs.length ? "none" : "block";
+  if(!songs.length) $("empty").textContent = "The library is warming up. Make a karaoke version above and it'll appear here.";
+  songs.forEach(s=>{
+    const c=document.createElement("div"); c.className="card";
+    c.innerHTML = `<img loading="lazy" src="${s.cover}" alt="${s.title}">
+      <div class="meta"><div class="t">${s.title}</div><div class="a">${s.artist||""}</div>
+      <div class="row"><span class="chip">${fmt(s.duration)}</span><span class="chip">${s.mode==="cover"?"instrumental cover":"karaoke"}</span><span class="chip">lyrics synced</span></div></div>`;
+    c.onclick = ()=> openPlayer(songs.indexOf(s));
+    g.appendChild(c);
+  });
+  window.LIB = songs;
 }
 function fmt(s){ s=Math.round(s||0); return Math.floor(s/60)+":"+String(s%60).padStart(2,"0"); }
 
-$("go").onclick = async ()=>{
-  const url = $("url").value.trim();
-  const m = $("msg"); m.style.display="block";
-  if(!url){ m.className="msg err"; m.textContent="Paste a YouTube link first."; return; }
-  const edits = [$("v-karaoke").checked && "karaoke video with synced lyrics", $("v-bass").checked && "bass boost version", $("v-8d").checked && "8D audio version"].filter(Boolean).join(", ") || "none";
-  $("go").disabled = true; $("go").textContent = "Sending...";
-  try{
-    const res = await fetch("https://api.web3forms.com/submit", {
-      method:"POST", headers:{"Content-Type":"application/json", Accept:"application/json"},
-      body: JSON.stringify({access_key: WEB3FORMS_KEY, subject:"RMIX request", from_name:"RMIX",
-        message:"YouTube link: "+url+"\nTitle: "+($("ttl").value.trim()||"(from link)")+"\nEdits requested: "+edits+"\nSource: rmix page"})
-    });
-    const j = await res.json();
-    if(j.success){ m.className="msg"; m.textContent="Request sent. Watch the library, it lands here once it's processed."; $("url").value=""; $("ttl").value=""; }
-    else throw new Error("no");
-  }catch(e){ m.className="msg err"; m.textContent="Couldn't send the request. Try again in a minute."; }
-  $("go").disabled = false; $("go").textContent = "Request it";
-};
-
 /* ---------- player ---------- */
-let cur=-1, LRC=[], actx=null, bass=null, panner=null, lfoGain=null, wet=null, dry=null, conv=null, audio=null;
+let cur=-1, LRC=[], actx=null, bass=null, panner=null, lfoGain=null, wet=null, dry=null, conv=null, audio=null, stripOut=null, mixG=null, curMode=null, SYN=null, schedTimer=null, schedPos=0;
 function parseLRC(txt){
   const out=[];
   txt.split("\n").forEach(l=>{
     const m=l.match(/^\[(\d+):(\d+(?:\.\d+)?)\](.*)$/);
-    if(m) out.push({t: +m[1]*60 + +m[2], txt: m[3].replace(/<[^>]*>/g,"").trim()});
+    if(m) out.push({t:(+m[1])*60 + (+m[2]), txt:m[3].replace(/<[^>]*>/g,"").trim()});
   });
   return out.sort((a,b)=>a.t-b.t);
 }
-async function openPlayer(i){
+async function audioUrl(i){
+  const s=window.LIB[i];
+  if(s.kv || s.mode) return API+"/audio/"+s.slug;
+  return s.audio;
+}
+async function openPlayer(i, video){
   cur=i; const s=window.LIB[i];
   $("art").src = s.cover;
   $("player").classList.add("on");
   if(!audio){
-    audio = new Audio(); audio.preload="auto";
+    audio = new Audio(); audio.preload="auto"; audio.crossOrigin="anonymous";
     setupAudio();
     audio.ontimeupdate = ()=>{ paint(); };
     audio.onended = ()=>{ $("pp").innerHTML="&#9654;"; };
   }
-  audio.src = s.audio;
-  LRC = [];
-  if(s.lrc){ try{ LRC = parseLRC(await (await fetch(s.lrc)).text()); }catch(e){} }
+  audio.src = await audioUrl(i);
+  LRC=[]; SYN=null; curMode = s.mode || (s.video?"none":"none");
+  if(s.lrcurl){ try{ LRC = parseLRC(await (await fetch(s.lrcurl)).text()); }catch(e){} }
+  if(s.kv || s.mode){
+    try{
+      const rec = await (await fetch(API+"/song/"+s.slug,{cache:"no-store"})).json();
+      if(rec.lrc && rec.lrc.length) LRC = rec.lrc;
+      curMode = rec.mode || "vocals";
+      SYN = curMode==="cover" ? (rec.beats||null) : null;
+    }catch(e){}
+  }
   buildLyr();
+  applyMode();
   audio.play().then(()=>{ $("pp").innerHTML="&#10074;&#10074;"; }).catch(()=>{});
   location.hash = "#play-"+s.slug;
+  if(video) openVideo();
+}
+function applyMode(){
+  if(!actx) return;
+  const on = (curMode==="vocals"||curMode==="cover") ? 1 : 0;
+  stripOut.gain.value = on;
 }
 function buildLyr(){
   const box=$("lyr"); box.innerHTML="";
@@ -212,10 +371,11 @@ $("seek").onclick = e=>{
   if(!audio||!audio.duration) return;
   const r=e.currentTarget.getBoundingClientRect();
   audio.currentTime = (e.clientX-r.left)/r.width*audio.duration;
+  stopSynth();
 };
 function togglePlay(){
   if(!audio) return;
-  if(audio.paused){ audio.play(); $("pp").innerHTML="&#10074;&#10074;"; } else { audio.pause(); $("pp").innerHTML="&#9654;"; }
+  if(audio.paused){ audio.play(); $("pp").innerHTML="&#10074;&#10074;"; } else { audio.pause(); $("pp").innerHTML="&#9654;"; stopSynth(); }
 }
 document.addEventListener("keydown", e=>{
   if(!$("player").classList.contains("on")) return;
@@ -224,6 +384,7 @@ document.addEventListener("keydown", e=>{
 });
 function closePlayer(){
   if(audio) audio.pause();
+  stopSynth();
   $("player").classList.remove("on");
   history.replaceState(null,"","#");
 }
@@ -238,8 +399,23 @@ function setupAudio(){
   const lfo = actx.createOscillator(); lfo.frequency.value=0.13;
   lfoGain = actx.createGain(); lfoGain.gain.value=0;
   lfo.connect(lfoGain); lfoGain.connect(panner.pan); lfo.start();
+  // vocal strip: L - R (center gone) + low end kept from the full mix
+  const split = actx.createChannelSplitter(2);
+  const gl = actx.createGain(); gl.gain.value=1;
+  const gr = actx.createGain(); gr.gain.value=-1;
+  const lowlp = actx.createBiquadFilter(); lowlp.type="lowpass"; lowlp.frequency.value=180;
+  const lowsum = actx.createGain(); lowsum.gain.value=0.9;
+  stripOut = actx.createGain(); stripOut.gain.value=0;
+  const merge = actx.createChannelMerger(2);
+  split.connect(gl,0); split.connect(gr,1); gl.connect(stripOut); gr.connect(stripOut);
+  split.connect(lowlp,0); lowlp.connect(lowsum); lowsum.connect(stripOut);
+  stripOut.connect(merge,0,0); stripOut.connect(merge,0,1);
+  mixG = actx.createGain(); mixG.gain.value=1;
   const master = actx.createGain();
-  src.connect(bass);
+  src.connect(mixG);
+  src.connect(split);
+  merge.connect(mixG);
+  mixG.connect(bass);
   bass.connect(dry); dry.connect(panner);
   bass.connect(conv); conv.connect(wet); wet.connect(panner);
   panner.connect(master); master.connect(actx.destination);
@@ -254,12 +430,188 @@ function impulse(sec, decay){
 function tBass(){ bass.gain.value = bass.gain.value? 0 : 10; $("tbass").classList.toggle("onx"); }
 function t8d(){ lfoGain.gain.value = lfoGain.gain.value? 0 : 0.9; if(!lfoGain.gain.value) panner.pan.value=0; $("t8d").classList.toggle("onx"); }
 function tRev(){ wet.gain.value = wet.gain.value? 0 : 0.35; dry.gain.value = wet.gain.value? 0.8 : 1; $("trev").classList.toggle("onx"); }
+
+/* ---------- rebuilt backing for the cover mode ---------- */
+let synBus=null;
+function stopSynth(){
+  if(schedTimer){ clearInterval(schedTimer); schedTimer=null; }
+  if(synBus){ try{ synBus.gain.setTargetAtTime(0, actx.currentTime, 0.05); }catch(e){} }
+}
+function startSynth(){
+  if(!SYN || !SYN.beats || !SYN.beats.length || !actx) return;
+  if(synBus){ try{ synBus.gain.setTargetAtTime(0.5, actx.currentTime, 0.05); }catch(e){} }
+  else {
+    synBus = actx.createGain(); synBus.gain.value=0.5; synBus.connect(actx.destination);
+  }
+  schedPos = 0;
+  const spb = 60/(SYN.bpm||120);
+  const beatSet = new Set((SYN.kicks||[]));
+  const bassMap = {}; (SYN.bass||[]).forEach(x=>{ bassMap[x.b]=x.f; });
+  schedTimer = setInterval(()=>{
+    if(!audio || audio.paused) return;
+    const now = audio.currentTime, ahead = now+2.0;
+    while(schedPos<SYN.beats.length && SYN.beats[schedPos] < ahead){
+      const bt = SYN.beats[schedPos], i = schedPos;
+      if(bt >= now-0.05){
+        const at = actx.currentTime + Math.max(0, bt-now);
+        if(beatSet.has(i)) kick(at);
+        if(i%4===2) snare(at);
+        hat(at); hat(at+spb/2, true);
+        if(bassMap[i]!==undefined) bassNote(at, bassMap[i], spb*0.9);
+      }
+      schedPos++;
+    }
+    if(schedPos>=SYN.beats.length){ clearInterval(schedTimer); schedTimer=null; }
+  }, 400);
+}
+function kick(at){
+  const o=actx.createOscillator(), g=actx.createGain();
+  o.frequency.setValueAtTime(120,at); o.frequency.exponentialRampToValueAtTime(45,at+0.12);
+  g.gain.setValueAtTime(0.9,at); g.gain.exponentialRampToValueAtTime(0.001,at+0.28);
+  o.connect(g); g.connect(synBus); o.start(at); o.stop(at+0.3);
+}
+function snare(at){
+  const len=0.16, b=actx.createBuffer(1, actx.sampleRate*len, actx.sampleRate), d=b.getChannelData(0);
+  for(let i=0;i<d.length;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,2);
+  const s=actx.createBufferSource(); s.buffer=b;
+  const bp=actx.createBiquadFilter(); bp.type="bandpass"; bp.frequency.value=1800; bp.Q.value=0.8;
+  const g=actx.createGain(); g.gain.value=0.5;
+  s.connect(bp); bp.connect(g); g.connect(synBus); s.start(at);
+}
+function hat(at, soft){
+  const len=soft?0.03:0.05, b=actx.createBuffer(1, actx.sampleRate*len, actx.sampleRate), d=b.getChannelData(0);
+  for(let i=0;i<d.length;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,3);
+  const s=actx.createBufferSource(); s.buffer=b;
+  const hp=actx.createBiquadFilter(); hp.type="highpass"; hp.frequency.value=7000;
+  const g=actx.createGain(); g.gain.value=soft?0.12:0.2;
+  s.connect(hp); hp.connect(g); g.connect(synBus); s.start(at);
+}
+function bassNote(at, f, dur){
+  const o=actx.createOscillator(); o.type="triangle"; o.frequency.value=f;
+  const g=actx.createGain();
+  g.gain.setValueAtTime(0.0001,at); g.gain.linearRampToValueAtTime(0.35,at+0.02);
+  g.gain.setTargetAtTime(0.0001,at+dur*0.7,0.06);
+  const lp=actx.createBiquadFilter(); lp.type="lowpass"; lp.frequency.value=900;
+  o.connect(lp); lp.connect(g); g.connect(synBus); o.start(at); o.stop(at+dur+0.3);
+}
+audio && null;
+/* hook synth start/stop into play state */
+const _playWatch = setInterval(()=>{}, 1e9);
+document.addEventListener("play", ()=>{ if(curMode==="cover") startSynth(); }, true);
+document.addEventListener("pause", ()=>{ stopSynth(); }, true);
+
+/* ---------- video screen ---------- */
+let vRAF=null;
 function openVideo(){
   const s=window.LIB[cur]; if(!s) return;
-  const v=$("vid"); v.src=s.video; $("vidbox").classList.add("on"); v.play().catch(()=>{});
+  if(s.video){ const v=$("vid"); v.src=s.video; $("vidbox").classList.add("on"); $("vid").style.display="block"; $("vstage").style.display="none"; v.play().catch(()=>{}); return; }
+  $("vidbox").classList.add("on"); $("vid").style.display="none"; $("vstage").style.display="block";
+  const cv=$("kcanvas"); fitCanvas(cv);
+  cancelAnimationFrame(vRAF); loopKaraoke(cv);
 }
-function closeVideo(){ const v=$("vid"); v.pause(); v.src=""; $("vidbox").classList.remove("on"); }
-loadLibrary();
+function closeVideo(){ const v=$("vid"); v.pause(); v.src=""; $("vidbox").classList.remove("on"); cancelAnimationFrame(vRAF); }
+function fitCanvas(cv){ cv.width = Math.max(2, cv.clientWidth*devicePixelRatio); cv.height = Math.max(2, cv.clientHeight*devicePixelRatio); }
+window.addEventListener("resize", ()=>{ const cv=$("kcanvas"); if($("vstage").style.display==="block") fitCanvas(cv); });
+
+/* sing-king style karaoke canvas: big bold uppercase, pink fill sweeps each word, bouncing ball, 3-2-1 countdown, RMIX logo bottom right */
+function loopKaraoke(cv){
+  const ctx=cv.getContext("2d");
+  const draw=()=>{
+    const W=cv.width, H=cv.height, t=audio?audio.currentTime:0;
+    ctx.fillStyle="#08081a"; ctx.fillRect(0,0,W,H);
+    const g=ctx.createRadialGradient(W*0.7,H*0.2,10,W*0.7,H*0.2,W*0.9);
+    g.addColorStop(0,"rgba(60,30,110,.35)"); g.addColorStop(1,"rgba(8,8,26,0)");
+    ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+    ctx.textAlign="center"; ctx.textBaseline="middle";
+    let idx=-1; for(let i=0;i<LRC.length;i++){ if(LRC[i].t<=t) idx=i; else break; }
+    const next = LRC[idx+1];
+    if(idx<0 && LRC.length){
+      const first=LRC[0].t, remain=first-t;
+      if(remain>0 && remain<=3.05){
+        const n=Math.ceil(remain);
+        ctx.font="800 "+Math.round(H*0.22)+"px -apple-system,'Segoe UI',Roboto,sans-serif";
+        ctx.fillStyle="rgba(255,255,255,.9)";
+        ctx.fillText(String(n), W/2, H/2);
+        ctx.font="600 "+Math.round(H*0.035)+"px -apple-system,sans-serif";
+        ctx.fillStyle="rgba(255,255,255,.45)";
+        ctx.fillText("GET READY", W/2, H/2+H*0.14);
+      }
+    }
+    if(idx>=0){
+      const line=LRC[idx], lineEnd = next? next.t : (line.t+4);
+      const size=Math.round(H*0.085), gap=Math.round(size*0.45);
+      ctx.font="800 "+size+"px -apple-system,'Segoe UI',Roboto,sans-serif";
+      const words=(line.txt||"").toUpperCase().split(/\s+/).filter(Boolean);
+      const maxW=W*0.82; const rows=[]; let row=[];
+      words.forEach(word=>{
+        const test=row.concat([word]).join(" ");
+        if(ctx.measureText(test).width>maxW && row.length){ rows.push(row); row=[]; }
+        row.push(word);
+      });
+      if(row.length) rows.push(row);
+      const totalH=rows.length*size+(rows.length-1)*gap;
+      const top=H/2-totalH/2+size/2;
+      const chars=words.map(x=>x.length+1), tot=chars.reduce((a,b)=>a+b,0)||1;
+      let acc=0; const wts=words.map(word=>{ const s0=acc/tot; acc+=word.length+1; return s0; });
+      const fill=Math.min(1,Math.max(0,(t-line.t)/(lineEnd-line.t)));
+      let wi=words.length-1;
+      for(let i=0;i<words.length;i++){ if(fill>=wts[i]) wi=i; }
+      let rowIdx=0, inRow=0, seen=0;
+      for(let ri=0;ri<rows.length;ri++){ if(wi<seen+rows[ri].length){ rowIdx=ri; inRow=wi-seen; break; } seen+=rows[ri].length; }
+      // draw all rows dim, current row brighter
+      let y=top;
+      rows.forEach((r,ri)=>{
+        const rowTxt=r.join(" ");
+        const rowW=ctx.measureText(rowTxt).width;
+        let x=W/2-rowW/2;
+        ctx.fillStyle = ri===rowIdx ? "rgba(255,255,255,.25)" : "rgba(255,255,255,.16)";
+        r.forEach(word=>{
+          const wW=ctx.measureText(word).width;
+          ctx.fillText(word, x+wW/2, y);
+          x+=wW+ctx.measureText(" ").width;
+        });
+        y+=size+gap;
+      });
+      // pink fill sweeping the current row's words
+      y=top+rowIdx*(size+gap);
+      {
+        const r=rows[rowIdx];
+        const rowW=ctx.measureText(r.join(" ")).width;
+        let x=W/2-rowW/2;
+        r.forEach((word,ii)=>{
+          const wW=ctx.measureText(word).width;
+          const wIndex=globalIndex(rowIdx, ii, rows);
+          const wt=wts[wIndex], wt2=wts[wIndex+1]!==undefined?wts[wIndex+1]:1;
+          if(wt!==undefined){
+            const p=wt2>wt?Math.min(1,Math.max(0,(fill-wt)/(wt2-wt))):0;
+            if(p>0){
+              ctx.save(); ctx.beginPath(); ctx.rect(x, y-size*0.75, wW*p, size*1.5); ctx.clip();
+              ctx.fillStyle="#ff5fa2"; ctx.fillText(word, x+wW/2, y); ctx.restore();
+            }
+          }
+          x+=wW+ctx.measureText(" ").width;
+        });
+      }
+      // bouncing ball over the current word
+      ctx.font="800 "+size+"px -apple-system,'Segoe UI',Roboto,sans-serif";
+      const r=rows[rowIdx];
+      const rowW=ctx.measureText(r.join(" ")).width;
+      let bx=W/2-rowW/2;
+      for(let i=0;i<inRow;i++) bx+=ctx.measureText(r[i]+" ").width;
+      bx+=ctx.measureText(r[inRow]).width/2;
+      const hop=Math.abs(Math.sin(((t*1.6)%1)*Math.PI))*size*0.45;
+      ctx.beginPath(); ctx.arc(bx, top+rowIdx*(size+gap)-size*0.5-hop, size*0.12, 0, 7);
+      ctx.fillStyle="#ff5fa2"; ctx.fill();
+    }
+    ctx.font="800 "+Math.round(H*0.028)+"px -apple-system,sans-serif";
+    ctx.fillStyle="rgba(255,255,255,.35)"; ctx.textAlign="right";
+    ctx.fillText("RMIX", W-W*0.035, H-H*0.045);
+    ctx.textAlign="center";
+    vRAF=requestAnimationFrame(draw);
+  };
+  draw();
+}
+function globalIndex(rowIdx, inRow, rows){ let c=0; for(let r=0;r<rowIdx;r++) c+=rows[r].length; return c+inRow; }
 </script>
 </body>
 </html>
