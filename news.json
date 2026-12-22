@@ -3000,7 +3000,40 @@
         "The same pattern repeats the following week. New Year's Eve, Thursday, December 31, is a working day with mail delivered, though hours can vary there too, and New Year's Day, Friday, January 1, 2027, closes Post Offices nationwide with no regular delivery. Normal Saturday service resumes January 2.",
         "For Colorado Springs readers, the practical steps are the same as anywhere: look up your local office's holiday hours before an afternoon trip on the 24th or the 31st, use the kiosks or a blue collection box when counters are shut, and don't expect a carrier on the 25th or January 1. USPS's full day-by-day holiday service schedule is on usps.com."
       ]
+    },
+    {
+      "slug": "holiday-leftovers-safety",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The four-day clock on Christmas leftovers: what USDA says about the turkey, the ham and the gravy",
+      "dek": "Leftovers are safe 3 to 4 days refrigerated, and the two-hour rule starts the moment the meal ends. The Food Safety and Inspection Service's holiday rules, in one place.",
+      "writer": "Sarah Jenkins",
+      "date": "December 22, 2026",
+      "read": 3,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "food safety",
+        "USDA",
+        "leftovers",
+        "Christmas",
+        "holidays"
+      ],
+      "pub": "2026-12-22T19:58:00Z",
+      "upd": "2026-12-22T19:58:00Z",
+      "body": [
+        "A Christmas fridge is a crowded place, and USDA's Food Safety and Inspection Service gives the schedule that keeps it safe: leftovers are good for 3 to 4 days in a refrigerator at 40 degrees or below, and the two-hour rule starts the moment the meal ends, because perishable food left out longer than two hours (one hour above 90 degrees) should be thrown away. Dinner on Friday, December 25 means the fridge portion is done by Monday the 28th or Tuesday the 29th.",
+        "The two rules people most often break are easy to fix. Hot food does not need to cool on the counter: FSIS says it can go straight into the refrigerator, divided into shallow containers so it chills quickly. And reheating is not a rescue for food that sat out too long; the spores behind the common holiday culprit Clostridium perfringens survive warming, so food left out past the two-hour window is discard territory, not second-chance territory.",
+        "Reheat everything to 165 degrees on a food thermometer, and bring gravy, sauces and soups to a rolling boil. Ham has its own wrinkle: a fully cooked, USDA-inspected ham as purchased only needs 140 degrees, but once it has been cut, repackaged or is being reheated as a leftover, the target is 165. Frozen leftovers can go straight to the oven or microwave without thawing, though reheating takes longer, and anything thawed in the refrigerator should be eaten within 3 to 4 days.",
+        "The freezer buys time, with quality limits rather than safety limits: cooked turkey keeps indefinitely at 0 degrees but is best within 2 to 6 months, ham within 1 to 2 months, and side dishes like stuffing and potatoes freeze well in portions. FSIS notes leftovers reheated to 165 degrees can be safely refrozen, and food thawed in cold water should be cooked before it goes back in the freezer.",
+        "The agency's closing line covers everything it does not: when in doubt, throw it out. You cannot see, smell or taste most of the bacteria that cause food poisoning, and no amount of reheating changes that math."
+      ]
     }
   ],
-  "updated": "2026-12-22T19:13:01Z"
+  "updated": "2026-12-22T19:58:00Z"
 }
