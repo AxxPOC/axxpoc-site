@@ -2297,7 +2297,40 @@
         "Refusal has its own trap: once a driver is lawfully arrested for DUI, refusing a breath or blood test carries increased consequences on top of the charge itself, and CDOT explains them at codot.gov/choosetotest. After this enforcement period ends Jan. 4, the next one is already scheduled: Winter Blitz runs Jan. 14-25, 2027.",
         "The practical plan for the two big nights is the one CDOT keeps repeating: plan a sober ride home before the evening starts, not from the driver's seat at the end of it. Campaign details are at HeatIsOnColorado.com and Colorado's DUI law FAQ is at NoDUIColorado.org."
       ]
+    },
+    {
+      "slug": "hypothermia-frostbite-signs",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Know the two cold-weather emergencies before the coldest night arrives",
+      "dek": "The National Weather Service's warning signs for hypothermia and frostbite are easy to spot once you know them, and the difference matters for how you help. A wind chill of 20 below can frostbite exposed skin in 30 minutes.",
+      "writer": "Owen Brooks",
+      "date": "December 21, 2026",
+      "read": 3,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "hypothermia",
+        "frostbite",
+        "wind chill",
+        "cold safety",
+        "national weather service"
+      ],
+      "pub": "2026-12-22T09:59:00Z",
+      "upd": "2026-12-22T09:59:00Z",
+      "body": [
+        "Two different things can go wrong with a body in extreme cold, and the National Weather Service's guidance treats them separately. Frostbite is frozen skin: a loss of feeling and a white or pale appearance in the extremities, typically fingers, toes, ear lobes or the tip of the nose. Hypothermia is the whole body cooling below 95 degrees Fahrenheit, and it can kill; survivors can face lasting kidney, liver and pancreas problems.",
+        "The hypothermia warning signs, per the NWS, are uncontrollable shivering, memory loss, disorientation, incoherence, slurred speech, drowsiness and apparent exhaustion. Infants and elderly people are the most susceptible. On frostbite, the guidance is to get medical help immediately; if you must wait for help, slowly rewarm the affected areas using warm, not hot, water, and if hypothermia is also in play, warm the body core before the extremities.",
+        "Wind chill is the clock on frostbite. At a wind chill of minus 20, exposed skin can freeze in 30 minutes, and the NWS wind chill chart shades three danger bands at 30, 10 and 5 minutes. One correction worth carrying: wind chill only matters to living things. Pipes and car radiators cool faster in wind but never below the actual air temperature, so the arctic front's wind chills threaten people and pets, not plumbing.",
+        "The simplest protection is layered, loose-fitting, lightweight clothing; air trapped between layers insulates, and peeling a layer off avoids the sweat that chills later. Stay dry, cover extremities, and keep an eye on anyone working or playing outside in this week's sub-zero wind chills.",
+        "Anyone showing the shivering-then-confusion progression needs warmth from the inside out and a medical evaluation. The NWS winter weather safety pages at weather.gov carry the full wind chill chart and first-aid detail, worth a read before the coldest morning of the week."
+      ]
     }
   ],
-  "updated": "2026-12-22T09:12:35Z"
+  "updated": "2026-12-22T09:59:00Z"
 }
