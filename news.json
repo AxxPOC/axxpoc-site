@@ -2699,7 +2699,41 @@
         "For travelers the week carries more than one weather note. Regionwide coverage of Christmas travel warns of single-digit low temperatures at points during Christmas week, and mountain routes should expect winter storms even where the plains stay dry.",
         "Practical translation for the week ahead: bundle the Christmas Eve and Christmas Day plans for cold more than for snow, watch the forecast as the midweek system sorts itself out, and if the roads matter to your plans, the cold snap and possible snow arrive together, which is the combination worth packing for."
       ]
+    },
+    {
+      "slug": "car-puffing-law-warnings",
+      "category": "public-safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "'Puffing' is illegal in Colorado, and on subzero mornings it is also the easiest way to lose your car",
+      "dek": "A running car with no one in it is a traffic infraction and a standing invitation to thieves, Colorado Springs police say. Remote start with locked doors is the one exemption.",
+      "writer": "Sarah Jenkins",
+      "date": "December 22, 2026",
+      "read": 4,
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "public safety",
+        "colorado springs police",
+        "auto theft",
+        "winter",
+        "cars",
+        "law"
+      ],
+      "pub": "2026-12-22T15:44:18Z",
+      "upd": "2026-12-22T15:44:18Z",
+      "body": [
+        "The coldest mornings of the year bring out the same police warning every winter: a car left running and unattended to warm up, known to law enforcement as \"puffing,\" is illegal in Colorado and one of the easiest ways to become a vehicle-theft victim. Colorado Springs police have said the habit shows up as a seasonal bump in thefts precisely when temperatures drop, and that officers are not out ticketing puffers; they are showing up after the car is gone.",
+        "The law treats it as a matter of vehicle security: leaving an unsecured vehicle running and unattended is a traffic infraction, and CSPD has cited a $60 fine for it. Officers note that the fob or key left inside counts too. \"Any vehicle that can be driven, with the key in the ignition or if the key fob is left inside, would make it very easy for someone to steal,\" CSPD Officer Sid Santos told reporters this month.",
+        "There is one clean exemption: vehicles with a remote-start or factory auto-start system that keeps the car secured while it idles. Cars with auto-start are fine because the engine will not keep running or cannot be driven off without the fob present. For everyone else, the advice is blunt: stay with the car, or warm it up while you scrape the windshield.",
+        "Detectives' interviews with suspected thieves back the warning up. Police have said suspects will drive around in one car specifically looking for another that is left running and warming up, and that all it takes is keys and roughly half a minute. Nationally, the National Highway Traffic Safety Administration counted more than 650,000 vehicles stolen in 2025, about one every 48 seconds.",
+        "Two more cold-weather notes from officers and the Colorado Auto Theft Prevention Authority: most modern cars do not need more than a minute or two of idling before driving off, so the long warm-up buys little, and a few minutes in a cold cabin is a better trade than weeks of the aftermath of a stolen car. Drivers who park on the street should also avoid leaving garage-door openers or valuables visible in the warming car."
+      ]
     }
   ],
-  "updated": "2026-12-22T15:05:00Z"
+  "updated": "2026-12-22T15:44:18Z"
 }
