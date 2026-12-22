@@ -1860,7 +1860,40 @@
         "The reporting number matters as much as the rule. To report fireworks being used by a neighbor, call the city's non-emergency line at 444-7000; 911 is reserved for an actual injury or fire. The department asks for the location and what is happening, not an argument with the people setting them off.",
         "For the midnight show itself, the city points residents to the professionals: the AdAmAn Club's long-running New Year's Eve display on Pikes Peak, visible from the region. Fireworks injury statistics nationwide skew toward people ages 15 to 24 and children under 10, which is one more reason the city's advice is to watch, not light, and let the mountain do the dazzling."
       ]
+    },
+    {
+      "slug": "thin-ice-safety",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "That glassy pond is not a rink: Colorado Parks and Wildlife's ice thickness rules before anyone steps out",
+      "dek": "The first hard freeze tempts skaters and sliders onto every retention pond in the county. Colorado Parks and Wildlife's numbers say when new ice can hold a person on foot, and its rule about testing beats all of them.",
+      "writer": "Owen Brooks",
+      "date": "December 21, 2026",
+      "read": 3,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "ice safety",
+        "colorado parks and wildlife",
+        "thin ice",
+        "winter safety",
+        "retention ponds"
+      ],
+      "pub": "2026-12-22T04:02:00Z",
+      "upd": "2026-12-22T04:02:00Z",
+      "body": [
+        "Single-digit nights are finally building ice on the ponds and small lakes around the Springs, and the first sheet of glass is exactly when people fall through. Colorado Parks and Wildlife's own guidance is blunt: no ice is ever guaranteed safe, and no agency certifies ice anywhere. Thickness is the only measurement that counts, and it has to be checked in person, on the day, at the spot.",
+        "CPW's rules of thumb are for new, clear, hard ice. Four inches can support a walking individual, and that is also the floor it gives for ice fishing and skating. Six inches supports a snowmobile or ATV, eight to twelve supports a car or small pickup, and twelve to fifteen supports a medium pickup truck. Anything around two inches or less is stay-off territory.",
+        "The numbers assume clear, solid ice that froze quickly. Milky, slushy or refrozen-snow ice is far weaker than its thickness suggests, because freeze-and-thaw cycles and snow load leave layered, porous ice. Springs, inlets, currents, wind, and even waterfowl activity keep pockets thin on a pond that looks uniform, so CPW recommends drilling or chiseling test holes as you go and measuring the clear ice each time.",
+        "Retention ponds, the kind behind schools, apartments and business parks across El Paso County, deserve a harder line: they are engineered basins with drainage structures, culverts and fluctuating water levels that make their ice unpredictable even in a deep freeze. The safe assumption is that a neighborhood retention pond has no safe ice at all.",
+        "Cold water is the multiplier on every mistake. CPW's boating safety program manager Grant Brown has explained that falling through triggers cold-water immersion shock, an involuntary gasp that can pull water into the lungs while the body pulls blood away from the arms and legs, making swimming to the hole itself difficult. Go with someone, carry ice picks and a rope, and treat the downtown ice rink or a supervised sheet as the only ice a family needs."
+      ]
     }
   ],
-  "updated": "2026-12-22T03:15:07Z"
+  "updated": "2026-12-22T04:02:00Z"
 }
