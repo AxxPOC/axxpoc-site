@@ -326,7 +326,8 @@ async function openPlayer(i, video){
   }
   audio.src = await audioUrl(i);
   LRC=[]; SYN=null; curMode = s.mode || (s.video?"none":"none");
-  if(s.lrcurl){ try{ LRC = parseLRC(await (await fetch(s.lrcurl)).text()); }catch(e){} }
+  const lrcsrc = s.lrcurl || s.lrc;
+  if(lrcsrc){ try{ LRC = parseLRC(await (await fetch(lrcsrc)).text()); }catch(e){} }
   if(s.kv || s.mode){
     try{
       const rec = await (await fetch(API+"/song/"+s.slug,{cache:"no-store"})).json();
