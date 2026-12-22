@@ -167,7 +167,12 @@ $("go").onclick = async () => {
     const j = await r.json();
     if(j.error) throw new Error(j.error);
     job.duration = j.duration;
-    $("thumb").src = job.thumb; $("ptitle").textContent = job.title; $("pauthor").textContent = job.author;
+    // official album/song cover for the player art (falls back to the youtube thumb)
+    try{
+      const cr = await (await fetch(API+"/cover?title="+encodeURIComponent(job.title)+"&artist="+encodeURIComponent(job.author)+"&duration="+Math.round(job.duration))).json();
+      if(cr.found && cr.cover) job.cover = cr.cover;
+    }catch(e){}
+    $("thumb").src = job.cover || job.thumb; $("ptitle").textContent = job.title; $("pauthor").textContent = job.author;
     $("step1").style.display="none"; $("step2").style.display="block";
     msg("");
   }catch(e){ msg("Couldn't make the audio file: "+e.message, true); unbusy(btn,"Make audio file"); }
@@ -198,7 +203,21 @@ function parseLrcText(txt, dur){
     if(m) out.push({t:(+m[1])*60 + (+m[2]), txt:m[3].replace(/<[^>]*>/g,"").trim()});
     else plain.push(l);
   });
-  if(out.length) return out.sort((a,b)=>a.t-b.t);
+  if(out.length){
+    out.sort((a,b)=>a.t-b.t);
+    // accuracy: if the source timings run long or short (different edit of the song),
+    // stretch them so the first and last lines land on the real audio's clock
+    if(dur && out.length>3){
+      const f=out[0].t, span=out[out.length-1].t-f;
+      if(span>30 && f<dur*0.9){
+        const scale=(dur-0.5-f)/span;
+        if(scale>0.85 && scale<1.18 && Math.abs(scale-1)>0.02){
+          out.forEach(l=>{ l.t=+(f+(l.t-f)*scale).toFixed(2); });
+        }
+      }
+    }
+    return out;
+  }
   const start = dur*0.06, span = dur*0.90, step = plain.length>1 ? span/(plain.length) : 3;
   plain.forEach((l,i)=> out.push({t:+(start+i*step).toFixed(2), txt:l}));
   return out;
@@ -208,7 +227,7 @@ $("syncsave").onclick = async () => {
   const btn=$("syncsave"); busy(btn,"Syncing...");
   try{
     const lrc = parseLrcText($("lyrtext").value, job.duration||200);
-    const body = {slug:job.slug, title:job.title, artist:job.author, videoId:job.videoId, cover:job.thumb, duration:job.duration, lrc, mode:job.mode};
+    const body = {slug:job.slug, title:job.title, artist:job.author, videoId:job.videoId, cover:job.cover||job.thumb, duration:job.duration, lrc, mode:job.mode};
     if(job.mode==="cover"){ busy(btn,"Building the backing track..."); body.beats = await analyzeBacking(API+"/audio/"+job.slug); }
     const r = await fetch(API+"/song", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body)});
     const j = await r.json();
@@ -216,7 +235,7 @@ $("syncsave").onclick = async () => {
     msg("Saved. Opening the video...");
     await loadLibrary();
     let i = window.LIB.findIndex(s=>s.slug===job.slug);
-    if(i<0){ window.LIB.push({slug:job.slug,title:job.title,artist:job.author,cover:job.thumb,duration:job.duration,mode:job.mode,kv:true}); i=window.LIB.length-1; renderGrid(); }
+    if(i<0){ window.LIB.push({slug:job.slug,title:job.title,artist:job.author,cover:job.cover||job.thumb,duration:job.duration,mode:job.mode,kv:true}); i=window.LIB.length-1; renderGrid(); }
     $("step3").style.display="none"; $("step1").style.display="flex"; $("url").value="";
     unbusy(btn,"Sync & save video"); unbusy($("go"),"Make audio file");
     openPlayer(i, true);
@@ -336,6 +355,21 @@ async function openPlayer(i, video){
       curMode = rec.mode || "vocals";
       SYN = curMode==="cover" ? (rec.beats||null) : null;
     }catch(e){}
+    // official album/song cover when listening to the audio: swap the youtube thumb
+    // for the real cover and save it so every play after this shows it too
+    if(!s.official && /i\.ytimg\.com/.test(String(s.cover||""))){
+      fetch(API+"/cover?title="+encodeURIComponent(s.title)+"&artist="+encodeURIComponent(s.artist)+"&duration="+Math.round(s.duration||0))
+        .then(r=>r.json()).then(async cr=>{
+          if(cr.found && cr.cover){
+            $("art").src = cr.cover;
+            s.cover = cr.cover; s.official = 1;
+            try{
+              const rec2 = await (await fetch(API+"/song/"+s.slug,{cache:"no-store"})).json();
+              if(rec2 && rec2.lrc){ rec2.cover = cr.cover; await fetch(API+"/song",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(rec2)}); }
+            }catch(e){}
+          }
+        }).catch(()=>{});
+    }
   }
   buildLyr();
   applyMode();
