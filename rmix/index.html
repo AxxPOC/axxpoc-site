@@ -22,6 +22,9 @@ header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6
 button{background:linear-gradient(90deg,#7c5cff,#5a8bff);border:0;color:#fff;font-weight:700;font-size:15px;padding:12px 20px;border-radius:10px;cursor:pointer}
 button:active{transform:scale(.98)}
 .note{color:var(--dim);font-size:13px;margin-top:8px}
+.vrow{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
+.ck{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:14px;cursor:pointer}
+.ck input{width:17px;height:17px;accent-color:#7c5cff;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:8px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .15s}
 .card:hover{transform:translateY(-3px)}
@@ -70,6 +73,11 @@ footer{color:#6d6791;font-size:12px;margin-top:40px;text-align:center}
       <input id="url" type="url" placeholder="Paste a YouTube link">
       <input id="ttl" type="text" placeholder="Song title (optional)">
       <button id="go">Request it</button>
+    </div>
+    <div class="vrow">
+      <label class="ck"><input type="checkbox" id="v-karaoke" checked> karaoke video with synced lyrics</label>
+      <label class="ck"><input type="checkbox" id="v-bass"> bass boost version</label>
+      <label class="ck"><input type="checkbox" id="v-8d"> 8D audio version</label>
     </div>
     <div class="note" id="note">Your request goes to the RMIX desk. Once it's processed, the karaoke version lands in the shared library below, ready for everyone.</div>
     <div class="msg" id="msg"></div>
@@ -137,12 +145,13 @@ $("go").onclick = async ()=>{
   const url = $("url").value.trim();
   const m = $("msg"); m.style.display="block";
   if(!url){ m.className="msg err"; m.textContent="Paste a YouTube link first."; return; }
+  const edits = [$("v-karaoke").checked && "karaoke video with synced lyrics", $("v-bass").checked && "bass boost version", $("v-8d").checked && "8D audio version"].filter(Boolean).join(", ") || "none";
   $("go").disabled = true; $("go").textContent = "Sending...";
   try{
     const res = await fetch("https://api.web3forms.com/submit", {
       method:"POST", headers:{"Content-Type":"application/json", Accept:"application/json"},
       body: JSON.stringify({access_key: WEB3FORMS_KEY, subject:"RMIX request", from_name:"RMIX",
-        message:"YouTube link: "+url+"\nTitle: "+($("ttl").value.trim()||"(from link)")+"\nSource: rmix page"})
+        message:"YouTube link: "+url+"\nTitle: "+($("ttl").value.trim()||"(from link)")+"\nEdits requested: "+edits+"\nSource: rmix page"})
     });
     const j = await res.json();
     if(j.success){ m.className="msg"; m.textContent="Request sent. Watch the library, it lands here once it's processed."; $("url").value=""; $("ttl").value=""; }
