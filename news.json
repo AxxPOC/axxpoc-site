@@ -3195,7 +3195,40 @@
         "The digital collection doesn't take holidays. The eLibrary, with ebooks, audiobooks, magazines, streaming video and research databases, is available at any hour of any of these closure days, and holiday break is historically one of the district's heaviest stretches for it. Holds and due dates sit through the closures too: nothing falls due on a day the buildings are dark.",
         "For programs and room reservations that had been booked over the closure dates, the district's event calendar reflects the cancellations, and branches reopen with their normal schedules after each closure. Anyone with a question about a specific branch's hours can confirm them on the district's locations page before driving out in the snow."
       ]
+    },
+    {
+      "slug": "winter-indoor-dry-air",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The furnace season's other problem: why Colorado Springs homes run desert-dry indoors, and what the EPA says about fixing it without inviting mold",
+      "dek": "Cracked lips, morning nosebleeds and socks that spark come with the heating season. The EPA's target band is 30 to 50 percent indoor humidity, and a dirty humidifier can trade one problem for another.",
+      "writer": "Naomi Kim",
+      "date": "December 22, 2026",
+      "read": 3,
+      "image": "/assets/news/news-highwind.jpg",
+      "tags": [
+        "indoor air",
+        "humidity",
+        "winter",
+        "health",
+        "EPA"
+      ],
+      "pub": "2026-12-22T23:07:00Z",
+      "upd": "2026-12-22T23:07:00Z",
+      "body": [
+        "Colorado Springs sits in a semi-arid climate to begin with, and heating season makes it worse: cold outdoor air holds very little water, and when it leaks indoors and warms up, its relative humidity falls sharply. The EPA describes the symptoms plainly: dry nose, throat, lips and skin, plus the nuisance side of winter heat, static electricity, peeling wallpaper, and cracks in paint and furniture. A cheap hygrometer settles the guesswork about whether the air is actually as dry as it feels.",
+        "The EPA's guidance is to keep indoor relative humidity between 30 and 50 percent, and no higher than 60 percent to discourage mold. When outdoor temperatures drop toward zero, the safe ceiling drops with them, because warm humid air hitting a cold window or exterior wall condenses, and damp surfaces are what mold needs. Condensation on the glass in the morning is the sign to turn the humidifier down before it becomes dark spots on the frame.",
+        "A humidifier fixes the dry side, but the EPA's own guidance is blunt about the maintenance it demands. Studies have shown ultrasonic and impeller, or cool mist, humidifiers can disperse microorganisms and minerals from their tanks into the air the room breathes, so the agency calls for cleaning portable units every third day, using water with low mineral content such as distilled water, and never letting water stand in the tank for extended periods. Steam vaporizers should stay out of children's reach, because the steam and boiling water can burn.",
+        "More moisture is not always the answer, either. Above about 50 percent, dust mites and mold get what they thrive on, and the CDC's mold guidance says keep humidity as low as practical, no more than 50 percent. The practical rule: run the humidifier while the hygrometer sits under 30 percent, and stop before it passes 50.",
+        "For households that keep waking up congested or reaching for the lotion, the order of operations matters as much as the numbers: measure first, humidify only to the band, keep the tank clean, and watch the windows. In this climate the furnace will pull the air right back down overnight, so the hygrometer earns its shelf space all winter."
+      ]
     }
   ],
-  "updated": "2026-12-22T22:09:11Z"
+  "updated": "2026-12-22T23:07:00Z"
 }
