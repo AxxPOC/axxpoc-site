@@ -2196,7 +2196,41 @@
         "The district's closures policy lists major holidays, including Christmas Eve, Christmas and New Year's Day, as scheduled closures shared in advance, and it notes that weather can add same-day decisions: if snow or ice arrives overnight, PPLD aims to decide on a delayed opening or closure by early morning, and a midday storm can still trigger an early close so staff and patrons get home safely.",
         "Checking a branch's hours before the drive is the easiest habit this week; the district posts its hours and any new closures at ppld.org/closures. For parents piecing together winter-break days, the library's events calendar picks back up as soon as the buildings reopen."
       ]
+    },
+    {
+      "slug": "city-snow-plow-routes-explained",
+      "category": "public-safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Your street isn't first: how Colorado Springs decides what gets plowed",
+      "dek": "The city keeps about 6,000 lane miles of road clear, but it does not clear them in the order you drive them. Here is the actual plow priority list, from Academy to your cul-de-sac.",
+      "writer": "Owen Brooks",
+      "date": "December 22, 2026",
+      "read": 5,
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "winter",
+        "snow",
+        "public works",
+        "roads",
+        "colorado springs",
+        "public-safety"
+      ],
+      "pub": "2026-12-22T08:17:49Z",
+      "upd": "2026-12-22T08:17:49Z",
+      "body": [
+        "Colorado Springs has roughly 6,000 lane miles of roadway to keep open in a storm, and the city's Public Works Operations and Maintenance Division does not attempt them all at once. The order streets are treated is a published priority list, built to keep emergency routes and hospital access moving before anything else, and it explains the most common winter complaint in the city: why your residential block sits under snow while Academy Boulevard looks freshly scraped.",
+        "Primary routes go first. They are the multi-lane roads with the heaviest traffic or hospital access: Woodmen Road, Academy Boulevard, Union Boulevard, Platte Avenue and South Chelton Road are the city's own examples, and the full route map is published at coloradosprings.gov/snowplowroutes. State highways and interstates are not on the city's list at all: I-25, Highway 24 and Powers Boulevard are maintained by CDOT, not city crews.",
+        "Secondary routes come next, and they are the streets most people live on the far side of: school access streets and the collector roads that carry a neighborhood's traffic out to the primaries. Once those are passable, crews turn to residential streets, but only under a triple condition that surprises people every winter: at least six inches of snow has to fall, the primary and secondary routes have to be cleared, and the snow has to have stopped. All three, or the neighborhood waits.",
+        "The order also explains the re-plow cycle. If snow keeps falling continuously, primary routes get plowed more than once, and every pass over Academy is a pass delayed on the collectors. De-icer is applied only to main streets, which is why residential pavement tends to pack into ice rather than slush once a storm settles in.",
+        "Two notes that cost people actual money. Vehicles left stranded on public streets can be towed and stored at the owner's expense, so if a storm is expected to leave you short of home, the city's advice is to park in a lot rather than abandon the car in a travel lane. And give the plows room: the front blade extends several feet ahead of the truck, plows can cross the centerline while working, and material drops from the back, so stay well behind one or wait before passing. The city's full snow response guide is at coloradosprings.gov/snow."
+      ]
     }
   ],
-  "updated": "2026-12-22T07:38:00Z"
+  "updated": "2026-12-22T08:17:49Z"
 }
