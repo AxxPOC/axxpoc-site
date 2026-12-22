@@ -2867,7 +2867,40 @@
         "The habits that prevent almost all of it are short ones. Keep trees watered daily and at least three feet from fireplaces, radiators and space heaters; turn tree lights off when leaving the house or going to bed; keep candles a foot clear of anything that can burn and never leave one burning in an unattended room; and stay in the kitchen while anything is on the stove, because unattended cooking is the leading cause of kitchen fires on the holidays themselves.",
         "Working smoke alarms are the other half of the protection: test them before the holiday, put one inside and outside each sleeping area, and plan how everyone gets out if one sounds. Colorado Springs households who need to retire an old tree afterward can use the county's Christmas tree drop-off recycling sites, which take trees through early January."
       ]
+    },
+    {
+      "slug": "ice-melt-choices",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Not all ice melt is the same: what the bags actually are, and which one fits your sidewalk, your concrete and your dog",
+      "dek": "Rock salt is cheap and hard on concrete and paws, calcium chloride works in the deepest cold but burns, and magnesium chloride splits the difference. University extension guidance sorts the shelf out.",
+      "writer": "Naomi Kim",
+      "date": "December 22, 2026",
+      "read": 3,
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "ice melt",
+        "deicer",
+        "winter",
+        "pets",
+        "concrete"
+      ],
+      "pub": "2026-12-22T18:06:00Z",
+      "upd": "2026-12-22T18:06:00Z",
+      "body": [
+        "Cold mornings turn the hardware aisle into a wall of bags that all look alike, and university extension guidance is blunt that they are not. The four most common active ingredients behave very differently on temperature, concrete, plants and paws, and picking by price alone is how sidewalks get spalled and dogs end up at the vet.",
+        "Sodium chloride, plain rock salt, is the cheapest and the most common, but it only melts ice when temperatures are 12 degrees or higher, and it is well documented for damaging unsealed concrete and injuring nearby grass and shrubs when overapplied. Potassium chloride quits around 20 degrees, can injure plants if overused and corrodes metal. Magnesium chloride keeps working down to about 5 degrees and releases less chloride into the environment, though lab testing puts its concrete damage in the same range as calcium chloride.",
+        "Calcium chloride is the performance pick: it works at extremely low temperatures and horticulture departments rate it gentlest on plants when used as directed, but it generates heat as it dissolves, which is exactly why it is the harshest common choice for dog paws. Products marketed as pet-safe are usually urea or calcium magnesium acetate, which are gentler but cost far more and stop working in milder cold.",
+        "The dog math matters most after the walk. Animal poison control reports most calls come not from dogs eating ice melt out of the bag but from pets licking their paws when they get home; small amounts cause vomiting and diarrhea, large amounts can push sodium levels up enough for tremors or seizures. Wiping or rinsing paws after every winter walk is the cheap fix.",
+        "Two use rules cover everything. Use as little as actually needed, roughly a scoop per sidewalk slab, because more does not melt faster, it just runs off into lawns and storm drains. And skip de-icers on concrete less than a year old entirely; new slubs cannot take the freeze-thaw stress, and sand is the traction answer for its first winter."
+      ]
     }
   ],
-  "updated": "2026-12-22T17:28:38Z"
+  "updated": "2026-12-22T18:06:00Z"
 }
