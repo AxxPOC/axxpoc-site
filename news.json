@@ -1691,7 +1691,41 @@
         "The curbside route depends entirely on your hauler, since Colorado Springs has no municipal trash service. Some private haulers temporarily accept whole trees at the curb in early January or take a tree cut to fit in a yard-waste cart. If your collection day falls in the first week of January, it is worth a call to the number printed on your cart before you drag the tree to the curb.",
         "One timing note from the fire-safety side: a cut tree dries out in a warm living room within a few weeks, and the needles tell you when. If the tree is dropping a carpet of needles and the branches snap instead of bend, it is past its indoor prime, and the sooner it goes to a chipper the better. The ornament sorting can wait; the tree cannot."
       ]
+    },
+    {
+      "slug": "hsppr-cold-weather-pets",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "If it's too cold for you, it's too cold for them: the humane society's rules for the arctic front",
+      "dek": "The Humane Society of the Pikes Peak Region's winter guidance runs from paw wipes and hood knocks to antifreeze cleanup, with one number to call when an animal is left out in the cold.",
+      "writer": "Naomi Kim",
+      "date": "December 21, 2026",
+      "read": 4,
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "community",
+        "pets",
+        "cold weather",
+        "animal safety",
+        "winter",
+        "colorado springs"
+      ],
+      "pub": "2026-12-22T01:29:15Z",
+      "upd": "2026-12-22T01:29:15Z",
+      "body": [
+        "As the coldest air of the season arrives across the Pikes Peak region, the Humane Society of the Pikes Peak Region keeps repeating one line, because it settles most cases on its own: if it is too cold for you, it is too cold for your pet. Their guidance starts with keeping pets inside whenever possible and limiting outdoor time when temperatures drop below freezing.",
+        "Dogs that live outdoors need more than a fence line. The shelter recommends a warm, insulated, waterproof shelter raised a few inches off the ground, so the cold does not seep up from underneath. Short-haired dogs may get a sweater or coat, but only if it stays dry; damp clothing makes a dog colder, not warmer. And never shave a dog down to the skin in winter, their coat is their insulation.",
+        "Two habits protect animals you never see. Bang on the car hood before starting the engine on cold mornings, because cats and wildlife climb into engine compartments for the warmth. And clean up antifreeze spills immediately and store the jug out of reach; it is poisonous to cats, dogs and wildlife, and it tastes sweet to them.",
+        "Snow changes how dogs get lost. It masks scents, so a dog that slips away may not be able to find its way home, which is why the shelter asks owners to keep dogs leashed and keep ID tags and microchip details current. After every walk, wipe paws and legs and stomach to get off ice, snow and road salt that irritate skin.",
+        "If you see an animal left out in unsafe conditions, Animal Law Enforcement takes the call at (719) 302-8798 for both Colorado Springs and Pueblo. Share the location, how long the animal has been outside, whether shelter is available, and how it is acting; the line gets a surge of calls in cold snaps, so patience helps them prioritize. More tips live at hsppr.org."
+      ]
     }
   ],
-  "updated": "2026-12-22T01:02:00Z"
+  "updated": "2026-12-22T01:29:15Z"
 }
