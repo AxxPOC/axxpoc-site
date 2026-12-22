@@ -3033,7 +3033,40 @@
         "The freezer buys time, with quality limits rather than safety limits: cooked turkey keeps indefinitely at 0 degrees but is best within 2 to 6 months, ham within 1 to 2 months, and side dishes like stuffing and potatoes freeze well in portions. FSIS notes leftovers reheated to 165 degrees can be safely refrozen, and food thawed in cold water should be cooked before it goes back in the freezer.",
         "The agency's closing line covers everything it does not: when in doubt, throw it out. You cannot see, smell or taste most of the bacteria that cause food poisoning, and no amount of reheating changes that math."
       ]
+    },
+    {
+      "slug": "winter-car-battery-aaa-colorado",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The no-start on a cold Colorado morning is usually the battery, and AAA Colorado says most of those calls were preventable",
+      "dek": "A battery has 15 percent less starting power at 32 degrees and less than half at 0, while the engine needs more power to turn over. Testing, terminals and tire pressure head off most winter breakdowns.",
+      "writer": "Sarah Jenkins",
+      "date": "December 22, 2026",
+      "read": 4,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "safety",
+        "cars",
+        "winter",
+        "battery",
+        "aaa colorado",
+        "maintenance"
+      ],
+      "pub": "2026-12-22T20:26:16Z",
+      "upd": "2026-12-22T20:26:16Z",
+      "body": [
+        "Dead batteries are the single most common call for emergency assistance to AAA Colorado, and the physics behind it is unforgiving: as the temperature drops, so does a battery's cranking power. By AAA Colorado's own figures, a battery has 15 percent less starting power at 32 degrees than it does at 80, 45 percent less at 0 degrees, and less than half at minus 20, all while a cold engine needs several times more power to turn over. That gap is what leaves a car that ran fine all summer dead in a driveway on the season's first hard morning.",
+        "The timing matters this week because Colorado Springs is deep in a cold stretch, and the two days ahead are ones most people need their car to start. AAA Colorado's advice is to treat a battery over three to five years old as due for replacement before winter settles in, to keep terminals clean and tight, and to have the electrical system checked by a technician if starts have been sluggish or lights dim. Most auto parts stores and AAA's mobile battery service will test a battery's charge on the spot, free.",
+        "The battery is not the only cold-weather culprit. Tire pressure falls about 1 pound per square inch for every 10 degrees the temperature drops, so the warning light that shows up on a cold morning is usually real underinflation, not a fault, and underinflated tires do a worse job on snow and ice. Wiper fluid matters too: a summer-blend reservoir can freeze solid, so winter-rated washer solvent is the fix, along with fresh wiper blades and an ice scraper in the car.",
+        "For cars that sit for days, AAA suggests an automatic battery maintainer, a small trickle charger clipped to the terminals that keeps the battery topped off between drives. And if the car does fail to start, the fast path is the AAA app or a jump pack; giving the battery a real test afterward, not just a boost, is what keeps the same call from repeating next cold snap."
+      ]
     }
   ],
-  "updated": "2026-12-22T19:58:00Z"
+  "updated": "2026-12-22T20:26:16Z"
 }
