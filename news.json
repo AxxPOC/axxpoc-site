@@ -1792,7 +1792,41 @@
         "If a patch does catch you, the advice is the opposite of instinct: lift off the gas, hold the wheel straight, and let the anti-lock brakes do their job rather than standing hard on the pedal. Sudden braking or steering is what turns a slide into a spin. Colorado's traction and chain laws can activate on I-25 and the corridors during storms, so a vehicle that barely clears dry pavement in summer may not be legal or safe on an ice night.",
         "CDOT's own figures attribute a large share of Colorado crashes each year to snow, ice and freezing rain, and the worst of it clusters on the first storms of the season, before habits reset. With subfreezing nights here through the week, the morning commute is the window to plan around: check COtrip.org, give the roads their space, and let the first hard freeze pass from the driver's seat, not behind a tow truck."
       ]
+    },
+    {
+      "slug": "utility-shutoff-protection",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Heat stays on in a cold snap: Colorado's rule that pauses a utility shutoff",
+      "dek": "Colorado has no calendar winter moratorium, but on any day the morning forecast calls for 32 degrees or colder within 24 hours, a regulated utility cannot disconnect your heat. Here is what the rule covers and the three ways it can buy a household time.",
+      "writer": "Naomi Kim",
+      "date": "December 21, 2026",
+      "read": 3,
+      "image": "/assets/news/news-highwind.jpg",
+      "tags": [
+        "utilities",
+        "colorado puc",
+        "disconnection",
+        "leap",
+        "winter",
+        "consumer protection"
+      ],
+      "pub": "2026-12-22T02:50:00Z",
+      "upd": "2026-12-22T02:50:00Z",
+      "body": [
+        "With single digits due Wednesday morning, this week is the kind Colorado's utility shutoff protections were written for. There is no fixed winter moratorium on the calendar; instead, state Public Utilities Commission rules require an investor-owned electric or gas utility to postpone a disconnection on any day the morning National Weather Service forecast puts the temperature at 32 degrees or lower within the next 24 hours. The rule lives at 4 CCR 723-3-3407 for electric utilities and 4 CCR 723-4-4407 for gas.",
+        "One boundary matters locally: the rule binds the utilities the PUC regulates. Colorado Springs Utilities is city-owned rather than PUC-regulated and sets its own shutoff policy, though it has paused disconnections in past severe-weather events and offers payment plans on past-due balances. A municipal system or rural co-op elsewhere in the county falls under its own rules too.",
+        "For households facing a shutoff notice, Colorado's rules offer three concrete holds. Paying at least one tenth of the amount on the notice and setting up an installment plan stops the disconnection. A medical certificate from a licensed physician postpones disconnection for 90 days, usable once in any 12 months. And service disconnected for nonpayment must be restored within 24 hours of payment, a first installment payment or a medical certificate.",
+        "The state's heating grant runs alongside all of this. The Low-income Energy Assistance Program, LEAP, takes applications from November 1 through April 30, and the PUC notes that LEAP enrollment itself helps prevent disconnection while an application is processed. Pikes Peak United Way's Project COPE, reachable through 211, is the local stop for an active disconnect notice on a Colorado Springs Utilities account.",
+        "Disputes with a regulated utility go to the PUC's Consumer Affairs section, at 303-894-2070 or 1-800-456-0858, which takes informal complaints and can pause a disconnection while one is reviewed. The practical order for anyone with a notice in hand this week: call the utility's number on the notice, name the cold-forecast rule, and ask for the payment arrangement in the same call."
+      ]
     }
   ],
-  "updated": "2026-12-22T02:21:23Z"
+  "updated": "2026-12-22T02:50:00Z"
 }
