@@ -2966,7 +2966,41 @@
         "Between the two downtown campuses, the practical map for the week is this: a free lunch is on through Wednesday the 24th at the Marian House, the day after Christmas brings both kitchens' regular service back, and anyone needing a bed or a meal on the 25th can reach the cold-weather shelter network the county activates when temperatures drop. Pikes Peak United Way's 211 line remains the directory for holiday meal programs and pantries across El Paso County, including the Salvation Army and Silver Key meals farther afield.",
         "Catholic Charities lists its main number as 719-636-2345, and the agency's notice about Christmas closures carries a second reminder worth repeating: anyone seeking immigration help should verify they are dealing with a legitimate Catholic Charities office, because scammers have been using the agency's name."
       ]
+    },
+    {
+      "slug": "usps-christmas-hours",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Post offices run a half day on Christmas Eve, then go dark for Christmas: USPS's holiday schedule, hour by hour",
+      "dek": "Christmas Eve is a normal delivery day with all offices closed by noon. Christmas Day is a full stop, and regular mail is back Saturday morning.",
+      "writer": "Owen Brooks",
+      "date": "December 22, 2026",
+      "read": 4,
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "community",
+        "usps",
+        "mail",
+        "holidays",
+        "christmas",
+        "new year"
+      ],
+      "pub": "2026-12-22T19:13:01Z",
+      "upd": "2026-12-22T19:13:01Z",
+      "body": [
+        "Anyone planning a last trip to the counter this week gets a simple schedule from the U.S. Postal Service: Post Offices are open on Christmas Eve, Thursday, December 24, and regular mail is delivered that day, but all offices will be closed by noon, and hours vary by location. USPS does not publish a single closing time for the day, so it points customers to its location finder for each office's holiday hours. Anything that has to move before Christmas belongs at the counter in the morning.",
+        "Christmas Day, Friday, December 25, is the full stop: Post Office locations nationwide are closed and there is no regular mail delivery. The only thing moving is Priority Mail Express, delivered on the holiday itself in limited locations with an extra fee. Blue collection mailboxes and self-service USPS kiosks, which print postage and handle packages, stay available on their own schedules, with many kiosks running around the clock.",
+        "Service comes back fast. Saturday, December 26, is a normal Saturday, with Post Offices on regular Saturday hours and regular mail delivery resuming that day. If a package missed the window, there is no re-delivery to wait for; normal operations pick up the morning after Christmas.",
+        "The same pattern repeats the following week. New Year's Eve, Thursday, December 31, is a working day with mail delivered, though hours can vary there too, and New Year's Day, Friday, January 1, 2027, closes Post Offices nationwide with no regular delivery. Normal Saturday service resumes January 2.",
+        "For Colorado Springs readers, the practical steps are the same as anywhere: look up your local office's holiday hours before an afternoon trip on the 24th or the 31st, use the kiosks or a blue collection box when counters are shut, and don't expect a carrier on the 25th or January 1. USPS's full day-by-day holiday service schedule is on usps.com."
+      ]
     }
   ],
-  "updated": "2026-12-22T18:46:00Z"
+  "updated": "2026-12-22T19:13:01Z"
 }
