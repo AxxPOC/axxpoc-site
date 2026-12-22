@@ -3163,7 +3163,39 @@
         "Gift cards come with their own floor. Under federal rules, a gift card cannot expire for at least five years after it was loaded or activated, and dormancy or inactivity fees are restricted in the first year, so the card sitting in a stocking is not on a short clock. What varies is store-side: most retailers do not take gift cards back, and a handful of state laws govern small leftover balances.",
         "The practical version for the week: dig out the gift receipt before leaving the house, check the store's posted window online, and go early, because the slowest week of the retail year for staffing is also the busiest for returns. And when a policy sounds harsher than expected, it is worth one calm ask, since holiday goodwill is a real thing stores exercise; it is just not something the law guarantees."
       ]
+    },
+    {
+      "slug": "ppld-holiday-closures",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Pikes Peak Library District closes Christmas Eve and Christmas Day, and the eLibrary never does",
+      "dek": "All PPLD facilities shut all day Dec. 24 and 25, close early at 4 p.m. on New Year's Eve, and stay dark on New Year's Day. Books, audiobooks and streaming keep working throughout.",
+      "writer": "Sarah Jenkins",
+      "date": "December 22, 2026",
+      "read": 4,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "libraries",
+        "ppld",
+        "holidays",
+        "colorado springs",
+        "community"
+      ],
+      "pub": "2026-12-22T22:09:11Z",
+      "upd": "2026-12-22T22:09:11Z",
+      "body": [
+        "If your holiday plans include a last library run, the window is shrinking: all Pikes Peak Library District facilities will be closed all day on Thursday, December 24 and Friday, December 25. That covers every location in the district, including the hybrid-access sites and Palmer Lake, which shares the same closure schedule.",
+        "The New Year's side has its own shape. Libraries close at 4 p.m. on Thursday, December 31, stay closed all day Friday, January 1, and return to regular hours on Saturday, January 2. PPLD's closures-and-delays policy also reminds patrons that weather can add unscheduled closures or late openings during a snowstorm, with decisions posted as early as possible when conditions allow.",
+        "The digital collection doesn't take holidays. The eLibrary, with ebooks, audiobooks, magazines, streaming video and research databases, is available at any hour of any of these closure days, and holiday break is historically one of the district's heaviest stretches for it. Holds and due dates sit through the closures too: nothing falls due on a day the buildings are dark.",
+        "For programs and room reservations that had been booked over the closure dates, the district's event calendar reflects the cancellations, and branches reopen with their normal schedules after each closure. Anyone with a question about a specific branch's hours can confirm them on the district's locations page before driving out in the snow."
+      ]
     }
   ],
-  "updated": "2026-12-22T22:07:00Z"
+  "updated": "2026-12-22T22:09:11Z"
 }
