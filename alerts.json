@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-21T10:43:49-07:00",
+  "updated": "2026-12-22T00:05:00-07:00",
   "alerts": [
-    {
-      "title": "Power outage: Cheyenne Blvd and Cresta Rd area",
-      "time": "Reported Monday, Dec 21 · 10:30 AM MST",
-      "area": "Cheyenne Blvd, Cresta Rd and southwest of that area",
-      "detail": "Power is out in the area. Treat intersections with dark signals as 4-way stops: stop, yield as you would at a stop sign, and proceed only when clear. Report outages to your electric utility and stay well clear of any downed lines.",
-      "priority": "High",
-      "source_name": "AxxPOC Dispatch",
-      "source_url": "https://axxpoc.com/news.html"
-    },
     {
       "title": "Red Flag Warning",
       "time": "Monday, Dec 21 · 9 AM-6 PM MST",
