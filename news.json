@@ -3098,7 +3098,39 @@
         "After it catches, the work is not done: drive the revived car for at least 20 to 30 minutes at road speed so the alternator can actually recharge the battery, rather than shutting it off in the driveway. A battery that cranks slowly even with clean, tight terminals and a full charge points at the starter, cables or engine, and that is a shop visit.",
         "Most battery-related roadside calls are battery calls, AAA notes, and Colorado Springs sits squarely in the temperature band where the losses bite. Testing the battery before the next cold front, at a parts store or a shop, is the cheap version of not spending a morning under the hood."
       ]
+    },
+    {
+      "slug": "text-to-911-el-paso-county",
+      "category": "public-safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Texting 911 works in El Paso County, and it is built for the moments when a voice call would put you in danger",
+      "dek": "The regional 911 authority's rule is short: text only when you can't call. Dispatchers can't see your location from a text, so the address goes in the first message.",
+      "writer": "Owen Brooks",
+      "date": "December 22, 2026",
+      "read": 4,
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "public safety",
+        "911",
+        "el paso teller 911 authority",
+        "emergency",
+        "how to"
+      ],
+      "pub": "2026-12-22T21:31:46Z",
+      "upd": "2026-12-22T21:31:46Z",
+      "body": [
+        "El Paso County residents have had a quiet option in emergencies for years: Text to 9-1-1. The El Paso-Teller County 9-1-1 Authority confirms the service is available across both counties, with one governing rule it states plainly: text only when you have an emergency and are unable to make a voice call. A call is still faster and gives dispatchers a live voice, so the text line exists for the situations where calling can't happen.",
+        "Those situations are more common than people expect. A hiding caller during a break-in or domestic threat, someone with a speech or hearing disability, a driver who cannot speak safely, or anyone in an area too patchy to hold a voice connection all fit the service's design. It debuted locally in 2016 precisely to give the deaf and speech-impaired community direct access to dispatch.",
+        "The mechanics matter in an emergency, so they are worth knowing before one happens: text 911 in the number field, no area code, plain text with no photos, emojis or group threads, which the system cannot receive. Because dispatchers cannot see a texter's location, the first message should state the address or nearest cross streets and what is happening. Autocorrect and abbreviations are the enemy; a wrong street number in a first text is harder to fix than a slow, plain sentence.",
+        "If the text fails, bounces back or goes unanswered, the fallback is always the voice call to 911, and the authority's non-emergency resources page lists online reporting options for incidents that do not need an officer dispatched at all. The authority's office at 2350 Airport Road in Colorado Springs can be reached at (719) 785-1900 for questions about the service, though emergencies themselves always go to 911."
+      ]
     }
   ],
-  "updated": "2026-12-22T20:58:00Z"
+  "updated": "2026-12-22T21:31:46Z"
 }
