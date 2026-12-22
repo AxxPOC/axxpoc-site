@@ -2230,7 +2230,40 @@
         "The order also explains the re-plow cycle. If snow keeps falling continuously, primary routes get plowed more than once, and every pass over Academy is a pass delayed on the collectors. De-icer is applied only to main streets, which is why residential pavement tends to pack into ice rather than slush once a storm settles in.",
         "Two notes that cost people actual money. Vehicles left stranded on public streets can be towed and stored at the owner's expense, so if a storm is expected to leave you short of home, the city's advice is to park in a lot rather than abandon the car in a travel lane. And give the plows room: the front blade extends several feet ahead of the truck, plows can cross the centerline while working, and material drops from the back, so stay well behind one or wait before passing. The city's full snow response guide is at coloradosprings.gov/snow."
       ]
+    },
+    {
+      "slug": "frozen-pipes-prevention",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "A trickle now saves a plumber later: keeping pipes from freezing through the arctic front",
+      "dek": "With sub-zero overnight wind chills in the forecast, the American Red Cross's frozen-pipe playbook is short and cheap. The drip, the cabinet doors and the 55-degree floor do most of the work.",
+      "writer": "Naomi Kim",
+      "date": "December 21, 2026",
+      "read": 3,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "frozen pipes",
+        "cold snap",
+        "home safety",
+        "red cross",
+        "colorado springs"
+      ],
+      "pub": "2026-12-22T08:45:00Z",
+      "upd": "2026-12-22T08:45:00Z",
+      "body": [
+        "The coldest nights of the season put the least glamorous part of a house on the clock: the water lines running through outside walls and unheated crawl spaces. Pipes generally start freezing when temperatures stay below about 20 degrees, consumer product testers have found, and uninsulated lines on exterior walls, in crawl spaces or in garages can go at milder readings. The American Red Cross publishes a short prevention list that costs almost nothing to follow.",
+        "The core moves: keep the thermostat set the same day and night instead of a nighttime setback, and leave the heat no lower than 55 degrees if travel takes you out of town. Open the cabinet doors under kitchen and bathroom sinks so warmer room air can reach the plumbing, after moving any household chemicals up out of children's reach. And when the weather is very cold, let cold water drip from any faucet served by exposed pipes; even a trickle keeps water moving through the line.",
+        "Outside, the Red Cross advises removing, draining and storing garden hoses, then closing the indoor valves that supply outdoor faucets and leaving the outside faucets open so leftover water can drain or expand harmlessly. Keep the garage door closed if water lines run through the garage.",
+        "If a faucet turns on to only a trickle, suspect ice in the line. The Red Cross says to open the faucet and keep it open, then warm the frozen section with a hair dryer or an electric heating pad, starting near the faucet and working back toward the frozen spot, until full water pressure returns. Never use a torch or any open flame, which scorches framing and can start a fire inside a wall.",
+        "If you cannot find the frozen section, cannot reach it, or cannot thaw it, the guidance is to stop and call a licensed plumber. If a pipe has split and water is running, shut off the main water valve; knowing where that valve is tonight, before it is needed at 3 a.m., is the single cheapest preparation of the cold snap."
+      ]
     }
   ],
-  "updated": "2026-12-22T08:17:49Z"
+  "updated": "2026-12-22T08:45:00Z"
 }
