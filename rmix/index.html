@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RMIX — YouTube link to karaoke</title>
+<meta name="description" content="Paste a YouTube link and sing along: RMIX remakes the song as a karaoke version with synced lyrics, bass boost and 8D audio.">
+<style>
+:root{--bg:#0a0a18;--panel:rgba(255,255,255,.05);--line:rgba(255,255,255,.09);--txt:#fff;--dim:#a9a3cf;--acc:#8b7bff;--acc2:#b7aeff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1200px 700px at 70% -10%,#2a1546 0%,transparent 60%),radial-gradient(900px 600px at -10% 110%,#0d2a4a 0%,transparent 55%),var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;min-height:100vh}
+a{color:var(--acc2)}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.logo{font-size:34px;font-weight:800;letter-spacing:.5px;background:linear-gradient(90deg,#b7aeff,#7de0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{color:var(--dim);font-size:15px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin:18px 0}
+.panel h2{font-size:17px;margin-bottom:10px;font-weight:700}
+.reqrow{display:flex;gap:10px;flex-wrap:wrap}
+.reqrow input{flex:1;min-width:240px;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:#fff;font-size:15px}
+.reqrow input::placeholder{color:#7d77a3}
+button{background:linear-gradient(90deg,#7c5cff,#5a8bff);border:0;color:#fff;font-weight:700;font-size:15px;padding:12px 20px;border-radius:10px;cursor:pointer}
+button:active{transform:scale(.98)}
+.note{color:var(--dim);font-size:13px;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.card .meta{padding:12px 14px}
+.card .t{font-weight:700;font-size:15px;line-height:1.25}
+.card .a{color:var(--dim);font-size:13px;margin-top:3px}
+.card .row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.chip{font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.badge{font-size:11px;letter-spacing:1px;color:var(--acc2);border:1px solid rgba(139,123,255,.4);border-radius:999px;padding:3px 9px;text-transform:uppercase}
+.empty{color:var(--dim);font-size:14px;padding:20px 0}
+footer{color:#6d6791;font-size:12px;margin-top:40px;text-align:center}
+/* player */
+#player{position:fixed;inset:0;background:#08081a;display:none;z-index:50;flex-direction:column}
+#player.on{display:flex}
+#stage{flex:1;position:relative;overflow:hidden}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+#lyr{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;gap:14px}
+.ly{font-size:30px;font-weight:800;color:rgba(255,255,255,.28);max-width:900px;line-height:1.3;transition:color .25s}
+.ly.now{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.ly.prev{color:rgba(255,255,255,.55);font-size:22px;font-weight:600}
+.bar{background:rgba(10,10,26,.92);border-top:1px solid var(--line);padding:14px 20px;display:flex;flex-direction:column;gap:12px}
+.seek{height:6px;background:rgba(255,255,255,.12);border-radius:99px;position:relative;cursor:pointer}
+.seek i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#7c5cff,#5a8bff);border-radius:99px}
+.ctr{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ctr .pp{width:52px;height:52px;border-radius:50%;font-size:19px;padding:0}
+.tog{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--dim);font-weight:600;font-size:13px;padding:9px 14px;border-radius:999px;cursor:pointer}
+.tog.onx{background:rgba(124,92,255,.25);border-color:#7c5cff;color:#fff}
+.tm{font-size:12px;color:var(--dim);min-width:86px;text-align:center}
+.close{position:absolute;top:16px;right:16px;z-index:5;background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;color:#fff}
+.vid{position:fixed;inset:0;background:#08081a;z-index:60;display:none;flex-direction:column}
+.vid.on{display:flex}
+.vid video{flex:1;width:100%;background:#000}
+.msg{font-size:14px;color:#9ff5c0;margin-top:10px;display:none}
+.err{color:#ff9f9f}
+@media(max-width:640px){.ly{font-size:22px}.ly.now{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="logo">RMIX</div><div class="tag">paste a YouTube link &middot; sing along with synced lyrics</div></header>
+
+  <div class="panel">
+    <h2>Make a karaoke version</h2>
+    <div class="reqrow">
+      <input id="url" type="url" placeholder="Paste a YouTube link">
+      <input id="ttl" type="text" placeholder="Song title (optional)">
+      <button id="go">Request it</button>
+    </div>
+    <div class="note" id="note">Your request goes to the RMIX desk. Once it's processed, the karaoke version lands in the shared library below, ready for everyone.</div>
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <div class="panel">
+    <h2>The library <span class="badge" style="margin-left:6px">shared</span></h2>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty">Loading the library...</div>
+  </div>
+
+  <footer>RMIX &middot; karaoke versions are for personal sing-along use.</footer>
+</div>
+
+<div id="player">
+  <button class="close" onclick="closePlayer()">Close</button>
+  <div id="stage">
+    <img id="art" alt="">
+    <div id="lyr"></div>
+  </div>
+  <div class="bar">
+    <div class="seek" id="seek"><i id="fill" style="width:0"></i></div>
+    <div class="ctr">
+      <button class="pp" id="pp" onclick="togglePlay()">&#9654;</button>
+      <div class="tm" id="tm">0:00 / 0:00</div>
+      <button class="tog" id="tbass" onclick="tBass()">Bass boost</button>
+      <button class="tog" id="t8d" onclick="t8d()">8D audio</button>
+      <button class="tog" id="trev" onclick="tRev()">Reverb</button>
+      <button class="tog" onclick="openVideo()">Watch video</button>
+    </div>
+  </div>
+</div>
+
+<div class="vid" id="vidbox">
+  <button class="close" onclick="closeVideo()">Close</button>
+  <video id="vid" controls playsinline></video>
+</div>
+
+<script>
+const WEB3FORMS_KEY = "bc0a3f87-df25-4a97-9532-0fd807411ddf";
+const $ = id => document.getElementById(id);
+
+async function loadLibrary(){
+  try{
+    const r = await fetch("library.json", {cache:"no-store"});
+    const lib = await r.json();
+    const g = $("grid"); g.innerHTML = "";
+    $("empty").style.display = lib.songs.length ? "none" : "block";
+    if(!lib.songs.length) $("empty").textContent = "The library is warming up. Request a song above and it'll appear here.";
+    lib.songs.forEach((s,i)=>{
+      const c = document.createElement("div"); c.className = "card";
+      c.innerHTML = `<img loading="lazy" src="${s.cover}" alt="${s.title}">
+        <div class="meta"><div class="t">${s.title}</div><div class="a">${s.artist||""}</div>
+        <div class="row"><span class="chip">${fmt(s.duration)}</span><span class="chip">karaoke</span>
+        <span class="chip">lyrics synced</span></div></div>`;
+      c.onclick = ()=> openPlayer(i);
+      g.appendChild(c);
+    });
+    window.LIB = lib.songs;
+  }catch(e){ $("empty").textContent = "Library failed to load. Refresh to try again."; }
+}
+function fmt(s){ s=Math.round(s||0); return Math.floor(s/60)+":"+String(s%60).padStart(2,"0"); }
+
+$("go").onclick = async ()=>{
+  const url = $("url").value.trim();
+  const m = $("msg"); m.style.display="block";
+  if(!url){ m.className="msg err"; m.textContent="Paste a YouTube link first."; return; }
+  $("go").disabled = true; $("go").textContent = "Sending...";
+  try{
+    const res = await fetch("https://api.web3forms.com/submit", {
+      method:"POST", headers:{"Content-Type":"application/json", Accept:"application/json"},
+      body: JSON.stringify({access_key: WEB3FORMS_KEY, subject:"RMIX request", from_name:"RMIX",
+        message:"YouTube link: "+url+"\nTitle: "+($("ttl").value.trim()||"(from link)")+"\nSource: rmix page"})
+    });
+    const j = await res.json();
+    if(j.success){ m.className="msg"; m.textContent="Request sent. Watch the library, it lands here once it's processed."; $("url").value=""; $("ttl").value=""; }
+    else throw new Error("no");
+  }catch(e){ m.className="msg err"; m.textContent="Couldn't send the request. Try again in a minute."; }
+  $("go").disabled = false; $("go").textContent = "Request it";
+};
+
+/* ---------- player ---------- */
+let cur=-1, LRC=[], actx=null, bass=null, panner=null, lfoGain=null, wet=null, dry=null, conv=null, audio=null;
+function parseLRC(txt){
+  const out=[];
+  txt.split("\n").forEach(l=>{
+    const m=l.match(/^\[(\d+):(\d+(?:\.\d+)?)\](.*)$/);
+    if(m) out.push({t: +m[1]*60 + +m[2], txt: m[3].replace(/<[^>]*>/g,"").trim()});
+  });
+  return out.sort((a,b)=>a.t-b.t);
+}
+async function openPlayer(i){
+  cur=i; const s=window.LIB[i];
+  $("art").src = s.cover;
+  $("player").classList.add("on");
+  if(!audio){
+    audio = new Audio(); audio.preload="auto";
+    setupAudio();
+    audio.ontimeupdate = ()=>{ paint(); };
+    audio.onended = ()=>{ $("pp").innerHTML="&#9654;"; };
+  }
+  audio.src = s.audio;
+  LRC = [];
+  if(s.lrc){ try{ LRC = parseLRC(await (await fetch(s.lrc)).text()); }catch(e){} }
+  buildLyr();
+  audio.play().then(()=>{ $("pp").innerHTML="&#10074;&#10074;"; }).catch(()=>{});
+  location.hash = "#play-"+s.slug;
+}
+function buildLyr(){
+  const box=$("lyr"); box.innerHTML="";
+  LRC.forEach((l,i)=>{
+    const d=document.createElement("div"); d.className="ly"; d.textContent=l.txt||"\u00b7"; d.dataset.i=i; box.appendChild(d);
+  });
+  if(!LRC.length){ const d=document.createElement("div"); d.className="ly now"; d.textContent="Instrumental. Sing anything!"; box.appendChild(d); }
+}
+function paint(){
+  if(!audio) return;
+  const t=audio.currentTime, d=audio.duration||1;
+  $("fill").style.width = (t/d*100)+"%";
+  $("tm").textContent = fmt(t)+" / "+fmt(d);
+  let idx=-1; for(let i=0;i<LRC.length;i++){ if(LRC[i].t<=t) idx=i; else break; }
+  document.querySelectorAll("#lyr .ly").forEach(el=>{
+    const i=+el.dataset.i;
+    el.classList.toggle("now", i===idx);
+    el.classList.toggle("prev", i===idx-1);
+  });
+  const now=document.querySelector("#lyr .ly.now");
+  if(now) now.scrollIntoView({block:"center",behavior:"smooth"});
+}
+$("seek").onclick = e=>{
+  if(!audio||!audio.duration) return;
+  const r=e.currentTarget.getBoundingClientRect();
+  audio.currentTime = (e.clientX-r.left)/r.width*audio.duration;
+};
+function togglePlay(){
+  if(!audio) return;
+  if(audio.paused){ audio.play(); $("pp").innerHTML="&#10074;&#10074;"; } else { audio.pause(); $("pp").innerHTML="&#9654;"; }
+}
+document.addEventListener("keydown", e=>{
+  if(!$("player").classList.contains("on")) return;
+  if(e.code==="Space"){ e.preventDefault(); togglePlay(); }
+  if(e.code==="Escape") closePlayer();
+});
+function closePlayer(){
+  if(audio) audio.pause();
+  $("player").classList.remove("on");
+  history.replaceState(null,"","#");
+}
+function setupAudio(){
+  actx = new (window.AudioContext||window.webkitAudioContext)();
+  const src = actx.createMediaElementSource(audio);
+  bass = actx.createBiquadFilter(); bass.type="lowshelf"; bass.frequency.value=90; bass.gain.value=0;
+  dry = actx.createGain(); dry.gain.value=1;
+  conv = actx.createConvolver(); conv.buffer = impulse(2.6, 2.5);
+  wet = actx.createGain(); wet.gain.value=0;
+  panner = actx.createStereoPanner(); panner.pan.value=0;
+  const lfo = actx.createOscillator(); lfo.frequency.value=0.13;
+  lfoGain = actx.createGain(); lfoGain.gain.value=0;
+  lfo.connect(lfoGain); lfoGain.connect(panner.pan); lfo.start();
+  const master = actx.createGain();
+  src.connect(bass);
+  bass.connect(dry); dry.connect(panner);
+  bass.connect(conv); conv.connect(wet); wet.connect(panner);
+  panner.connect(master); master.connect(actx.destination);
+}
+function impulse(sec, decay){
+  const rate=actx.sampleRate, len=rate*sec, buf=actx.createBuffer(2,len,rate);
+  for(let ch=0;ch<2;ch++){ const d=buf.getChannelData(ch);
+    for(let i=0;i<len;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/len,decay);
+  }
+  return buf;
+}
+function tBass(){ bass.gain.value = bass.gain.value? 0 : 10; $("tbass").classList.toggle("onx"); }
+function t8d(){ lfoGain.gain.value = lfoGain.gain.value? 0 : 0.9; if(!lfoGain.gain.value) panner.pan.value=0; $("t8d").classList.toggle("onx"); }
+function tRev(){ wet.gain.value = wet.gain.value? 0 : 0.35; dry.gain.value = wet.gain.value? 0.8 : 1; $("trev").classList.toggle("onx"); }
+function openVideo(){
+  const s=window.LIB[cur]; if(!s) return;
+  const v=$("vid"); v.src=s.video; $("vidbox").classList.add("on"); v.play().catch(()=>{});
+}
+function closeVideo(){ const v=$("vid"); v.pause(); v.src=""; $("vidbox").classList.remove("on"); }
+loadLibrary();
+</script>
+</body>
+</html>
