@@ -215,10 +215,11 @@ $("syncsave").onclick = async () => {
     if(j.error) throw new Error(j.error);
     msg("Saved. Opening the video...");
     await loadLibrary();
+    let i = window.LIB.findIndex(s=>s.slug===job.slug);
+    if(i<0){ window.LIB.push({slug:job.slug,title:job.title,artist:job.author,cover:job.thumb,duration:job.duration,mode:job.mode,kv:true}); i=window.LIB.length-1; renderGrid(); }
     $("step3").style.display="none"; $("step1").style.display="flex"; $("url").value="";
-    unbusy(btn,"Sync & save video");
-    const i = window.LIB.findIndex(s=>s.slug===job.slug);
-    if(i>=0) openPlayer(i, true);
+    unbusy(btn,"Sync & save video"); unbusy($("go"),"Make audio file");
+    openPlayer(i, true);
   }catch(e){ msg("Couldn't save: "+e.message, true); unbusy(btn,"Sync & save video"); }
 };
 
