@@ -3657,7 +3657,40 @@
         "Public skate is the easiest entry point, and the schedule changes week to week, so check the city's Sertich public skate calendar before you load the car, or call the rink at 719-385-5983. Questions by email go to sertichinfo@coloradosprings.gov.",
         "Fifty-one winters in, the rink's real legacy is the name on the wall. A facility is usually named for a donor or an official; this one is named for the man who fixed it, which tells you something about how the rink saw itself, and how the city's skaters saw him."
       ]
+    },
+    {
+      "slug": "winter-walking-ice-falls",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The other winter injury: icy sidewalks and parking lots send more people to the hospital than most storms make headlines, and the penguin walk is the countermeasure",
+      "dek": "Falls are the leading cause of injury for adults 65 and older, CDC figures show. On ice the fix is technique: short steps, whole foot planted, hands out of pockets.",
+      "writer": "Sarah Jenkins",
+      "date": "December 22, 2026",
+      "read": 3,
+      "image": "/assets/news/news-blackrock.jpg",
+      "tags": [
+        "falls",
+        "winter safety",
+        "ice",
+        "CDC",
+        "older adults"
+      ],
+      "pub": "2026-12-23T05:50:00Z",
+      "upd": "2026-12-23T05:50:00Z",
+      "body": [
+        "Cars get the winter-safety headlines, but the emergency rooms of winter fill up with people who were simply walking. The Centers for Disease Control and Prevention reports that falls are both the leading cause of injury and the leading cause of fatal and non-fatal injuries among adults 65 and older, and that falls send roughly 3 million older adults to the emergency department each year, with more than 800,000 hospitalized. Nearly 319,000 older Americans are hospitalized with a broken hip annually, the CDC figure that lands at more than 870 a day.",
+        "Ice and snow make the season worse in a specific way: the dangerous spots are often the imperceptible ones, black ice at dawn, a melted-and-refrozen patch on a shaded sidewalk, a snow drift hiding a curb dip. One hospital system's injury prevention team noted that snow itself reduces the ability to see where the dips in a sidewalk are, which is why the transitions between surfaces, salted pavement to unsalted ice, mat to wet floor, packed snow to clear sidewalk, are the highest-risk moments on any walk.",
+        "On ice the fix is technique, and the instruction that has spread is to walk like a penguin. That means steps roughly half the normal stride, feet slightly turned out, the whole foot planted flat rather than a heel strike and roll, weight centered over the front foot, and a slight forward lean. Hands come out of pockets, both for balance and because they are the first defense in a fall; emergency physicians point out that head injuries happen when older adults cannot get their hands up in time.",
+        "The gear options are cheap. Removable ice cleats slip over ordinary shoes and improve traction, with the catch that they come off before walking inside, where smooth floors make spiked soles their own hazard; safety groups also suggest spikeless covers and a spiked cane tip for people who already use a cane. Extra lighting near doors and walkways matters too, since winter darkness arrives before dinner and ice you cannot see is ice you will step on.",
+        "The lesson carries inside. Snow tracked in on boots melts into puddles, and wet entry floors are nearly as slick as the parking lot, so keep mats by the door and slow down through the entryway. And one honest note about falling: if it happens, tucking the chin and trying to land on the side of the body rather than an outstretched wrist or the back of the head limits the worst of the damage. The sidewalk will still be there in the spring."
+      ]
     }
   ],
-  "updated": "2026-12-23T05:26:54Z"
+  "updated": "2026-12-23T05:50:00Z"
 }
