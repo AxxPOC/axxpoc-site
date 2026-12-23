@@ -3919,7 +3919,40 @@
         "Movie night is on the same card. PPLD's eLibrary lists Kanopy, whose catalog the district describes as more than 30,000 films, documentaries, film festival favorites, indie and classic titles, streamed on a computer, mobile device or TV. Hoopla carries tens of thousands of movies and TV shows alongside it. Both services borrow in monthly installments rather than as all-you-can-stream, and both are closed to child and teen cards, which PPLD restricts to age-appropriate materials.",
         "Eligibility is broader than the city limits: a card requires living within the district, which covers most of El Paso County except Security-Widefield, so families from Monument, Fountain and the Black Forest side of the county qualify. Cards are issued at any PPLD branch; the main Penrose Library is downtown. For account help, the district's main line is 719-531-6333."
       ]
+    },
+    {
+      "slug": "ev-winter-range",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The heater is the biggest range thief: what AAA's cold-weather testing found when electric cars hit 20 degrees, and the four habits that claw the miles back",
+      "dek": "At 20 degrees with the cabin heat on, AAA measured electric vehicle range down 41 percent. The cold battery is only part of the bill; the heater does most of the damage.",
+      "writer": "Sarah Jenkins",
+      "date": "December 23, 2026",
+      "read": 3,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "electric vehicles",
+        "winter",
+        "AAA",
+        "charging",
+        "driving"
+      ],
+      "pub": "2026-12-23T09:55:00Z",
+      "upd": "2026-12-23T09:55:00Z",
+      "body": [
+        "Electric vehicles lose range in the cold, and the number that gets quoted is real. In AAA's instrumented testing with the Automotive Research Center, when temperatures dropped to 20 degrees Fahrenheit and the HVAC system heated the cabin, average driving range fell 41 percent. For every 100 miles of combined urban and highway driving a car covers at 75 degrees, the same trip at 20 degrees covered 59. Cold weather is only half the story: with the cabin heat in use it was the single largest factor in the range loss, bigger than the battery's own cold-weather slowdown.",
+        "The reason is the difference between the two cars' heaters. A gasoline engine makes waste heat for free, so the heater is just a fan blowing across it. An electric vehicle must generate cabin heat from the same battery that turns the wheels, which is why the AAA figure has stuck with owners through every winter since the study published in 2019. The battery chemistry also charges and delivers power more reluctantly when it is cold, compounding the effect on a morning like this week's single-digit starts.",
+        "The countermeasures are mostly about when the energy is spent rather than how much. AAA's tips: plan longer trips around more frequent charging stops and know where the stations are before leaving; pre-heat or pre-cool the cabin while the car is still plugged into the charger, so the battery is not paying for the first warm-up; park in a garage when possible to keep the cabin and battery from starting the day soaked in cold. Seat heaters, which warm the person rather than the air, cut the heater's load dramatically and are the cheapest range on the car.",
+        "The planning side matters most on a mountain or front-range corridor run, where a round trip that comfortably fits the battery at 75 degrees does not at 20. The margin a driver leaves in summer disappears in winter, and AAA's urging is blunt about why it matters: drivers aware of the limitation charge more often and are less likely to be stranded by a dead battery. Charging stations are easy to find on mapping apps and in AAA's own trip planner before the wheels roll.",
+        "For El Paso County's growing fleet of electric commuters, the winter math is simple: treat the dashboard range estimate on a cold morning as optimistic by roughly a third to a half when the heat is running, warm the cabin on the charger rather than the road, and keep the buffer you would never think about leaving in July. The car does not make fewer miles because it is weaker in winter; it makes them because it is also heating a small room."
+      ]
     }
   ],
-  "updated": "2026-12-23T09:10:24Z"
+  "updated": "2026-12-23T09:55:00Z"
 }
