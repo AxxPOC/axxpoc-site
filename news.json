@@ -3788,7 +3788,40 @@
         "The law backs the crews up. Colorado's Tandem Snowplow Law makes it illegal to pass a snowplow that is displaying its lights and working in tandem formation, where multiple plows stagger diagonally to cover every lane and clear the whole road in one sweep. Squeezing through the formation risks whiteout conditions and ridges of snow between lanes, and a plow that crashes can no longer maintain the road for everyone else.",
         "If the slow crawl behind a plow is testing your patience, remember what it is buying you: a bare lane in the next few minutes instead of the ice you are driving on now. Road and weather conditions are available any time by dialing 511 or at cotrip.org, and the patience of three or four car lengths is the cheapest insurance on the highway."
       ]
+    },
+    {
+      "slug": "snow-blower-safety",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The clogged chute that costs fingers: what the safety commission's snow blower data shows, and the one rule most injuries ignore",
+      "dek": "About 5,740 emergency room injuries a year trace to snow throwers, and the common thread is a hand in the discharge chute. The machine stops, then the long stick comes out.",
+      "writer": "Sarah Jenkins",
+      "date": "December 23, 2026",
+      "read": 3,
+      "image": "/assets/news/news-highwind.jpg",
+      "tags": [
+        "snow blower",
+        "safety",
+        "CPSC",
+        "winter",
+        "carbon monoxide"
+      ],
+      "pub": "2026-12-23T07:52:00Z",
+      "upd": "2026-12-23T07:52:00Z",
+      "body": [
+        "The machine that saves a bad back also sends people to the emergency room, and the pattern in the numbers is narrow enough to learn from. The Consumer Product Safety Commission estimates about 5,740 snow thrower injuries a year land in hospital emergency rooms, and in a recent year roughly 590 of those were finger amputations. The commission's own alert is blunt about the cause: injuries most frequently happen when someone tries to clear the auger or the discharge chute with their hands, because wet snow packs in and the machine jams on the heaviest snowfalls, which are exactly the mornings after a big Colorado Springs dump.",
+        "The critical detail is what happens after the engine is switched off. An auger jammed with packed snow can still turn when the clog breaks free, and most injuries involve people reaching into the chute with the machine merely idling or the throttle accidentally engaged. The CPSC's rule is two steps in order: stop the engine, then clear the clog with a long stick or the cleaning tool that hangs on the machine, never with hands or feet, even with the engine off. The one hand in the chute habit is the difference between a finished driveway and a hand surgeon.",
+        "The second hazard is quieter and kills differently: carbon monoxide. The CPSC has recorded 19 deaths involving snow throwers since 1992, and five of them came from leaving the engine running in an enclosed space, a garage, shed or covered porch, where the colorless, odorless exhaust builds to deadly levels in minutes. Fueling has its own rule; add gasoline outdoors before starting, never to a running or hot engine, and keep the can capped and stored outside the house.",
+        "The rest is routine that pays in the moment of use: read the manual before the first start of the season, keep hands and feet away from moving parts, and leave the safety guards and shields exactly as built, since modifying them is how the machine meets the hands it was designed to keep away. Electric models shift the hazard to the cord, which needs to stay visible and behind the operator at all times, and anyone reporting an injury or a defective machine can do so through SaferProducts.gov or the CPSC hotline at 800-638-2772.",
+        "For the driveways of El Paso County, the practical summary fits in a breath: engine off before anything touches the chute, stick not hands, open air not the garage, guards untouched. The snow will melt either way. The difference the checklist makes is who finishes the job with all ten fingers."
+      ]
     }
   ],
-  "updated": "2026-12-23T07:32:03Z"
+  "updated": "2026-12-23T07:52:00Z"
 }
