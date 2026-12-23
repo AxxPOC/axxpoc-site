@@ -3854,7 +3854,40 @@
         "Know which rule covers your address. The PUC rule binds the investor-owned utilities it regulates, such as Xcel Energy, Black Hills Energy, Atmos Energy and Colorado Natural Gas. Colorado Springs Utilities is municipally owned, so it sits outside the PUC's shutoff rules and sets its own; a household facing a shutoff notice there should call the utility directly. Disputes with a regulated utility go to the PUC's Consumer Affairs office at 303-894-2070.",
         "The bills themselves have a front door: Colorado's Low-income Energy Assistance Program takes applications from November 1 through April 30, and enrolling prevents disconnection while you're in the program. Denied LEAP and still struggling? The PUC's own Utility Bill Help program can be reached at 303-869-0380."
       ]
+    },
+    {
+      "slug": "winter-idling-warm-up",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Ten minutes idling buys nothing: the warm-up habit left over from carburetors, what the Department of Energy says modern cars actually need, and the unattended-idling law",
+      "dek": "Fuel-injected engines need about 30 seconds and a gentle first mile. Longer idling wastes fuel, warms the cabin slower than driving, and an unattended running car is already ticketable.",
+      "writer": "Naomi Kim",
+      "date": "December 23, 2026",
+      "read": 3,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "idling",
+        "winter",
+        "fuel",
+        "AAA",
+        "driving"
+      ],
+      "pub": "2026-12-23T08:55:00Z",
+      "upd": "2026-12-23T08:55:00Z",
+      "body": [
+        "The ten-minute driveway warm-up is a habit inherited from carburetors, which dominated cars until the late 1980s and genuinely needed idling to stabilize their fuel mixture in the cold. Modern fuel-injected engines use sensors to set the right mix at any temperature, which makes the long warm-up obsolete. The Department of Energy's line is unambiguous: the best way to warm up a vehicle is to drive it, and no more than 30 seconds of idling is needed on winter days; anything more simply wastes fuel and increases emissions.",
+        "The mechanics back the brevity. AAA's winter guidance says most engines are ready to drive in about the time it takes to buckle up, roughly 20 to 30 seconds, once oil pressure comes up, and Consumer Reports agrees that engines are fully lubricated within about half a minute of starting. The counterintuitive part is comfort: the engine and cabin warm faster under the light load of driving than they do sitting at high idle in park, so the person scraping the windshield while the car idles is waiting longer than the person who scrapes and goes easy on the first few miles.",
+        "The waste is real and adds up. Idling earns exactly zero miles per gallon, studies cited by the EPA put idling at up to a quarter of a gallon of gas wasted in ten minutes, and the Regional Air Quality Council's Engines Off program estimated most drivers waste one to two tanks of fuel a year idling, with five minutes of daily idling costing $35 to $115 annually depending on tank size. Ford's own guidance goes further than most drivers would guess: turn the engine off even for stops of 30 seconds, because restarting a fuel-injected car uses less fuel than idling that long.",
+        "There is also a legal edge to the morning idle in Colorado. Colorado Revised Statute 42-4-1206, the state's unattended-motor-vehicle law more commonly known as the puffer law, lets officers immediately ticket a driver who leaves a vehicle running unattended, whatever the temperature, and the previous season's coverage of the puffing law still applies. For attended idling the limits are local: Telluride caps it at 30 seconds, extended to three minutes for a cold-weather start, and Winter Park allows no more than 15 consecutive minutes.",
+        "The 30-second routine, then: start the car, clear the glass, buckle up, and drive the first miles gently rather than flooring it, which is the part that actually protects the engine. Sub-zero mornings buy one or two extra minutes of idling to get fluids flowing, a range the cold-snap mornings here can touch, but a normal 20-degree Colorado Springs morning does not. The engine does not need the ten minutes, the fuel bill does not want them, and the driveway warms up exactly one square foot for the trouble."
+      ]
     }
   ],
-  "updated": "2026-12-23T08:28:01Z"
+  "updated": "2026-12-23T08:55:00Z"
 }
