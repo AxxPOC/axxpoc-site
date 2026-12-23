@@ -3821,7 +3821,40 @@
         "The rest is routine that pays in the moment of use: read the manual before the first start of the season, keep hands and feet away from moving parts, and leave the safety guards and shields exactly as built, since modifying them is how the machine meets the hands it was designed to keep away. Electric models shift the hazard to the cord, which needs to stay visible and behind the operator at all times, and anyone reporting an injury or a defective machine can do so through SaferProducts.gov or the CPSC hotline at 800-638-2772.",
         "For the driveways of El Paso County, the practical summary fits in a breath: engine off before anything touches the chute, stick not hands, open air not the garage, guards untouched. The snow will melt either way. The difference the checklist makes is who finishes the job with all ten fingers."
       ]
+    },
+    {
+      "slug": "colorado-cold-weather-shutoff-rights",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado has no winter shutoff moratorium. It has something sharper: a temperature line",
+      "dek": "The PUC's rule turns on the forecast, not the calendar: when the morning forecast calls for 32 degrees or colder in the next 24 hours, a regulated utility cannot disconnect your home. Here is what else the rules guarantee.",
+      "writer": "Naomi Kim",
+      "date": "December 23, 2026",
+      "read": 5,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "utilities",
+        "colorado puc",
+        "winter",
+        "colorado springs utilities",
+        "consumer rights",
+        "leap"
+      ],
+      "pub": "2026-12-23T08:28:01Z",
+      "upd": "2026-12-23T08:28:01Z",
+      "body": [
+        "Colorado never writes its winter shutoff protection as a season. The state's Public Utilities Commission instead keys it to the weather: an electric or natural gas utility it regulates may not disconnect a home on any day when the National Weather Service's local forecast, read between 6 and 9 a.m., predicts the temperature will hit 32 degrees Fahrenheit or lower at any time in the next 24 hours. In a normal Colorado winter, that is most days.",
+        "The other protections run all year. A utility must send written notice 12 business days before a disconnection, and it may only shut service off Monday through Thursday between 8 a.m. and 4 p.m. A medical certificate from a doctor postpones a disconnection for 90 days, once in any 12-month period. Paying at least one-tenth of the amount on a shut-off notice and setting up an installment plan stops the shutoff too, and service disconnected for nonpayment must be restored within 24 hours of a payment, a first installment or a medical certificate.",
+        "Know which rule covers your address. The PUC rule binds the investor-owned utilities it regulates, such as Xcel Energy, Black Hills Energy, Atmos Energy and Colorado Natural Gas. Colorado Springs Utilities is municipally owned, so it sits outside the PUC's shutoff rules and sets its own; a household facing a shutoff notice there should call the utility directly. Disputes with a regulated utility go to the PUC's Consumer Affairs office at 303-894-2070.",
+        "The bills themselves have a front door: Colorado's Low-income Energy Assistance Program takes applications from November 1 through April 30, and enrolling prevents disconnection while you're in the program. Denied LEAP and still struggling? The PUC's own Utility Bill Help program can be reached at 303-869-0380."
+      ]
     }
   ],
-  "updated": "2026-12-23T07:52:00Z"
+  "updated": "2026-12-23T08:28:01Z"
 }
