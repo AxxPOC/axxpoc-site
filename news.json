@@ -3392,7 +3392,40 @@
         "The quieter CO risk during storms sits on the house itself. CPSC's winter releases repeat a step most households skip: clear snow away from the outside vents for fuel-burning appliances such as furnaces, so exhaust has somewhere to go and dangerous carbon monoxide does not build up inside. Blocked vents after a heavy snowfall can poison a house that never lost power at all.",
         "The rest of the outage playbook follows the same logic. Keep portable heaters at least 3 feet from beds, curtains, papers, sofas and anything that can catch fire; never burn charcoal indoors; and check on neighbors during extended outages, especially older residents. If someone shows headache, dizziness, nausea or confusion during an outage, get everyone into fresh air and call 911."
       ]
+    },
+    {
+      "slug": "cold-morning-tire-pressure",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The tire pressure light that greets the cold snap: why cold mornings drop the pressure, why the light is a floor not a warning, and what to put in the tires",
+      "dek": "Air contracts as it cools, roughly 1 psi for every 10 degrees, and the federal rule only requires the warning once a tire is 25 percent below the door-sticker number. Check cold, fill to the placard.",
+      "writer": "Naomi Kim",
+      "date": "December 22, 2026",
+      "read": 3,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "tire pressure",
+        "winter driving",
+        "TPMS",
+        "cold weather",
+        "NHTSA"
+      ],
+      "pub": "2026-12-23T01:58:00Z",
+      "upd": "2026-12-23T01:58:00Z",
+      "body": [
+        "On the season's first hard cold morning, the tire pressure warning light tends to make its appearance, and most of the time nothing is broken. Air contracts as it cools, and tire makers including Michelin and Bridgestone put the loss at about 1 psi for every 10-degree Fahrenheit drop, sometimes up to 2. A tire filled to 35 psi on a 70-degree afternoon reads roughly 30 to 31 psi on a 25-degree morning before any leak is involved, and Colorado's swings are big enough to do that overnight.",
+        "The light has a looser trigger than most drivers expect. Federal standard FMVSS 138, in the Code of Federal Regulations at 49 CFR 571.138, requires the tire pressure monitoring system to warn only once a tire falls 25 percent below the manufacturer's recommended cold pressure, with up to 20 minutes to illuminate. On a tire with a 32 psi door-jamb placard, that is 24 psi, an 8 psi loss, before the system is required to say anything, so a tire can run several psi low for weeks while the dash stays dark.",
+        "The overnight pattern NHTSA describes is exactly what Springs driveways produce: a marginally low tire dips below the warning threshold overnight, the light comes on, then the tires warm up from driving or a warmer afternoon and the light switches itself off. NHTSA's guidance is to inspect and check the pressure anyway rather than trust the disappearance, and a light that flashes at startup and then stays lit means a sensor malfunction, not low air.",
+        "The fix is a gauge and the right number. That number is on the tire and loading information label in the driver's door jamb, not the maximum pressure molded into the sidewall, and it is a cold pressure: NHTSA defines cold as a car that has not been driven for at least three hours. Check before the first drive of the day, top any tire up to the placard figure, and do not bleed air from a warm tire to match the number, since the rise from driving is expected and already built in.",
+        "Under-inflation has a quiet cost of its own: the Department of Energy's fueleconomy.gov figures roughly 0.2 percent of gas mileage lost for every 1 psi the average pressure sits low across the tires. Tires also leak about a pound a month naturally, which is why a monthly cold check is the habit the season rewards, and the morning after the next cold front is as good a time to start as any."
+      ]
     }
   ],
-  "updated": "2026-12-23T01:08:39Z"
+  "updated": "2026-12-23T01:58:00Z"
 }
