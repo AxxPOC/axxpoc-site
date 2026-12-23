@@ -3573,7 +3573,7 @@
       "writer": "Naomi Kim",
       "date": "December 22, 2026",
       "read": 5,
-      "image": "/assets/news/news-winter.jpg",
+      "image": "/assets/news/news-commute.jpg",
       "tags": [
         "frozen pipes",
         "home safety",
@@ -3583,7 +3583,7 @@
         "insurance"
       ],
       "pub": "2026-12-23T04:22:08Z",
-      "upd": "2026-12-23T04:22:08Z",
+      "upd": "2026-12-23T05:26:54Z",
       "body": [
         "Here is the detail that surprises most homeowners: a pipe usually splits while it is frozen, and the split leaks nothing, because the ice is plugging its own crack. The damage shows up later, on the first warm afternoon, when the ice lets go and the water starts running, sometimes into an attic or basement while nobody is home. The thaw is when you want the water off, not the night of the freeze.",
         "That makes the main shutoff the whole game. It is usually in the basement or crawl space where the line comes through the foundation, near the water heater, or in a utility closet, and in some homes outside near the meter. Find it before you need it, turn it once to make sure it still turns, and make sure everyone in the household knows where it is.",
@@ -3624,7 +3624,40 @@
         "What to do this week and what to stop doing: pulling icicles off does nothing, since the dam forms on the roof surface above the eave and falling ice is its own hazard. If a one-story home can be reached safely, a roof rake used from the ground to pull snow off the lower edge removes the fuel; for anything taller, a professional. Heat cables melt drainage channels through a dam and buy time, but they treat the symptom, and the insulation and air-sealing crews who work this problem say a cold roof, not a managed ice ridge, is the goal.",
         "The long fix is a summer project, not a winter one: seal attic air leaks first, then bring insulation up to spec, then check that soffit-to-ridge ventilation is balanced and that no bathroom or kitchen fan exhausts into the attic instead of outdoors. A blower-door energy assessment finds exactly where the heat is escaping before the next snowpack sits on the roof. The best month to prevent ice dams is the one with no snow in it."
       ]
+    },
+    {
+      "slug": "sertich-ice-center-profile",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The city rink named for its own handyman is still the center of Colorado Springs ice, 51 winters in",
+      "dek": "Sertich Ice Center opened in 1975 as the Memorial Park Ice Center and was renamed in 1986 for Mark 'Pa' Sertich, the handyman who became a friend to generations of skaters. Here is what runs there year-round.",
+      "writer": "Sarah Jenkins",
+      "date": "December 22, 2026",
+      "read": 4,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "sertich ice center",
+        "ice skating",
+        "memorial park",
+        "colorado springs",
+        "winter",
+        "community"
+      ],
+      "pub": "2026-12-23T05:26:54Z",
+      "upd": "2026-12-23T05:26:54Z",
+      "body": [
+        "Colorado Springs' year-round ice home hides in plain sight at 1705 East Pikes Peak Avenue, and it carries one of the warmer backstories in the city's parks system. The building opened in 1975 under its original name, the Memorial Park Ice Center. In 1986 the city renamed it the Mark \"Pa\" Sertich Ice Center, after its longtime handyman, described by the city as a friend to generations of skaters and hockey players alike.",
+        "Today Sertich is the epicenter of Colorado Springs' Parks, Recreation and Cultural Services ice sports activities and runs all year, not just in winter. Its program list covers the whole skating family: Learn to Skate classes, drop-in hockey, figure skating and public skating sessions, plus group and birthday parties and ice rentals for teams and events.",
+        "Public skate is the easiest entry point, and the schedule changes week to week, so check the city's Sertich public skate calendar before you load the car, or call the rink at 719-385-5983. Questions by email go to sertichinfo@coloradosprings.gov.",
+        "Fifty-one winters in, the rink's real legacy is the name on the wall. A facility is usually named for a donor or an official; this one is named for the man who fixed it, which tells you something about how the rink saw itself, and how the city's skaters saw him."
+      ]
     }
   ],
-  "updated": "2026-12-23T04:58:00Z"
+  "updated": "2026-12-23T05:26:54Z"
 }
