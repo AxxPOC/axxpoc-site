@@ -99,41 +99,6 @@
   },
   "articles": [
     {
-      "slug": "el-paso-human-services-snap-leap",
-      "category": "community",
-      "counties": [
-        "El Paso"
-      ],
-      "station": [
-        "vanguard",
-        "frontier"
-      ],
-      "title": "SNAP, Medicaid and heating help: how El Paso County Human Services works and who to call",
-      "dek": "The county agency administers SNAP food benefits, Health First Colorado (Medicaid), child care assistance and LEAP energy help. Here is what to know before you call or apply.",
-      "writer": "Sarah Jenkins",
-      "date": "December 23, 2026",
-      "read": 4,
-      "image": "/assets/news/news-commute.jpg",
-      "tags": [
-        "self help center",
-        "SNAP",
-        "Medicaid",
-        "LEAP",
-        "human services",
-        "energy assistance",
-        "colorado springs"
-      ],
-      "pub": "2026-12-23T17:54:00Z",
-      "upd": "2026-12-23T17:54:00Z",
-      "body": [
-        "For most El Paso County households, the help with food, health coverage and winter heating runs through one office: the El Paso County Department of Human Services. It administers the major state and federal assistance programs locally, and its general information and customer service line, (719) 636-0000, answers weekdays from 8 a.m. to 5 p.m. The main office is the Citizens Service Center at 1675 W. Garden of the Gods Road, Colorado Springs.",
-        "Food assistance is SNAP, known in Colorado as food assistance benefits. Applications and case information run through Colorado PEAK, the state's online benefits system, which also handles Health First Colorado, Colorado's Medicaid program, and the Colorado Child Care Assistance Program. The county's Medicaid customer service line is (719) 444-8200, and the state SNAP call center can be reached toll-free at 1-800-816-4451 for automated case updates.",
-        "Winter heating is the other seasonal program: LEAP, the Low-income Energy Assistance Program, pays a portion of home heating costs for eligible households. The season runs from November 1 through April 30, so there is still time to apply for this season; the state says applications are accepted through April 30, 2027. You can apply through Colorado PEAK or by calling the HEAT HELP line at 1-866-432-8435.",
-        "Eligibility is income-based and varies by program and household size, and the county advises calling ahead because wait times at the customer service line can be long. A faster first stop is often 2-1-1: Pikes Peak United Way's information line can point you to the same benefits plus nonprofit and pantry help nearby.",
-        "AxxPOC's Self-Help Center lists El Paso County Human Services among its verified Colorado Springs resources, alongside Project COPE for Springs Utilities shutoffs and Care and Share for food pantry locations. County benefit amounts are set by the state and can change, so treat any figure from a past year as a starting point only."
-      ]
-    },
-    {
       "slug": "i25-northbound-closed-milepost-81-pueblo",
       "category": "traffic",
       "counties": [
@@ -4483,6 +4448,41 @@
         "Christmas Day itself looks like the mild one, and it is a gamble the region rarely gets to brag about: partly sunny, a high near 51 degrees, light westerly winds and only a 10 percent chance of anything falling from the sky, mixed rain and snow at that. The normal late-December high in Colorado Springs is about 44 degrees with a low near 18, per the National Weather Service's Pueblo office, so a 50-degree Christmas runs roughly seven degrees above normal.",
         "The milder air does not linger. Boxing Day, Saturday, December 26, is sunny but cooler with a high near 41, and overnight lows through the stretch stay below freezing, which keeps the morning-ice problem alive on sidewalks and driveways even as afternoons feel like spring. Ice melt and a shoveled walk still matter more this week than a coat.",
         "For anyone heading to Pikes Peak for the AdAmAn Club's fireworks on New Year's Eve, the trend line is friendly: clear to partly cloudy skies are in the forecast every day through Saturday, and the midnight show is only visible from across the city when the sky over the summit cooperates. The forecast is from the National Weather Service and worth a fresh look before any drive into the high country."
+      ]
+    },
+    {
+      "slug": "el-paso-human-services-snap-leap",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "SNAP, Medicaid and heating help: how El Paso County Human Services works and who to call",
+      "dek": "The county agency administers SNAP food benefits, Health First Colorado (Medicaid), child care assistance and LEAP energy help. Here is what to know before you call or apply.",
+      "writer": "Sarah Jenkins",
+      "date": "December 23, 2026",
+      "read": 4,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "self help center",
+        "SNAP",
+        "Medicaid",
+        "LEAP",
+        "human services",
+        "energy assistance",
+        "colorado springs"
+      ],
+      "pub": "2026-12-23T17:54:00Z",
+      "upd": "2026-12-23T17:54:00Z",
+      "body": [
+        "For most El Paso County households, the help with food, health coverage and winter heating runs through one office: the El Paso County Department of Human Services. It administers the major state and federal assistance programs locally, and its general information and customer service line, (719) 636-0000, answers weekdays from 8 a.m. to 5 p.m. The main office is the Citizens Service Center at 1675 W. Garden of the Gods Road, Colorado Springs.",
+        "Food assistance is SNAP, known in Colorado as food assistance benefits. Applications and case information run through Colorado PEAK, the state's online benefits system, which also handles Health First Colorado, Colorado's Medicaid program, and the Colorado Child Care Assistance Program. The county's Medicaid customer service line is (719) 444-8200, and the state SNAP call center can be reached toll-free at 1-800-816-4451 for automated case updates.",
+        "Winter heating is the other seasonal program: LEAP, the Low-income Energy Assistance Program, pays a portion of home heating costs for eligible households. The season runs from November 1 through April 30, so there is still time to apply for this season; the state says applications are accepted through April 30, 2027. You can apply through Colorado PEAK or by calling the HEAT HELP line at 1-866-432-8435.",
+        "Eligibility is income-based and varies by program and household size, and the county advises calling ahead because wait times at the customer service line can be long. A faster first stop is often 2-1-1: Pikes Peak United Way's information line can point you to the same benefits plus nonprofit and pantry help nearby.",
+        "AxxPOC's Self-Help Center lists El Paso County Human Services among its verified Colorado Springs resources, alongside Project COPE for Springs Utilities shutoffs and Care and Share for food pantry locations. County benefit amounts are set by the state and can change, so treat any figure from a past year as a starting point only."
       ]
     }
   ],
