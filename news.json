@@ -3591,7 +3591,40 @@
         "Once water pressure is back, check the whole run for leaks, because a split may only reveal itself as the ice melts, and check the other faucets too: the Red Cross notes that if one pipe froze, others in the same cold space may have. Pipes on outside walls, in attics, crawl spaces and garages freeze first.",
         "If a burst does happen: shut the main valve immediately, cut power to any area where water is near outlets, take photos before cleanup, and call your plumber and your insurer. Sudden water damage from a burst pipe is generally covered, but insurers may look at whether the house was kept heated, which is why the going-away rule is simple: leave the heat on, no lower than 55 degrees. A trickle of cold water from a faucet served by exposed pipes on the coldest nights is the cheapest insurance of all."
       ]
+    },
+    {
+      "slug": "ice-dams-roofs",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The icicles that mean trouble: how ice dams form at the eaves, why they are a heat-loss problem before a roofing problem, and what actually prevents them",
+      "dek": "Heat escaping through the ceiling melts roof snow; the melt refreezes at the cold edge and pushes water under shingles. Sealing attic leaks, insulation and ventilation come before any ice chipping.",
+      "writer": "Naomi Kim",
+      "date": "December 22, 2026",
+      "read": 3,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "ice dams",
+        "winter",
+        "home",
+        "insulation",
+        "energy"
+      ],
+      "pub": "2026-12-23T04:58:00Z",
+      "upd": "2026-12-23T04:58:00Z",
+      "body": [
+        "The icicles hanging off Colorado Springs gutters after a snowfall are pretty until they mean something. Ice dams form when heat escaping through the roof melts snow on warmer sections of the roof, and that water runs down to the colder eaves, where it refreezes into a ridge. As the ridge grows, meltwater pools behind it and is pushed up under the shingles, where it can reach the attic or run down inside walls. Warning signs the insurers who write about this list include icicles along the roof edge, ice on gutters or soffit vents, and water stains on ceilings near exterior walls.",
+        "The framing that changes how homeowners spend money is that ice dams are primarily a heat-loss problem, not a roofing problem. The Department of Energy's Building America guidance ranks the fixes in order: air-seal the ceiling penetrations that leak warm house air into the attic, insulate the attic, then ventilate the roof so whatever heat arrives has somewhere to go. DOE's recommendation for vented attics in cold climates is about R-60, and the chronic weak spot is usually where the roof meets the exterior wall above the eaves, where framing leaves little room for insulation.",
+        "The stakes show up in claim data: the Insurance Information Institute has put the average homeowner claim for water damage and freezing at just over $3,000, and the Insurance Institute for Business and Home Safety notes water trapped behind a dam rots the roof deck at the eaves, soaks insulation, stains ceilings and walls, and sets up mold if the interior damage is not dried properly. None of that is visible from the driveway until it has already happened.",
+        "What to do this week and what to stop doing: pulling icicles off does nothing, since the dam forms on the roof surface above the eave and falling ice is its own hazard. If a one-story home can be reached safely, a roof rake used from the ground to pull snow off the lower edge removes the fuel; for anything taller, a professional. Heat cables melt drainage channels through a dam and buy time, but they treat the symptom, and the insulation and air-sealing crews who work this problem say a cold roof, not a managed ice ridge, is the goal.",
+        "The long fix is a summer project, not a winter one: seal attic air leaks first, then bring insulation up to spec, then check that soffit-to-ridge ventilation is balanced and that no bathroom or kitchen fan exhausts into the attic instead of outdoors. A blower-door energy assessment finds exactly where the heat is escaping before the next snowpack sits on the roof. The best month to prevent ice dams is the one with no snow in it."
+      ]
     }
   ],
-  "updated": "2026-12-23T04:22:08Z"
+  "updated": "2026-12-23T04:58:00Z"
 }
