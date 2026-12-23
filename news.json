@@ -3690,7 +3690,40 @@
         "The gear options are cheap. Removable ice cleats slip over ordinary shoes and improve traction, with the catch that they come off before walking inside, where smooth floors make spiked soles their own hazard; safety groups also suggest spikeless covers and a spiked cane tip for people who already use a cane. Extra lighting near doors and walkways matters too, since winter darkness arrives before dinner and ice you cannot see is ice you will step on.",
         "The lesson carries inside. Snow tracked in on boots melts into puddles, and wet entry floors are nearly as slick as the parking lot, so keep mats by the door and slow down through the entryway. And one honest note about falling: if it happens, tucking the chin and trying to land on the side of the body rather than an outstretched wrist or the back of the head limits the worst of the damage. The sidewalk will still be there in the spring."
       ]
+    },
+    {
+      "slug": "frostbite-hypothermia-windchill",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Wind chill does not just make it feel cold. It is a countdown to frostbite",
+      "dek": "The National Weather Service's chart turns temperature and wind into a frostbite timer: some Colorado winter evenings give exposed skin half an hour, others far less. Know the signs of both frostbite and hypothermia before you need them.",
+      "writer": "Owen Brooks",
+      "date": "December 22, 2026",
+      "read": 5,
+      "image": "/assets/news/news-highwind.jpg",
+      "tags": [
+        "wind chill",
+        "frostbite",
+        "hypothermia",
+        "winter safety",
+        "national weather service",
+        "cold"
+      ],
+      "pub": "2026-12-23T06:18:22Z",
+      "upd": "2026-12-23T06:18:22Z",
+      "body": [
+        "Wind chill is a rate, not a temperature. It measures how fast your body loses heat in moving air, which is why the National Weather Service's wind chill chart doubles as a frostbite timer, with shaded bands marking roughly 30, 10 and 5 minutes of exposure. Its own example: an air temperature of 5 degrees with a 30 mph wind is a wind chill of minus 19, cold enough to frostbite exposed skin in about 30 minutes.",
+        "Two clarifications keep people out of trouble. Wind chill never cools anything below the actual air temperature, and frostbite cannot happen when the air is above freezing, no matter how strong the wind. But hypothermia is still a danger in those conditions, and frostbite risk depends on the real air temperature, not the wind chill number alone.",
+        "Know what frostbite looks like: loss of feeling and a white appearance in the extremities, usually fingers, toes, ear lobes and the tip of the nose. Get medical attention, and rewarm the area slowly. Hypothermia sets in when core body temperature falls below 95 degrees, and its warning signs are harder to miss: uncontrollable shivering, memory loss, disorientation, slurred speech, drowsiness and apparent exhaustion. It needs immediate medical attention too.",
+        "One local classic deserves a repeat every winter: avoid overexertion in the cold, the heavy shoveling and car-pushing kind. The strain from hard labor in low temperatures can trigger a heart attack, and the sweat you work up afterward can chill you into hypothermia. Pace the driveway, layer up, and come inside before the shivering stops feeling optional."
+      ]
     }
   ],
-  "updated": "2026-12-23T05:50:00Z"
+  "updated": "2026-12-23T06:18:22Z"
 }
