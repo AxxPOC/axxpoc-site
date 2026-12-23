@@ -3723,7 +3723,40 @@
         "Know what frostbite looks like: loss of feeling and a white appearance in the extremities, usually fingers, toes, ear lobes and the tip of the nose. Get medical attention, and rewarm the area slowly. Hypothermia sets in when core body temperature falls below 95 degrees, and its warning signs are harder to miss: uncontrollable shivering, memory loss, disorientation, slurred speech, drowsiness and apparent exhaustion. It needs immediate medical attention too.",
         "One local classic deserves a repeat every winter: avoid overexertion in the cold, the heavy shoveling and car-pushing kind. The strain from hard labor in low temperatures can trigger a heart attack, and the sweat you work up afterward can chill you into hypothermia. Pace the driveway, layer up, and come inside before the shivering stops feeling optional."
       ]
+    },
+    {
+      "slug": "chimney-annual-inspection",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The firebox is busy and the flue is overdue: what NFPA 211's annual chimney inspection actually requires, and the 1/8-inch rule for sweeping",
+      "dek": "Failure to clean, principally creosote, is the leading factor in home heating fires. The fire code calls for an inspection every 12 months; sweeping follows what the inspection finds.",
+      "writer": "Naomi Kim",
+      "date": "December 22, 2026",
+      "read": 3,
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "chimney",
+        "fire safety",
+        "NFPA 211",
+        "creosote",
+        "winter"
+      ],
+      "pub": "2026-12-23T06:58:00Z",
+      "upd": "2026-12-23T06:58:00Z",
+      "body": [
+        "The fireplace is doing real work this week, which makes now a reasonable moment to ask when the chimney last had a professional look at it. NFPA 211, the national fire code standard for chimneys, fireplaces and vents, states that chimneys, fireplaces and vents shall be inspected at least once a year for soundness, freedom from deposits and correct clearances, and the requirement applies whether the fireplace burned daily this season or never at all, because freeze-thaw, animal nesting and corrosion work on an unused flue too. Gas fireplaces produce almost no creosote but still need the annual check, since a blocked or corroded liner is a carbon monoxide risk regardless of fuel.",
+        "The reason the standard exists is creosote, the tar-like condensation that forms when smoke cools against the flue. In the National Fire Protection Association's past analyses, failure to clean, principally creosote in chimneys, was the leading factor in 26 percent of home heating fires, and NFPA counted an average of 38,881 home heating equipment fires a year from 2019 to 2023. Chimney and flue fires make up roughly half of residential heating fires, and the Chimney Safety Institute of America has cited CPSC data averaging more than 20,000 fireplace and chimney-related structure fires a year in recent study windows.",
+        "Inspection and sweeping are different jobs on different schedules, which is the part most homeowners mix up. NFPA 211 defines three levels: Level 1 is the standard annual visual check of accessible parts for a chimney in unchanged use; Level 2 adds a video scan of the flue and applies when a home is sold, after a chimney fire, or when the appliance or fuel changes; Level 3 involves removing components to reach concealed hazards. Sweeping is triggered by what the inspection finds, with the Chimney Safety Institute of America recommending a sweep at 1/8 inch of sooty buildup, or sooner if glazed creosite is present.",
+        "There is a crude self-check between professional visits: shine a strong flashlight up the cold flue from the firebox, and a flaky black layer thicker than a credit card, about an eighth of an inch, or any shiny glazed deposit, means the sweep is due. Usage drives the math; households heating mainly with wood often need one or two cleanings a season, while occasional users can go years between sweeps, but daily burning in a high-efficiency insert can hit the threshold in a single winter because those slow, cool burns condense more creosite.",
+        "The habits that slow the buildup cost nothing: burn only seasoned wood, keep a hot enough fire that smoke does not stall in the flue, keep the damper used properly, and fit a chimney cap so nests and debris stay out. If a mid-winter appointment is hard to get, book one for the spring when the rush is over, and let this season's fires be the reason rather than the casualty. The inspection is the one line item on the fireplace budget that the fire code itself asks for."
+      ]
     }
   ],
-  "updated": "2026-12-23T06:18:22Z"
+  "updated": "2026-12-23T06:58:00Z"
 }
