@@ -3359,7 +3359,40 @@
         "If the surplus is money rather than cans, the same rules apply in a different form. Food banks generally stretch donated dollars further than donated goods, because they buy at wholesale what a household buys at retail, and a December donation arrives just as holiday demand fades and shelves thin out. Either way, the timing matters: giving in the quiet week after Christmas does more work than the same gift in November.",
         "One last note for the clear-out: whatever does not fit a food donation, Salvation Army's donation drop-off and thrift channels and Springs Rescue Mission's donations center at 1109 South Tejon Street take clothing and household goods, which is often where the unopened candle sets and duplicate blankets belong. The pantry needs food; everything else has its own door."
       ]
+    },
+    {
+      "slug": "generator-co-safety-power-outage",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "When the power goes out in a cold snap, the generator is the deadliest appliance on the block",
+      "dek": "CPSC says nearly 100 people a year die of carbon monoxide from portable generators, and the danger step is always the same one: running one indoors or too close. Snow-buried furnace vents are the quieter second risk.",
+      "writer": "Naomi Kim",
+      "date": "December 22, 2026",
+      "read": 4,
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "carbon monoxide",
+        "generators",
+        "power outage",
+        "winter safety",
+        "cpsc",
+        "home"
+      ],
+      "pub": "2026-12-23T01:08:39Z",
+      "upd": "2026-12-23T01:08:39Z",
+      "body": [
+        "An outage during a cold snap sends a familiar pattern through neighborhoods: the generator comes out, the garage door opens, and the emergency begins. The Consumer Product Safety Commission attributes nearly 100 consumer deaths a year in the U.S. to carbon monoxide poisoning from portable generators, and its guidance is built around one rule: never run a generator inside a home, garage, basement, crawlspace, shed or any other enclosed space.",
+        "The rule has two numbers. Operate the generator outside only, at least 20 feet away from the house, with the exhaust directed away from the home and other buildings, and do not count on opening doors or windows to make a closer placement safe; CPSC says that will not prevent lethal CO buildup. Carbon monoxide is colorless and odorless and can incapacitate in minutes, which is why the agency recommends generators with an automatic shutoff that trips when CO levels rise.",
+        "The quieter CO risk during storms sits on the house itself. CPSC's winter releases repeat a step most households skip: clear snow away from the outside vents for fuel-burning appliances such as furnaces, so exhaust has somewhere to go and dangerous carbon monoxide does not build up inside. Blocked vents after a heavy snowfall can poison a house that never lost power at all.",
+        "The rest of the outage playbook follows the same logic. Keep portable heaters at least 3 feet from beds, curtains, papers, sofas and anything that can catch fire; never burn charcoal indoors; and check on neighbors during extended outages, especially older residents. If someone shows headache, dizziness, nausea or confusion during an outage, get everyone into fresh air and call 911."
+      ]
     }
   ],
-  "updated": "2026-12-23T01:05:00Z"
+  "updated": "2026-12-23T01:08:39Z"
 }
