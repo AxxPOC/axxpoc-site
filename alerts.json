@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:05:00-07:00",
+  "updated": "2026-12-24T04:23:06Z",
   "alerts": [
     {
       "title": "Red Flag Warning",
@@ -50,6 +50,16 @@
       "source_name": "Colorado Springs Fire Department",
       "source_url": "https://www.kktv.com/news/local-news/csfd-responds-to-fire-in-shipping-crates-and-yard-on-west-dale-street",
       "ends": "2026-12-22T21:00:00-07:00"
+    },
+    {
+      "title": "Crash closes southbound Powers Boulevard at Barnes Road",
+      "time": "Wednesday, Dec 23 · reported about 6:21 PM MST",
+      "area": "Powers Boulevard at Barnes Road, Colorado Springs",
+      "detail": "Two-vehicle crash at Powers and Barnes. At least one person was transported to the hospital, reported seriously injured per a CSPD spokesperson; police said impairment may have been a contributing factor. Southbound Powers is closed at Barnes Road and drivers are advised to use alternative routes.",
+      "priority": "High",
+      "source_name": "Colorado Springs Police Department (via KKTV / The Gazette)",
+      "source_url": "https://www.kktv.com/news/southbound-powers-boulevard-in-colorado-springs-closed-due-to-traffic-crash",
+      "ends": "2026-12-23T23:59:00-07:00"
     }
   ]
 }
