@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24T04:23:06Z",
+  "updated": "2026-12-24T06:17:10Z",
   "alerts": [
     {
       "title": "Red Flag Warning",
-      "time": "Monday, Dec 21 · 9 AM-6 PM MST",
+      "time": "Monday, Dec 21 \u00b7 9 AM-6 PM MST",
       "area": "Southern El Paso, Fremont, Pueblo, Huerfano and western Las Animas counties",
       "detail": "Wind gusts up to 55 mph with humidity as low as 12%: any fire that starts will spread rapidly. Avoid outdoor burning and any activity that could ignite a fire.",
       "priority": "High",
@@ -23,7 +23,7 @@
     },
     {
       "title": "High Wind Warning (Mountain Areas)",
-      "time": "Monday, Dec 21 · 5 AM-midnight MST",
+      "time": "Monday, Dec 21 \u00b7 5 AM-midnight MST",
       "area": "Teller County, Pikes Peak, Rampart Range and portions of the southern Colorado mountains",
       "detail": "Damaging winds, power outages and dangerous travel conditions possible. Use caution on high-elevation and forest roads.",
       "priority": "High",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Fire Weather Watch",
-      "time": "Monday, Dec 21 · morning through afternoon",
+      "time": "Monday, Dec 21 \u00b7 morning through afternoon",
       "area": "Portions of Douglas and Elbert counties",
       "detail": "Low humidity combined with strong winds could allow fires to develop and spread rapidly. Avoid anything that could start a fire.",
       "priority": "Elevated",
@@ -43,7 +43,7 @@
     },
     {
       "title": "Structure fire on West Dale Street",
-      "time": "Monday, Dec 21 · reported about 2:30 PM MST",
+      "time": "Monday, Dec 21 \u00b7 reported about 2:30 PM MST",
       "area": "300 block of W. Dale Street, Colorado Springs",
       "detail": "CSFD is on scene at a structure fire in two shipping containers on the property; the fire spread to a car in the yard but did not reach the home. Smoke was visible across the city and may be visible from the highway. No injuries reported yet.",
       "priority": "High",
@@ -53,13 +53,13 @@
     },
     {
       "title": "Crash closes southbound Powers Boulevard at Barnes Road",
-      "time": "Wednesday, Dec 23 · reported about 6:21 PM MST",
+      "time": "Wednesday, Dec 23 \u00b7 reported about 6:21 PM MST",
       "area": "Powers Boulevard at Barnes Road, Colorado Springs",
       "detail": "Two-vehicle crash at Powers and Barnes. At least one person was transported to the hospital, reported seriously injured per a CSPD spokesperson; police said impairment may have been a contributing factor. Southbound Powers is closed at Barnes Road and drivers are advised to use alternative routes.",
       "priority": "High",
       "source_name": "Colorado Springs Police Department (via KKTV / The Gazette)",
       "source_url": "https://www.kktv.com/news/southbound-powers-boulevard-in-colorado-springs-closed-due-to-traffic-crash",
-      "ends": "2026-12-23T23:59:00-07:00"
+      "ends": "2026-12-24T02:30:00-07:00"
     }
   ]
 }
