@@ -5292,7 +5292,41 @@
       ],
       "pub": "2026-12-24T04:23:06Z",
       "upd": "2026-12-24T04:23:06Z"
+    },
+    {
+      "slug": "school-winter-break-return-dates",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The two-week countdown nobody wants to start: when D-11, D-49 and D-20 students go back",
+      "dek": "Winter break runs through Jan. 1 for most districts, but the return dates are not the same day everywhere. D-49 is back Tuesday, Jan. 5. D-11 is back Wednesday, Jan. 6.",
+      "writer": "Owen Brooks",
+      "date": "December 23, 2026",
+      "read": 3,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "schools",
+        "district 11",
+        "district 49",
+        "district 20",
+        "winter break",
+        "colorado springs"
+      ],
+      "pub": "2026-12-24T05:40:00Z",
+      "upd": "2026-12-24T05:40:00Z",
+      "body": [
+        "There are nine more days of winter break on the district calendars, but not every student gets the same ninth day. Falcon District 49's at-a-glance calendar lists winter break from Dec. 21 through Jan. 1, a work day with no students on Monday, Jan. 4, and students back in class Tuesday, Jan. 5.",
+        "Colorado Springs District 11's published 2026-27 calendar runs one day longer on the back end. Winter break there covers Dec. 21-31 with district offices closed for Christmas on Dec. 24-25 and for New Year's on Dec. 31 and Jan. 1. Monday, Jan. 4 is a teacher work day and Tuesday, Jan. 5 is a professional learning day, which puts students back in classrooms Wednesday, Jan. 6.",
+        "Academy District 20's annual calendar sets its own return date, and the district's published calendar is the place to check it, at asd20.org. The same advice holds for Harrison D-2, Cheyenne Mountain D-12 and Widefield D-3, whose break dates follow their own board-approved calendars.",
+        "The practical upshot for households with students in more than one district, which is most of the region on the district borders: a childcare plan built around one return date may not cover the second kid. The two-day spread matters most Monday and Tuesday of that week, when one district is back at work and the other is still on break.",
+        "One date that applies nearly everywhere: school buildings themselves stay dark through the holiday weekend, and any activities scheduled before the return date are separately listed on each school's own calendar. If a backpack calendar says one thing and the district's website says another, the district's site is the authority."
+      ]
     }
   ],
-  "updated": "2026-12-24T04:23:06Z"
+  "updated": "2026-12-24T05:40:00Z"
 }
