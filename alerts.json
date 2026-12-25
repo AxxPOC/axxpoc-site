@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:17:10Z",
+  "updated": "2026-12-25T22:53:35Z",
   "alerts": [
     {
       "title": "Red Flag Warning",
@@ -60,6 +60,16 @@
       "source_name": "Colorado Springs Police Department (via KKTV / The Gazette)",
       "source_url": "https://www.kktv.com/news/southbound-powers-boulevard-in-colorado-springs-closed-due-to-traffic-crash",
       "ends": "2026-12-24T06:30:00-07:00"
+    },
+    {
+      "title": "Crash closes Oro Blanco Drive at Picturesque Circle",
+      "time": "Friday, Dec 25 · reported about 3:48 PM MST",
+      "area": "Oro Blanco Drive at Picturesque Circle, Colorado Springs",
+      "detail": "CSPD reports a crash has closed Oro Blanco Drive at Picturesque Circle in both directions. Drivers are asked to use alternate routes. Injuries and vehicles involved not yet reported.",
+      "priority": "Elevated",
+      "source_name": "Colorado Springs Police Department (via KRDO)",
+      "source_url": "https://krdo.com/news/2026/12/25/oro-blanco-drive-closed-at-picturesque-circle-after-crash/",
+      "ends": "2026-12-26T02:00:00-07:00"
     }
   ]
 }
