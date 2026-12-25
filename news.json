@@ -99,41 +99,6 @@
  },
  "articles": [
   {
-   "slug": "first-day-hikes-2027-state-parks",
-   "category": "events",
-   "counties": [
-    "El Paso"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "Start 2027 on a trail: Colorado's state parks run First Day Hikes on New Year's morning",
-   "dek": "Colorado Parks and Wildlife lists nearly 30 guided First Day Hikes at two dozen state parks on Friday, Jan. 1. Mueller State Park is back on the calendar, with a chili fundraiser waiting at the trailhead.",
-   "writer": "Naomi Kim",
-   "date": "December 25, 2026",
-   "read": 2,
-   "image": "/assets/news/news-mountain.jpg",
-   "tags": [
-    "first day hikes",
-    "new years day",
-    "colorado parks and wildlife",
-    "mueller state park",
-    "cheyenne mountain state park",
-    "hiking",
-    "winter"
-   ],
-   "pub": "2026-12-25T19:55:00Z",
-   "upd": "2026-12-25T19:55:00Z",
-   "body": [
-    "Colorado Parks and Wildlife's statewide First Day Hikes are back for 2027, with guided walks at state parks across Colorado on Friday, Jan. 1. The agency's events calendar listed 29 hikes at 26 parks as of Christmas Day, and parks keep adding outings through the end of December, so the list is worth a second look before New Year's Eve.",
-    "First Day Hikes are a signature program of America's State Parks, a nationwide New Year's Day tradition that each state's parks agency runs its own way. In Colorado, not every park hosts a guided group walk. Some offer self-guided treks or scavenger hunts instead, and depending on snow, a First Day outing may turn into a snowshoe trek. Registration is not required for all of them either: some guided hikes need advance sign-up, and each listing spells out what applies.",
-    "The nearest 2027 listing to Colorado Springs is Mueller State Park, 21045 CO-67 in Divide. Mueller's calendar entry, 'Mueller First Day Hikes & Chili Fundraiser,' promises to spend the first day of 2027 outdoors for a good cause, with hikes listed at 9 a.m. followed by the chili fundraiser that gives the event its name. The park sits at the west end of U.S. 24's Divide climb, and questions go to the park at (719) 687-2366. Castlewood Canyon State Park, in Douglas County, also lists First Day Hikes at 8 a.m.",
-    "Colorado Springs' own state park, Cheyenne Mountain State Park at 410 JL Ranch Heights, has made this a New Year's tradition before: on Jan. 1, 2026, the park ran 1-, 3- and 5-mile group hikes from the Limekiln Trailhead, with fast- and slow-paced options, no registration required, and hot chocolate and cookies at the visitor center afterward. Dogs are not permitted on that outing. As of Christmas Day, the 2027 version was not yet posted on Colorado Parks and Wildlife's statewide events calendar, so hikers should check the park's own calendar at cpwconnect.state.co.us or call the park at (719) 576-2016 before counting on it.",
-    "One thing no park waived: a valid parks pass is required for entry, even for a free hike. The hikes themselves cost nothing, and regulars pack layers, waterproof footwear and a thermos; mountain parks start the year well below the plains. Park hours and road conditions are worth a check at COtrip.org on New Year's morning, when holiday traffic meets whatever the weather left behind."
-   ]
-  },
-  {
    "slug": "i25-northbound-closed-milepost-81-pueblo",
    "category": "traffic",
    "counties": [
@@ -7455,7 +7420,7 @@
    "title": "Pickleball in winter: the indoor courts running all season in the Springs",
    "dek": "Six dedicated facilities, two free outdoor sets and the drop-in etiquette that gets a single player into games.",
    "writer": "Owen Brooks",
-   "date": "2026-12-25T19:05:00Z",
+   "date": "December 25, 2026",
    "read": 4,
    "image": "/assets/news/news-redflag.jpg",
    "tags": [
@@ -7513,7 +7478,7 @@
    "title": "Two chess nights for every kind of player: the Acacia ballroom and the brewery board",
    "dek": "The 1947 club plays rated Tuesdays downtown; the Balanced Rook pours pints beside Thursday games at Wackadoo.",
    "writer": "Sarah Jenkins",
-   "date": "2026-12-25T20:05:00Z",
+   "date": "December 25, 2026",
    "read": 4,
    "image": "/assets/news/news-commute.jpg",
    "tags": [
@@ -7557,7 +7522,42 @@
     "The city's own sustainability program acknowledges the arrangement. Its WastelessCOS waste diversion plan describes a fragmented, open-market hauler system and, for now, changes nothing about who collects what. One change is coming from the state level: Colorado's producer responsibility program, being phased in starting in 2026, shifts the net cost of hauling and processing residential recycling to packaging producers rather than residents.",
     "Questions the city's sustainability pages don't answer can go to the office behind WastelessCOS at COS-Sustainability.SMB@ColoradoSprings.gov, though pickup-day and holiday-schedule questions still belong with the hauler itself. If Christmas pushed your recycling into the new year, the week between the holidays is the week to double-check with your company."
    ]
+  },
+  {
+   "slug": "first-day-hikes-2027-state-parks",
+   "category": "events",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Start 2027 on a trail: Colorado's state parks run First Day Hikes on New Year's morning",
+   "dek": "Colorado Parks and Wildlife lists nearly 30 guided First Day Hikes at two dozen state parks on Friday, Jan. 1. Mueller State Park is back on the calendar, with a chili fundraiser waiting at the trailhead.",
+   "writer": "Naomi Kim",
+   "date": "December 25, 2026",
+   "read": 2,
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "first day hikes",
+    "new years day",
+    "colorado parks and wildlife",
+    "mueller state park",
+    "cheyenne mountain state park",
+    "hiking",
+    "winter"
+   ],
+   "pub": "2026-12-25T19:55:00Z",
+   "upd": "2026-12-25T19:55:00Z",
+   "body": [
+    "Colorado Parks and Wildlife's statewide First Day Hikes are back for 2027, with guided walks at state parks across Colorado on Friday, Jan. 1. The agency's events calendar listed 29 hikes at 26 parks as of Christmas Day, and parks keep adding outings through the end of December, so the list is worth a second look before New Year's Eve.",
+    "First Day Hikes are a signature program of America's State Parks, a nationwide New Year's Day tradition that each state's parks agency runs its own way. In Colorado, not every park hosts a guided group walk. Some offer self-guided treks or scavenger hunts instead, and depending on snow, a First Day outing may turn into a snowshoe trek. Registration is not required for all of them either: some guided hikes need advance sign-up, and each listing spells out what applies.",
+    "The nearest 2027 listing to Colorado Springs is Mueller State Park, 21045 CO-67 in Divide. Mueller's calendar entry, 'Mueller First Day Hikes & Chili Fundraiser,' promises to spend the first day of 2027 outdoors for a good cause, with hikes listed at 9 a.m. followed by the chili fundraiser that gives the event its name. The park sits at the west end of U.S. 24's Divide climb, and questions go to the park at (719) 687-2366. Castlewood Canyon State Park, in Douglas County, also lists First Day Hikes at 8 a.m.",
+    "Colorado Springs' own state park, Cheyenne Mountain State Park at 410 JL Ranch Heights, has made this a New Year's tradition before: on Jan. 1, 2026, the park ran 1-, 3- and 5-mile group hikes from the Limekiln Trailhead, with fast- and slow-paced options, no registration required, and hot chocolate and cookies at the visitor center afterward. Dogs are not permitted on that outing. As of Christmas Day, the 2027 version was not yet posted on Colorado Parks and Wildlife's statewide events calendar, so hikers should check the park's own calendar at cpwconnect.state.co.us or call the park at (719) 576-2016 before counting on it.",
+    "One thing no park waived: a valid parks pass is required for entry, even for a free hike. The hikes themselves cost nothing, and regulars pack layers, waterproof footwear and a thermos; mountain parks start the year well below the plains. Park hours and road conditions are worth a check at COtrip.org on New Year's morning, when holiday traffic meets whatever the weather left behind."
+   ]
   }
  ],
- "updated": "2026-12-25T19:55:00Z"
+ "updated": "2026-12-25T19:58:00Z"
 }
