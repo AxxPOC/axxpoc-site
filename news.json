@@ -99,6 +99,42 @@
  },
  "articles": [
   {
+   "slug": "vegetation-fire-prairie-fire-point-fountain",
+   "category": "public-safety",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Vegetation fire burning near Prairie Fire Point in Fountain",
+   "dek": "Fire crews are on scene of an estimated 3 to 5 acre vegetation fire off the 20700 block of Prairie Fire Point in Fountain, per the first arriving unit.",
+   "writer": "Marcus Reyes",
+   "date": "December 26, 2026",
+   "read": 3,
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "vegetation fire",
+    "fountain",
+    "fountain valley",
+    "el paso county",
+    "prairie fire point",
+    "fire crews",
+    "breaking"
+   ],
+   "pub": "2026-12-26T19:46:00Z",
+   "upd": "2026-12-26T19:46:00Z",
+   "body": [
+    "Fire crews are on scene of a vegetation fire in the Fountain Valley area of Fountain, per the first arriving unit. The incident came in off the 20700 block of Prairie Fire Point shortly after 12:39 p.m. Saturday.",
+    "The first arriving unit estimated the fire at 3 to 5 acres, and the incident is marked active as crews work it at this hour.",
+    "No evacuation orders or warnings have been issued for this fire as of early Saturday afternoon. Residents in the area should stay clear of the fire and keep roads open for fire apparatus.",
+    "AxxPOC is monitoring the incident and will update this article as officials release more information, including containment, any structure threats and evacuation guidance.",
+    "Incident details come from the Watch Duty incident report and the first arriving unit's initial sizeup. In any emergency, dial 911 immediately."
+   ],
+   "updates": []
+  },
+  {
    "slug": "fema-aid-expanded-southwest-colorado-flooding",
    "category": "community",
    "counties": [
@@ -10215,5 +10251,5 @@
    "upd": "2026-12-26T19:05:36Z"
   }
  ],
- "updated": "2026-12-26T19:34:01Z"
+ "updated": "2026-12-26T19:46:00Z"
 }

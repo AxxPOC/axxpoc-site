@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:15:00Z",
+ "updated": "2026-12-26T19:46:00Z",
  "alerts": [
   {
    "title": "Red Flag Warning",
@@ -80,6 +80,16 @@
    "source_name": "El Paso County Sheriff's Office (via KRDO, FOX21)",
    "source_url": "https://www.fox21news.com/news/evacuation-orders-lifted-after-overnight-fire-epso/",
    "ends": "2026-12-26T00:55:00-07:00"
+  },
+  {
+   "title": "Vegetation fire near Prairie Fire Point in Fountain",
+   "time": "Active now · reported 12:39 PM Sat",
+   "area": "20700 block of Prairie Fire Point, Fountain Valley, Fountain (El Paso County)",
+   "detail": "Fire crews are on scene of an estimated 3-5 acre vegetation fire per the first arriving unit. Stay clear of the area, keep roads open for fire apparatus, and dial 911 in any emergency. AxxPOC is monitoring for evacuation guidance and will update as crews work the fire.",
+   "priority": "High",
+   "source_name": "Watch Duty incident report",
+   "source_url": "https://www.watchduty.org/",
+   "ends": "2026-12-26T20:00:00-07:00"
   }
  ]
 }
