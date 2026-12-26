@@ -124,15 +124,20 @@
     "breaking"
    ],
    "pub": "2026-12-26T19:46:00Z",
-   "upd": "2026-12-26T19:46:00Z",
+   "upd": "2026-12-26T19:55:00Z",
    "body": [
     "Fire crews are on scene of a vegetation fire in the Fountain Valley area of Fountain, per the first arriving unit. The incident came in off the 20700 block of Prairie Fire Point shortly after 12:39 p.m. Saturday.",
     "The first arriving unit estimated the fire at 3 to 5 acres, and the incident is marked active as crews work it at this hour.",
-    "No evacuation orders or warnings have been issued for this fire as of early Saturday afternoon. Residents in the area should stay clear of the fire and keep roads open for fire apparatus.",
+    "An evacuation notice has been requested for homes in the surrounding area of the fire, per Incident Command. Crews are getting a good knock on the fire and a grader is also on scene.",
     "AxxPOC is monitoring the incident and will update this article as officials release more information, including containment, any structure threats and evacuation guidance.",
     "Incident details come from the Watch Duty incident report and the first arriving unit's initial sizeup. In any emergency, dial 911 immediately."
    ],
-   "updates": []
+   "updates": [
+    {
+     "ts": "12:51 p.m. Dec 26",
+     "text": "An evacuation notice has been requested for homes in the surrounding area, per Incident Command. Crews are getting a good knock on the fire, and a grader is on scene."
+    }
+   ]
   },
   {
    "slug": "fema-aid-expanded-southwest-colorado-flooding",
@@ -10251,5 +10256,5 @@
    "upd": "2026-12-26T19:05:36Z"
   }
  ],
- "updated": "2026-12-26T19:46:00Z"
+ "updated": "2026-12-26T19:55:00Z"
 }
