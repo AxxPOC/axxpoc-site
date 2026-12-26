@@ -8133,7 +8133,40 @@
         "By mail, return the renewal notice that arrives at the start of your expiration month with payment to El Paso County Motor Vehicle, PO Box 2007, Colorado Springs, CO 80907. Checks go to the El Paso County Clerk with the plate number noted, and the notice needs to land before the last day of the grace period, which runs one month after the expiration month.",
         "In person, the main Motor Vehicle counter sits in the Citizens Service Center at 1675 W. Garden of the Gods Road. Driver licenses are a different office than registration: the state driver license office is also at that address, and El Paso County has expanded its license services beyond renewals. Details for each route are at clerkandrecorder.elpasoco.com."
       ]
+    },
+    {
+      "slug": "tax-season-2027-no-start-date-yet",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Tax season 2027 has no start date yet: the IRS has sent two reminders but no opening day, so ignore the date charts",
+      "dek": "As of late December the IRS has not announced when it will begin accepting 2026 returns. Two Get Ready reminders are out, the deadline and W-2 dates are fixed, and refund timing rules are worth knowing before the viral January calendars start circulating.",
+      "writer": "Sarah Jenkins",
+      "date": "December 25, 2026",
+      "read": 4,
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "taxes",
+        "irs",
+        "filing season",
+        "refunds",
+        "new year"
+      ],
+      "pub": "2026-12-26T05:02:00Z",
+      "upd": "2026-12-26T05:02:00Z",
+      "body": [
+        "The date charts are already circulating, and the IRS hasn't actually picked a day. As of late December 2026 the agency has not announced when it will begin accepting 2026 individual tax returns. It has instead sent two Get Ready reminders for the 2027 filing season, IR-2026-140 on November 16 and IR-2026-149 on December 7, urging taxpayers to prepare now to file 2026 federal income tax returns. Until the IRS names an opening day in its newsroom, any exact date seen online is a forecast.",
+        "History offers a pattern rather than a promise. The 2026 season opened Monday, January 26, 2026, and the last four seasons all opened on a Monday between January 23 and January 29, with the announcement typically landing in early January; last season the date came January 8. The only Monday in that 2027 window is January 25, which is worth noting and worth treating as a guess. The IRS Free File page currently tells visitors to check back in January 2027.",
+        "Two dates are already fixed regardless. Employers must furnish W-2s by Monday, February 1, 2027, because January 31 falls on a Sunday, and the filing deadline for 2026 returns is Thursday, April 15, 2027, which is also the deadline to pay any tax owed. Form 4868 extends the time to file to October 15, 2027, but not the time to pay.",
+        "Refund timing follows rules the IRS states plainly. Most refunds are issued in less than 21 days, with e-filed returns tracked at about three weeks from the e-file date and paper returns taking six or more weeks from receipt. The Where's My Refund tool updates 24 hours after e-filing, or taxpayers can call (800) 829-1954. Returns claiming the Earned Income Tax Credit or Additional Child Tax Credit cannot have any refund issued before February 15, and the IRS publishes no day-by-day refund calendar, advising filers not to plan purchases or bills around a specific deposit date.",
+        "The IRS's own advice for the weeks ahead: review the tax law changes that affect 2026 returns, the first full year under the Working Families Tax Cuts Act with new provisions touching tips, overtime, passenger vehicle loan interest and an enhanced deduction for seniors; gather W-2s and 1099s and deduction records; confirm direct deposit information, since the IRS generally stopped issuing paper refund checks after September 30, 2025; and check withholding before the year closes. Free File, IRS Free File Fillable Forms and the IRS app round out the options, with Free File reopening in January."
+      ]
     }
   ],
-  "updated": "2026-12-26T04:25:00Z"
+  "updated": "2026-12-26T05:02:00Z"
 }
