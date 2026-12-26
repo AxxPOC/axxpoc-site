@@ -99,6 +99,38 @@
  },
  "articles": [
   {
+   "slug": "chavez-timberview-officer-assault",
+   "category": "crime",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Colorado Springs parent arrested after striking an officer during a child abuse investigation on Timberview Point",
+   "dek": "Police say Kelli Chavez, 38, was detained Friday night in the 4300 block of Timberview Point and struck an officer; the officer was injured but finished the shift.",
+   "writer": "Sarah Jenkins",
+   "date": "December 26, 2026",
+   "read": 3,
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "colorado springs police",
+    "child abuse investigation",
+    "arrest",
+    "officer assault",
+    "timberview point"
+   ],
+   "pub": "2026-12-26T18:52:52Z",
+   "upd": "2026-12-26T18:52:52Z",
+   "body": [
+    "A 38-year-old parent was arrested Friday night after police say she struck an officer during a child abuse investigation in the 4300 block of Timberview Point in Colorado Springs.",
+    "Officers responded to the home at approximately 9:25 p.m. Friday to investigate the report, according to the Colorado Springs Police Department. When police arrived, a minor child left the home and spoke with an officer, while another officer contacted the parent, identified as Kelli Chavez.",
+    "Police said Chavez refused to speak further with officers and went back inside her house. A few seconds later, she walked back outside and demanded her child. Officers told Chavez she was detained, and police said she immediately turned and struck an officer.",
+    "Officers restrained Chavez and placed her under arrest, according to the police account. The officer sustained a bodily injury but was able to complete their shift. The department had not released charges from the case as of Saturday morning; the KRDO report on the arrest ran at about 10 a.m. Saturday."
+   ]
+  },
+  {
    "slug": "tangerine-boulder-closing-january-3",
    "category": "community",
    "counties": [
@@ -10114,5 +10146,5 @@
    "upd": "2026-12-26T18:07:12Z"
   }
  ],
- "updated": "2026-12-26T18:37:15Z"
+ "updated": "2026-12-26T18:52:52Z"
 }
