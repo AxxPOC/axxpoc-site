@@ -109,7 +109,7 @@
     "frontier"
    ],
    "title": "Fire crews dispatched to outside fire reported on Highway 24 near Peyton",
-   "dek": "El Paso County fire officials notified AxxPOC of an outside fire on Highway 24 near Peyton just after 11 p.m. Christmas night. Emergency vehicles have arrived on scene, and evacuations have been requested south of Kevin's View.",
+   "dek": "El Paso County fire officials notified AxxPOC of an outside fire near Highway 24 just after 11 p.m. Christmas night. A Level 3 'Go' evacuation order is now in effect for homes south of Kevin's View.",
    "writer": "Rosa Delgado",
    "date": "December 25, 2026",
    "read": 3,
@@ -124,14 +124,15 @@
     "confirmed",
     "officials confirmation",
     "evacuations",
-    "wildland fire"
+    "wildland fire",
+    "evacuation order"
    ],
    "pub": "2026-12-26T06:23:00Z",
-   "upd": "2026-12-26T06:41:00Z",
+   "upd": "2026-12-26T06:54:00Z",
    "body": [
     "Fire crews from the Black Forest response area were sent to Highway 24 near Peyton late Friday night after an outside fire was reported along the highway, according to El Paso County fire officials. The call went out around 11:12 p.m. Christmas night.",
     "El Paso County fire officials notified AxxPOC of the fire late Friday night. The incident was logged as a fire on US-24 in the Peyton area, 80831.",
-    "Incident Command requested evacuations about 11:35 p.m. for the area south of Kevin's View to Highway 94, between Peyton Highway and Centennial Mesa. Resources from multiple agencies are responding to what is being tracked as a wildland fire, and additional resources have been requested.",
+    "Evacuations escalated from a request about 11:35 p.m. to a Level 3 “Go” evacuation order about 11:49 p.m. Everyone in the area south of Kevin's View, west of S. Peyton Highway, north of Highway 94 and east of Centennial Mesa View is ordered to evacuate immediately due to the fire near the 3200 block of Pennys Peak View. Resources from multiple agencies are responding to what is being tracked as a wildland fire, and additional resources have been requested.",
     "No details on the size of the fire, what was burning or whether anyone was hurt have been released yet. Emergency vehicles have arrived on scene, confirmed by AxxPOC late Friday night.",
     "AxxPOC was notified of the fire by El Paso County fire officials and has confirmed emergency vehicles on scene. This article will be updated as officials release additional information."
    ]
@@ -8304,5 +8305,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T06:41:00Z"
+ "updated": "2026-12-26T06:54:00Z"
 }
