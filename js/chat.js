@@ -5,6 +5,7 @@
   var CID='axxchat_cid',NAME='axxchat_name',SEEN='axxchat_seen',pollT=null,slowT=null,unread=0;
   function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null}}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function linkify(s){return s.replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>')}
   var btn=document.createElement('button');btn.id='axxchat-btn';btn.type='button';btn.setAttribute('aria-label','Chat with dispatch');
   btn.innerHTML='<span>Chat</span><em id="axxchat-badge" hidden></em>';
   var panel=document.createElement('div');panel.id='axxchat-panel';panel.setAttribute('role','dialog');panel.setAttribute('aria-label','AxxPOC dispatch chat');
@@ -18,7 +19,7 @@
   function add(m){
     if(!m||!m.text)return;
     var d=document.createElement('div');d.className='axxchat-msg '+(m.from==='visitor'?'me':'them');
-    d.innerHTML=(m.from!=='visitor'&&m.name?'<em>'+esc(m.name)+'</em> ':'')+esc(m.text);
+    d.innerHTML=(m.from!=='visitor'&&m.name?'<em>'+esc(m.name)+'</em> ':'')+linkify(esc(m.text));
     msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;
     if(m.from!=='visitor'&&/988/.test(m.text))crisis();
   }
