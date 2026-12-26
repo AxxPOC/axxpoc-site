@@ -9276,7 +9276,71 @@
    ],
    "pub": "2026-12-26T11:48:50Z",
    "upd": "2026-12-26T11:48:50Z"
+  },
+  {
+   "slug": "i70-copper-mountain-closure",
+   "category": "traffic",
+   "counties": [
+    "Summit"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "I-70 eastbound closed near Copper Mountain on holiday travel day",
+   "dek": "Transportation officials shut the lanes between Officers Gulch and Frisco on Thursday over safety concerns.",
+   "writer": "Owen Brooks",
+   "date": "December 24, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "traffic",
+    "i-70",
+    "summit county",
+    "copper mountain",
+    "cdot"
+   ],
+   "body": [
+    "Eastbound lanes of Interstate 70 were closed Thursday morning between Officers Gulch and Frisco in Summit County because of safety concerns, transportation officials said, snarling one of the state's busiest holiday travel corridors.",
+    "The closure ran from exit 198 at Officers Gulch to exit 201 near Frisco, close to Copper Mountain, according to The Denver Post. Traffic backed up behind the closure as officials warned drivers to expect delays during the busy holiday travel period.",
+    "The stretch through the Tenmile Canyon between Copper Mountain and Frisco is a familiar choke point for mountain travel, and closures there quickly ripple through both ski-bound and eastbound Front Range traffic.",
+    "Drivers heading into the high country over the holiday weekend were urged to check COtrip.org for current road conditions and closures before setting out."
+   ],
+   "pub": "2026-12-26T12:07:27Z",
+   "upd": "2026-12-26T12:07:27Z"
+  },
+  {
+   "slug": "pueblo-mlk-bypass-pedestrian-alcon",
+   "category": "traffic",
+   "counties": [
+    "Pueblo"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "73-year-old man dies after being struck by vehicle in Pueblo",
+   "dek": "Jacob A. Alcon was hit in a crosswalk on the MLK Jr. Bypass on Dec. 20 and died three days later.",
+   "writer": "Sarah Jenkins",
+   "date": "December 24, 2026",
+   "read": "4 min",
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "traffic",
+    "pueblo",
+    "pedestrian",
+    "crash"
+   ],
+   "body": [
+    "A 73-year-old Pueblo man has died from injuries he suffered when a car struck him in a crosswalk on Sunday, Dec. 20, police said.",
+    "The Pueblo Police Department said officers responded shortly before 6:45 p.m. on Dec. 20 to the intersection of Dr. Martin Luther King Jr. Bypass and Troy Avenue on a report of a crash involving a pedestrian.",
+    "The initial investigation showed a car was heading eastbound on the bypass through the intersection with a green light when it hit the pedestrian, who was crossing in a marked crosswalk without the pedestrian crossing signal, according to PPD.",
+    "The Pueblo County Coroner's Office identified the man as Jacob A. Alcon. He was taken to a hospital with life-threatening injuries and died Wednesday, Dec. 23, shortly after 10 a.m. His family has been notified.",
+    "Police said the driver stopped immediately, that witness statements aligned with the driver's account of the traffic signal, and that speed and alcohol do not appear to be factors in the crash. The investigation remains ongoing. PPD said this was the city's 17th fatal crash of 2026."
+   ],
+   "pub": "2026-12-26T12:07:27Z",
+   "upd": "2026-12-26T12:07:27Z"
   }
  ],
- "updated": "2026-12-26T11:48:50Z"
+ "updated": "2026-12-26T12:07:27Z"
 }
