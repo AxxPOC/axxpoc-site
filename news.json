@@ -109,7 +109,7 @@
     "frontier"
    ],
    "title": "Fire crews dispatched to outside fire reported on Highway 24 near Peyton",
-   "dek": "El Paso County fire officials notified AxxPOC of an outside fire near Highway 24 just after 11 p.m. Christmas night. A Level 3 'Go' evacuation order is now in effect for homes south of Kevin's View.",
+   "dek": "El Paso County fire officials notified AxxPOC of an outside fire near Highway 24 just after 11 p.m. Christmas night. The Level 3 'Go' evacuation order issued overnight has been lifted, and crews are now mopping up hotspots.",
    "writer": "Rosa Delgado",
    "date": "December 25, 2026",
    "read": 3,
@@ -127,19 +127,24 @@
     "evacuation order"
    ],
    "pub": "2026-12-26T06:23:00Z",
-   "upd": "2026-12-26T07:32:00Z",
+   "upd": "2026-12-26T07:55:00Z",
    "body": [
     "Crews responded to Highway 24 near Peyton late Friday night after an outside fire was reported along the highway, according to El Paso County fire officials. The call went out around 11:12 p.m. Christmas night.",
     "El Paso County fire officials notified AxxPOC of the fire late Friday night. The incident was logged as a fire on US-24 in the Peyton area, 80831.",
     "Evacuations escalated from a request about 11:35 p.m. to a Level 3 “Go” evacuation order about 11:49 p.m. Everyone in the area south of Kevin's View, west of S. Peyton Highway, north of Highway 94 and east of Centennial Mesa View is ordered to evacuate immediately due to the fire near the 3200 block of Pennys Peak View. Resources from multiple agencies are responding to what is being tracked as a wildland fire, and additional resources have been requested.",
     "The Level 3 evacuation zone (shown in red) covers homes south of Kevin's View, west of S. Peyton Highway, north of Highway 94 and east of Centennial Mesa View. Map: Watch Duty.",
     "No details on the size of the fire, what was burning or whether anyone was hurt have been released yet. Emergency vehicles have arrived on scene, confirmed by AxxPOC late Friday night. The El Paso County Sheriff's Office was on scene.",
+    "Crews have moved into the mop-up phase. Emergency vehicles are expected to remain on scene for a while as crews put out hotspots and make sure nothing rekindles, AxxPOC confirmed from the scene shortly after 12:50 a.m. The Level 3 evacuation order issued about 11:49 p.m. has been lifted, per a Peak Alerts notification received by AxxPOC.",
     "AxxPOC was notified of the fire by El Paso County fire officials and has confirmed emergency vehicles on scene. This article will be updated as officials release additional information."
    ],
    "updates": [
     {
      "ts": "12:24 a.m. Dec 26",
      "text": "Incident Command reports the fire is now 75% contained."
+    },
+    {
+     "ts": "about 12:55 a.m. Dec 26",
+     "text": "The evacuation order has been lifted, per a Peak Alerts notification received by AxxPOC. Crews are in the mop-up phase, working hotspots; expect emergency vehicles on scene for a while as they make sure nothing rekindles."
     }
    ]
   },
