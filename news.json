@@ -99,6 +99,42 @@
  },
  "articles": [
   {
+   "slug": "pueblo-smelter-underground-fire-dec28-investigation",
+   "category": "public-safety",
+   "counties": [
+    "Pueblo"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Subsurface investigation begins Monday on underground fire at former Pueblo smelter site",
+   "dek": "No open flame and no homes or businesses threatened, the City of Pueblo says, but crews start a subsurface investigation Monday to map the fire smoldering below the former Colorado Smelter area.",
+   "writer": "Sarah Jenkins",
+   "date": "December 26, 2026",
+   "read": 4,
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "Pueblo",
+    "underground fire",
+    "Colorado Smelter",
+    "Superfund",
+    "EPA",
+    "Pueblo Fire Department",
+    "public safety"
+   ],
+   "body": [
+    "An underground fire has been smoldering on private property in the former Colorado Smelter area east of Interstate 25 and north of Mesa Avenue for more than a week and a half, and the City of Pueblo says its Fire and Public Works Departments are still working it. The fire keeps burning slowly below ground with no open flame at the surface. No homes or businesses are threatened, and the affected property is not open to the public.",
+    "City crews first found smoke rising from small cracks in the ground Dec. 15. The Pueblo Fire Department applied water and a biodegradable wildland firefighting foam until the smoke stopped, but smoke returned Dec. 17 and again Dec. 18, when crews began working to map the fire. The city estimates the affected area at roughly 10,000 square feet; how deeply it burns has not been determined.",
+    "Air monitoring so far has not identified new public health hazards outside the affected area, according to the fire department's initial readings. The city's environmental consultant began more detailed air sampling Dec. 23, with results expected within the next few days. The city says it will post updates as they come in.",
+    "Starting Monday, Dec. 28, crews with specialized equipment will begin a subsurface investigation to confirm the area and depth of the fire, which will inform the plan to put it out safely. Crews will also remove dead trees and limbs from the immediate area to cut the risk of spread, and residents may see crews, equipment and some smoke or steam at the site. The city cautions that smoldering fires take time to fully extinguish and expects the work to continue for several weeks.",
+    "The response is coordinated with the Pueblo Department of Public Health and Environment, the Colorado Department of Public Health and Environment and the U.S. Environmental Protection Agency, and the Pueblo Fire Department continues to monitor the property for fire-related hazards.",
+    "The city asks nearby residents to stay off the property, because the ground near the fire may be unstable and extremely hot below the surface; keep children and pets away; avoid contact with soil, slag and water in the former smelter area; close windows and doors if smoke or odors show up and limit outdoor activity until they clear; and call 911 if open flames or smoke appear in the affected area. Questions can go to Public Works at 719-553-2267 or pubworks@pueblo.us."
+   ],
+   "pub": "2026-12-26T23:21:59Z",
+   "upd": "2026-12-26T23:21:59Z"
+  },
+  {
    "slug": "cdot-fatality-signs-541-share-road",
    "category": "traffic",
    "counties": [
@@ -10587,5 +10623,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T22:49:48Z"
+ "updated": "2026-12-26T23:21:59Z"
 }
