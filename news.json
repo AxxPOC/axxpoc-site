@@ -99,6 +99,44 @@
  },
  "articles": [
   {
+   "slug": "cdot-csp-holiday-dui-enforcement-jan-4",
+   "category": "safety",
+   "counties": [
+    "El Paso",
+    "Teller",
+    "Elbert",
+    "Douglas",
+    "Pueblo",
+    "Fremont"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Extra DUI patrols and checkpoints run statewide through Jan. 4",
+   "dek": "CDOT, Colorado State Patrol and 17 local agencies are running increased DUI enforcement through the holidays. Impaired-driving deaths are down nearly 33 percent compared with last year, and CDOT and AAA are offering $10 Uber credits to help people get home.",
+   "writer": "Naomi Kim",
+   "date": "December 26, 2026",
+   "read": 4,
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "DUI enforcement",
+    "CDOT",
+    "Colorado State Patrol",
+    "sobriety checkpoints",
+    "holiday travel",
+    "Uber credit",
+    "colorado"
+   ],
+   "body": [
+    "If you are driving anywhere in Colorado between now and early January, plan on sharing the road with more police than usual. The Colorado Department of Transportation is teaming up with Colorado State Patrol and 17 local law enforcement agencies for increased DUI enforcement through Jan. 4, and drivers can expect to see extra patrols and sobriety checkpoints during the holiday stretch.",
+    "The enforcement push comes with some genuinely good news. CDOT says deaths in crashes involving impaired driving are down nearly 33 percent compared with 2025, a trend the state would like to keep rolling through the last holiday weekend of the year. Still, the numbers from last December show why troopers stay out in force: in December 2025, Colorado State Patrol troopers investigated 167 crashes involving an impaired driver and arrested 50 additional people during traffic stops.",
+    "\"Intoxicated drivers happen every day of the week and at all hours,\" Colorado State Patrol Chief Col. Matthew C. Packard said in a holiday safety message. \"December was a busy month for our Troopers last year for some very depressing reasons. No one wants to associate a DUI with the holiday season, so make a responsible choice.\"",
+    "The consequences of a first DUI conviction in Colorado are heavier than many drivers expect. They include a license suspension of nine months, alcohol education or treatment, and an ignition interlock device for up to nine months after a driver is allowed to drive legally again. Interlock users have to pass a breath sample before the vehicle starts and take random rolling retests while driving, and they must take the vehicle to a certified service provider for inspection and calibration at least once every 60 days, on top of paying for installation, leasing and maintenance.",
+    "There is help for getting home. CDOT and AAA plan to offer $10 Uber credits later this month, and the simplest moves still work: pick a designated driver before the party, line up a ride, or stay put if the evening runs long. Hosts can help too, by stocking nonalcoholic drinks, helping guests arrange sober transportation and offering a place to stay when someone should not be behind the wheel."
+   ]
+  },
+  {
    "slug": "project-cope-utility-assistance",
    "category": "community",
    "counties": [
@@ -10370,5 +10408,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T20:33:00Z"
+ "updated": "2026-12-26T20:52:13Z"
 }
