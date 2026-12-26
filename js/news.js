@@ -28,7 +28,7 @@ function card(a){
   function feed(){
     var f=document.getElementById('news-feed'),em=document.getElementById('news-empty'),art=document.getElementById('news-article');
     art.style.display='none';f.style.display='';f.innerHTML='';
-    var list=D.articles.slice().sort(function(x,y){return String(y.pub||'').localeCompare(String(x.pub||''))}).filter(function(a){
+    var list=D.articles.map(function(a,i){return{a:a,i:i}}).sort(function(x,y){var c=String(y.a.pub||'').localeCompare(String(x.a.pub||''));return c!==0?c:(y.i-x.i)}).map(function(e){return e.a}).filter(function(a){
       if(Q.cat!=='all'&&a.category!==Q.cat)return false;
       if(Q.st!=='all'&&(a.station||[]).indexOf(Q.st)<0)return false;
       if(Q.q){var hay=(a.title+' '+a.dek+' '+a.writer+' '+((a.counties||[]).join(' '))+' '+((a.tags||[]).join(' '))+' '+(Array.isArray(a.body)?a.body.join(' '):String(a.body||''))).toLowerCase();
