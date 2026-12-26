@@ -99,6 +99,41 @@
   },
   "articles": [
     {
+      "slug": "cspd-vehicle-ramming-north-academy-burglary",
+      "category": "crime",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Stolen vehicle rams building in early-morning North Academy burglary: CSPD",
+      "dek": "Colorado Springs police say a stolen vehicle was rammed into the side of a North Academy Boulevard business before a suspect crawled in and stole several items, and a second linked business was also burglarized.",
+      "writer": "Naomi Kim",
+      "date": "December 26, 2026",
+      "read": 3,
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "colorado springs",
+        "cspd",
+        "burglary",
+        "north academy boulevard",
+        "stolen vehicle",
+        "crime",
+        "breaking"
+      ],
+      "pub": "2026-12-26T20:22:55Z",
+      "upd": "2026-12-26T20:22:55Z",
+      "body": [
+        "Colorado Springs police are investigating a smash-and-grab burglary early Saturday in which a stolen vehicle was used to ram into the side of a business on North Academy Boulevard before a suspect went inside and stole several items, according to the Colorado Springs Police Department.",
+        "CSPD said officers responded at around 3 a.m. Saturday to a burglary alarm at a business in the 1400 block of North Academy Boulevard, near Palmer Park Boulevard. There, officers found that an unreported stolen vehicle had rammed into the side of the building.",
+        "Police said the suspect entered the business through the hole the vehicle created in the building and stole several items before running from the area on foot.",
+        "Investigators then went to the business the vehicle was registered to in the 4000 block of Palmer Park and found that building had also been burglarized, according to CSPD.",
+        "Investigators are following up on leads, and the suspect has not been located, CSPD said."
+      ]
+    },
+    {
       "slug": "vegetation-fire-prairie-fire-point-fountain",
       "category": "public-safety",
       "counties": [
@@ -10301,5 +10336,5 @@
       ]
     }
   ],
-  "updated": "2026-12-26T19:53:12Z"
+  "updated": "2026-12-26T20:22:55Z"
 }
