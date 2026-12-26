@@ -1,0 +1,236 @@
+{
+  "_note": "Zavo product -> CJ Dropshipping mapping, built Dec 21 2026 from live CJ catalog searches (account CJ6042562). status: exact | candidate (needs image/variant verify) | no-match (not on CJ) | brand (zavo house/brand line).",
+  "mappings": {
+    "christmas-rope-lights1000led-328ft-outdoor-decorative-string-strobe": {
+      "sku": "CJSN3596852",
+      "pid": "2003194096587538432",
+      "cost": 25.23,
+      "stock": 279,
+      "status": "exact",
+      "zavo_price": 59.99
+    },
+    "christmas-decorative-stockings": {
+      "sku": "CJYS2087345",
+      "pid": "2407181018101621800",
+      "cost": 2.07,
+      "stock": 51892,
+      "status": "exact",
+      "zavo_price": 16.99,
+      "alt": "CJYS1849662 $2.35 stock 276110"
+    },
+    "vintage-black-gold-elk-snowflake-christmas-tree-wrapping-paper": {
+      "sku": "CJYD2221064",
+      "pid": null,
+      "cost": 0.51,
+      "stock": 74784,
+      "status": "exact",
+      "zavo_price": 11.99
+    },
+    "vintage-christmas-kraft-wrapping-paper-christmas-gift-wrapping-paper": {
+      "sku": "CJJT1351970",
+      "pid": null,
+      "cost": 0.27,
+      "cost_max": 0.65,
+      "stock": 339116,
+      "status": "exact",
+      "zavo_price": 12.99
+    },
+    "christmas-kraft-paper-vintage-gift-wrapping-paper": {
+      "sku": "CJYD2428400",
+      "pid": null,
+      "cost": 0.2,
+      "cost_max": 3.2,
+      "stock": 77405,
+      "status": "exact",
+      "zavo_price": 10.99
+    },
+    "outdoor-wooden-kids-playhouse-w-picnic-table-benches-for-kids-ages-3-8": {
+      "sku": "CJYZ2792680",
+      "pid": "2034253613510725634",
+      "cost": 316.36,
+      "stock": 16,
+      "status": "exact",
+      "zavo_price": 449.99
+    },
+    "wooden-playhouse-for-kids-outdoor-garden-with-working-door-blue": {
+      "sku": "CJFU2657271",
+      "pid": "2001547719931830274",
+      "cost": 271.92,
+      "stock": 95,
+      "status": "no-match",
+      "zavo_price": 499.99,
+      "note": "closest CJ is CJFU2657271 cedar BROWN variant (Vevor, $271.92 stock 95); zavo item is blue w/ working door - not the same product"
+    },
+    "pink-wooden-toddler-play-kitchen-with-sink-accessories-safe-gift-for-kids-3": {
+      "sku": "CJCF3723354",
+      "pid": null,
+      "cost": 78.94,
+      "stock": 87,
+      "status": "exact",
+      "zavo_price": 149.99,
+      "alt": "CJYZ2737474 $82.63 stock 87 isList 1"
+    },
+    "gray-wooden-toddler-play-kitchen-with-sink-accessories-safe-gift-for-kids-3": {
+      "sku": "CJCF3727440",
+      "pid": null,
+      "cost": 78.94,
+      "stock": 78,
+      "status": "exact",
+      "zavo_price": 149.99,
+      "alt": "CJYZ2737553 $82.63 stock 77 isList 1"
+    },
+    "kids-rocking-horse": {
+      "sku": "CJYZ3673620",
+      "pid": "2120713472302555137",
+      "cost": 132.74,
+      "stock": 34,
+      "status": "exact",
+      "zavo_price": 139.99
+    },
+    "150-pcs-building-blocks-set-with-wheels-learning-toddler-blocks-for-3-year-old": {
+      "sku": "CJYZ2790222",
+      "pid": "2033803792575758338",
+      "cost": 35.17,
+      "stock": 230,
+      "status": "exact",
+      "zavo_price": 59.99,
+      "alt": "CJYZ3723867 $33.43 stock 81"
+    },
+    "kids-bounce-house-inflatable-slide-with-splash-pool-water-cannon-climbing-wall": {
+      "sku": "CJYZ2673046",
+      "pid": "2003306197158875137",
+      "cost": 265.46,
+      "stock": 84,
+      "status": "exact",
+      "zavo_price": 349.99,
+      "note": "6-in-1 w/o blower; blower variant CJYZ2673049 $305.20 stock 476"
+    },
+    "14-foot-fenced-trampoline-with-ladder-and-rust-proof-coating": {
+      "sku": "CJYZ2377923",
+      "pid": "1923262972634988546",
+      "cost": 430.06,
+      "stock": 201,
+      "status": "exact",
+      "zavo_price": 749.99
+    },
+    "wooden-dinosaur-rocking-horse-child-ride-on-toy-for-18-36-months": {
+      "sku": "CJYZ3801335",
+      "pid": "2130419420045713410",
+      "cost": 61.06,
+      "stock": 136,
+      "status": "exact",
+      "zavo_price": 124.99,
+      "alt": "CJMR2442415 $69.64 stock 28 isList 1"
+    },
+    "baby-rocking-horse-lion-with-sound-plush-stuffed-rocking-for-18-36-months": {
+      "sku": "CJFU2719763",
+      "pid": "2009493863691878402",
+      "cost": 80.31,
+      "stock": 93,
+      "status": "exact",
+      "zavo_price": 114.99,
+      "alt": "CJJM3718796 $128.88 stock 308"
+    },
+    "wooden-peg-board-beads-game": {
+      "sku": "CJYZ2313947",
+      "pid": "1896473974832295938",
+      "cost": 10.0,
+      "stock": 1955,
+      "status": "exact",
+      "zavo_price": 19.99
+    },
+    "portable-cornhole-board-with-foldable-legs-and-side-handle": {
+      "sku": "CJYZ2403316",
+      "pid": "1934544825536147458",
+      "cost": 62.99,
+      "stock": 40,
+      "status": "exact",
+      "zavo_price": 109.99
+    },
+    "shark-onesie-wearable-blanket-ultra-soft-hooded-flannel": {
+      "sku": "CJFZ1868250",
+      "pid": "1712036404588859392",
+      "cost": 19.98,
+      "cost_max": 24.98,
+      "stock": 11998,
+      "status": "exact",
+      "zavo_price": 59.99,
+      "note": "sizes variants; zavo title paraphrases CJ name"
+    },
+    "68-piece-emergency-tire-repair-kit-cars-trucks-motorcycles": {
+      "sku": "CJYD3173451",
+      "pid": "2609170720361602700",
+      "cost": 6.25,
+      "stock": 9935,
+      "status": "exact",
+      "zavo_price": 16.99,
+      "note": "CJ name: 68-piece Car And Motorcycle Tire Repair Tool Set; Peakline likely house brand over it"
+    },
+    "peakline-peakvac-wand-cordless-rechargeable-handheld-vacuum-silver": {
+      "sku": "CJYD2637988",
+      "pid": "2512100326091601400",
+      "cost": 21.25,
+      "stock": 13026,
+      "status": "candidate",
+      "zavo_price": 69.99,
+      "note": "generic cordless handheld; Peakline house brand. verify image/specs"
+    },
+    "peakline-peakvac-wand-wired-handheld-car-vacuum-cleaner-silver": {
+      "sku": "CJYD2388810",
+      "pid": "2505290907351605700",
+      "cost": 19.57,
+      "stock": 12500,
+      "status": "candidate",
+      "zavo_price": 49.99,
+      "note": "generic wireless handheld; verify"
+    },
+    "womens-gothic-asymmetric-hem-skirt": {
+      "sku": "CJQZ1941089",
+      "pid": "1743511715565801472",
+      "cost": 5.8,
+      "stock": 121381,
+      "status": "no-match",
+      "zavo_price": 34.99,
+      "note": "CJ closest CJQZ1941089 is high-waist hem insert wine red/purple, not asymmetric hem - different product"
+    },
+    "100-sheets-christmas-tissue-paper-wrapping-paper": {
+      "status": "no-match",
+      "zavo_price": 29.99,
+      "note": "no 100-sheet christmas tissue pack found on CJ; roll-style tissue only"
+    },
+    "train-table-84-pieces-wooden-kids-activity-table-with-collapsible-storage-bin": {
+      "status": "no-match",
+      "zavo_price": 129.99,
+      "note": "no exact 84-piece table; closest 133-pc train set CJFU2673845 $73.14 stock 6, or kids table+2 chairs CJFU3132081 $61.12 stock 1510"
+    },
+    "jmexsuss-66ft-200-led-christmas-lights-outdoor-indoor-christmas-tree-lights": {
+      "status": "brand",
+      "zavo_price": 89.99,
+      "note": "only JMEXSUSS 200-LED HALLOWEEN variant on CJ ($45.99 stock 100); christmas 66ft not listed"
+    },
+    "prime-guard-power-blast-windshield-washer-fluid-solvent-1-gallon": {
+      "status": "brand",
+      "zavo_price": 4.99,
+      "note": "actual fluid not on CJ (reservoirs and tablets only); US retail brand"
+    },
+    "go-fast-tango-energy-drink-16-fl-oz-can": {
+      "status": "brand",
+      "zavo_price": 3.49,
+      "note": "no beverages on CJ"
+    },
+    "_needoh_all_30": {
+      "status": "brand",
+      "note": "NeeDoh line (30 items) not on CJ - Schylling brand product"
+    },
+    "_5a_tactical_all_7": {
+      "status": "brand",
+      "note": "5A line (7 items) - zavo/5a house brand; CJ generics exist (tactical pants $6.63, polos $5.80) but would not be 5A branded"
+    }
+  },
+  "counts": {
+    "exact": 18,
+    "candidate": 1,
+    "no_match": 4,
+    "brand": "30 needoh + jmexsuss + prime-guard + go-fast + 7 x 5a = 41"
+  }
+}

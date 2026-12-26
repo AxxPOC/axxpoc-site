@@ -90,9 +90,9 @@ function card(a){
   if(q){q.addEventListener('input',function(){Q.q=q.value;feed()});}
   window.addEventListener('hashchange',route);
   fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
-    D=d;document.getElementById('news-lead').textContent='Original reporting from our own newsroom: '+d.articles.length+' stories and counting. Search by topic, filter to your station, and read the full story right here.';
+    D=d;var _nl=document.getElementById('news-lead');if(_nl)_nl.textContent='Original reporting from our own newsroom: '+d.articles.length+' stories and counting. Search by topic, filter to your station, and read the full story right here.';
     render();
-  }).catch(function(){document.getElementById('news-empty').textContent='News is loading. Refresh in a moment.';document.getElementById('news-empty').hidden=false});
+  }).catch(function(){var _ne=document.getElementById('news-empty');if(_ne){_ne.textContent='News is loading. Refresh in a moment.';_ne.hidden=false}});
   var staff=document.getElementById('news-staff');
   fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
     var h='';var ORDER=['weather','traffic','public-safety','crime','events','community'];var byBeat={};for(var k in d.writers){var w=d.writers[k];(byBeat[w.beat]=byBeat[w.beat]||[]).push(k)}
