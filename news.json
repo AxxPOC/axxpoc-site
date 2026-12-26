@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "tangerine-boulder-closing-january-3",
+   "category": "community",
+   "counties": [
+    "Boulder"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Tangerine, a Boulder brunch institution for 15 years, closes for good Jan. 3",
+   "dek": "Owner Alec Schuler set the last day of business for Sunday, January 3, 2027, pointing to soft weekday sales and labor costs that have climbed past 50 percent of revenue.",
+   "writer": "Owen Brooks",
+   "date": "December 26, 2026",
+   "read": 3,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "tangerine",
+    "boulder",
+    "restaurant closing",
+    "brunch",
+    "labor costs",
+    "colorado restaurants"
+   ],
+   "pub": "2026-12-26T18:37:15Z",
+   "upd": "2026-12-26T18:37:15Z",
+   "body": [
+    "Tangerine, the brunch spot that has anchored the corner of Iris Avenue and 28th Street in Boulder for more than 15 years, is closing for good. Owner Alec Schuler has set the last day of business for Sunday, January 3, 2027, ending a restaurant that helped define weekend brunch in Boulder since it opened in 2011.",
+    "The closure was confirmed through a Thursday email from Schuler and was first shared by Colorado Hometown Weekly. A separate announcement quoted on LinkedIn by longtime Boulder food writer John Lehndorff reads, \"our last day being Sunday, January 3, 2027,\" and notes that the closure applies only to the Boulder location.",
+    "Schuler pointed to three years of soft sales, particularly on weekdays and before about 9:30 a.m., and to labor costs that have climbed from a historical rate of about 39 percent of sales to more than 50 percent today, driven up annually by state and city law. He told the outlet that kind of labor overhead isn't sustainable for a full-service restaurant unless business is busy virtually every day.",
+    "Schuler's Boulder dining history runs deeper than Tangerine: he also owned Arugula Bar e Ristorante, a fine-dining Italian and Mediterranean restaurant next to the Tangerine site, which he closed in 2018 after a nine-year run to focus on growing Tangerine. He has said he doesn't plan to open another restaurant right now.",
+    "Regulars still have a little over a week of weekend brunches left. The closing leaves one fewer long-running Colorado independent on a list of restaurants statewide that have folded as labor costs and thin weekday business squeeze full-service dining."
+   ]
+  },
+  {
    "slug": "i70-mountain-snow-weekend-travel",
    "category": "weather",
    "counties": [
@@ -10080,5 +10114,5 @@
    "upd": "2026-12-26T18:07:12Z"
   }
  ],
- "updated": "2026-12-26T18:21:21Z"
+ "updated": "2026-12-26T18:37:15Z"
 }
