@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T22:53:35Z",
+  "updated": "2026-12-26T02:50:23Z",
   "alerts": [
     {
       "title": "Red Flag Warning",
-      "time": "Monday, Dec 21 · 9 AM-6 PM MST",
+      "time": "Monday, Dec 21 \u00b7 9 AM-6 PM MST",
       "area": "Southern El Paso, Fremont, Pueblo, Huerfano and western Las Animas counties",
       "detail": "Wind gusts up to 55 mph with humidity as low as 12%: any fire that starts will spread rapidly. Avoid outdoor burning and any activity that could ignite a fire.",
       "priority": "High",
@@ -23,7 +23,7 @@
     },
     {
       "title": "High Wind Warning (Mountain Areas)",
-      "time": "Monday, Dec 21 · 5 AM-midnight MST",
+      "time": "Monday, Dec 21 \u00b7 5 AM-midnight MST",
       "area": "Teller County, Pikes Peak, Rampart Range and portions of the southern Colorado mountains",
       "detail": "Damaging winds, power outages and dangerous travel conditions possible. Use caution on high-elevation and forest roads.",
       "priority": "High",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Fire Weather Watch",
-      "time": "Monday, Dec 21 · morning through afternoon",
+      "time": "Monday, Dec 21 \u00b7 morning through afternoon",
       "area": "Portions of Douglas and Elbert counties",
       "detail": "Low humidity combined with strong winds could allow fires to develop and spread rapidly. Avoid anything that could start a fire.",
       "priority": "Elevated",
@@ -43,7 +43,7 @@
     },
     {
       "title": "Structure fire on West Dale Street",
-      "time": "Monday, Dec 21 · reported about 2:30 PM MST",
+      "time": "Monday, Dec 21 \u00b7 reported about 2:30 PM MST",
       "area": "300 block of W. Dale Street, Colorado Springs",
       "detail": "CSFD is on scene at a structure fire in two shipping containers on the property; the fire spread to a car in the yard but did not reach the home. Smoke was visible across the city and may be visible from the highway. No injuries reported yet.",
       "priority": "High",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Crash closes southbound Powers Boulevard at Barnes Road",
-      "time": "Wednesday, Dec 23 · reported about 6:21 PM MST",
+      "time": "Wednesday, Dec 23 \u00b7 reported about 6:21 PM MST",
       "area": "Powers Boulevard at Barnes Road, Colorado Springs",
       "detail": "Two-vehicle crash at Powers and Barnes. At least one person was transported to the hospital, reported seriously injured per a CSPD spokesperson; police said impairment may have been a contributing factor. Southbound Powers is closed at Barnes Road and drivers are advised to use alternative routes.",
       "priority": "High",
@@ -63,13 +63,13 @@
     },
     {
       "title": "Crash closes Oro Blanco Drive at Picturesque Circle",
-      "time": "Friday, Dec 25 · reported about 3:48 PM MST",
+      "time": "Friday, Dec 25 \u00b7 reported about 3:48 PM MST",
       "area": "Oro Blanco Drive at Picturesque Circle, Colorado Springs",
-      "detail": "CSPD reports a crash has closed Oro Blanco Drive at Picturesque Circle in both directions. Drivers are asked to use alternate routes. Injuries and vehicles involved not yet reported.",
+      "detail": "CSPD reports a crash closed Oro Blanco Drive at Picturesque Circle in both directions. The Gazette reports two people were taken to the hospital with minor injuries, as a precaution per Sgt. Jeremy Tidwell; the crash occurred about 3:30 PM and the intersection was closed for over an hour before crews cleared the wreck.",
       "priority": "Elevated",
       "source_name": "Colorado Springs Police Department (via KRDO)",
       "source_url": "https://krdo.com/news/2026/12/25/oro-blanco-drive-closed-at-picturesque-circle-after-crash/",
-      "ends": "2026-12-26T02:00:00-07:00"
+      "ends": "2026-12-25T17:15:00-07:00"
     }
   ]
 }
