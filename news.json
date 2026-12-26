@@ -8713,7 +8713,7 @@
         "frontier"
       ],
       "title": "Evacuation order issued overnight for homes near the Penny's Peak fire in eastern El Paso County",
-      "dek": "The El Paso County Sheriff's Office ordered everyone out of homes south of Kevin's View, west of North Peyton Highway, north of Highway 94 and east of Centennial Mesa View after a fire broke out near the 3200 block of Penny's Peak View.",
+      "dek": "UPDATE: The El Paso County Sheriff's Office rescinded the evacuation orders shortly before 1 a.m. Saturday. The order had covered homes south of Kevin's View, west of North Peyton Highway, north of Highway 94 and east of Centennial Mesa View after a fire broke out near the 3200 block of Penny's Peak View.",
       "writer": "Owen Brooks",
       "date": "December 26, 2026",
       "read": 3,
@@ -8726,13 +8726,15 @@
         "schriever"
       ],
       "pub": "2026-12-26T09:31:00Z",
-      "upd": "2026-12-26T09:31:00Z",
+      "upd": "2026-12-26T15:44:17Z",
       "body": [
         "The El Paso County Sheriff's Office issued a mandatory evacuation order late Friday night for a neighborhood in the fire's path, ordering everyone in the affected area to leave immediately.",
         "The order covers all houses south of Kevin's View, west of North Peyton Highway, north of Highway 94 and east of Centennial Mesa View. KRDO reported the order just before midnight, citing the Sheriff's Office and the Pikes Peak Regional Office of Emergency Management.",
         "The fire is burning near the 3200 block of Penny's Peak View, the same outside fire crews were dispatched to Friday night off Highway 24 near Peyton. It sits a few miles east of Schriever Space Force Base, which is how some outlets labeled the story.",
         "Anyone inside the evacuation boundary was told to get out right away, and the Sheriff's Office posted a map of the affected area so residents could check their exact address against the boundary.",
-        "The story is still developing, and we will update this page as the Sheriff's Office or emergency management posts new information, including when the order is lifted or the fire's status changes."
+        "UPDATE, Saturday morning: The Sheriff's Office rescinded the evacuation orders shortly before 1 a.m. on Dec. 26, after the fire burned through the night east of Colorado Springs. FOX21 News reported the rescission Saturday morning, and the same notice chain that alerted residents to leave stood down the order.",
+        "The alert sequence began shortly before 11:45 p.m. Friday, when the Sheriff's Office issued an emergency notice designated a PEAK ALERT for the neighborhood. The fire itself started on Christmas night, and crews worked it into the early hours before the orders were lifted.",
+        "As of Saturday morning no injuries, acreage or containment figures had been released in the coverage we reviewed; this page will be updated if the Sheriff's Office posts new details."
       ]
     },
     {
@@ -9842,5 +9844,5 @@
       ]
     }
   ],
-  "updated": "2026-12-26T15:27:39Z"
+  "updated": "2026-12-26T15:44:17Z"
 }
