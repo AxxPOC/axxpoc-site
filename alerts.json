@@ -70,6 +70,16 @@
    "source_name": "Colorado Springs Police Department (via KRDO)",
    "source_url": "https://krdo.com/news/2026/12/25/oro-blanco-drive-closed-at-picturesque-circle-after-crash/",
    "ends": "2026-12-25T17:15:00-07:00"
+  },
+  {
+   "title": "Evacuation order near Schriever Space Force Base (Penny's Peak fire)",
+   "time": "Friday, Dec 25 · reported about 11:55 PM MST",
+   "area": "Homes south of Kevin's View, west of North Peyton Highway, north of Highway 94, east of Centennial Mesa View",
+   "detail": "The El Paso County Sheriff's Office issued an immediate evacuation order for all houses in the area because of a fire near the 3200 block of Penny's Peak View. Everyone in the affected area is ordered to evacuate immediately. Order issued overnight Dec 25-26; developing story.",
+   "priority": "Emergency",
+   "source_name": "El Paso County Sheriff's Office (via KRDO)",
+   "source_url": "https://krdo.com/news/2026/12/25/evacuations-ordered-near-schriever-space-force-base-for-fire-el-paso-county-sheriffs-office-says/",
+   "ends": null
   }
  ]
 }
