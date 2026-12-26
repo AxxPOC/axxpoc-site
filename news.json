@@ -99,6 +99,42 @@
  },
  "articles": [
   {
+   "slug": "pennys-peak-view-grass-fire-evacuations-lifted",
+   "category": "public-safety",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Grass fire southeast of Falcon prompted brief evacuations Christmas night",
+   "dek": "A grass fire in the 3000 block of Penny's Peak View burned 79 acres Christmas night. El Paso County sheriff's deputies evacuated homes nearby, and an all clear came just before 1 a.m. No homes or lives were lost.",
+   "writer": "Owen Brooks",
+   "date": "December 26, 2026",
+   "read": 3,
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "Ellicott Fire Protection District",
+    "grass fire",
+    "evacuation",
+    "El Paso County",
+    "PEAK Alert",
+    "Falcon",
+    "Schriever Space Force Base",
+    "colorado"
+   ],
+   "body": [
+    "A grass fire southeast of Falcon forced nearby residents out of their homes for about an hour Christmas night before firefighters knocked it down. The fire sparked Friday evening in the 3000 block of Penny's Peak View and burned 79 acres, according to the Ellicott Fire Protection District. No homes were lost and no one was hurt.",
+    "The first crews to arrive at 10:51 p.m. found the fire spreading to the south and east. They asked for help from other agencies, and the Ellicott Fire Protection District was joined by crews from Schriever Space Force Base and Cimarron Hills. The El Paso County Sheriff's Office also responded.",
+    "Shortly before 11:45 p.m., the sheriff's office issued an evacuation order through the county's PEAK Alert system for homes south of Kevin's View, west of North Peyton Highway, north of Colorado 94 and east of Centennial Mesa View. Anyone in that area was told to leave immediately.",
+    "Crews had the fire knocked down within about an hour. Just before 1 a.m., authorities issued an all clear on PEAK Alert, and residents were allowed to return home. Fire officials said crews contained the fire through coordinated efforts, and units still on the way were canceled before they arrived.",
+    "The fire is out, but the work is not quite finished. Ellicott Fire Protection District personnel will return to the scene periodically through the day to monitor conditions and check for any remaining hot spots."
+   ],
+   "pub": "2026-12-26T21:03:49Z",
+   "upd": "2026-12-26T21:03:49Z"
+  },
+  {
    "slug": "cdot-csp-holiday-dui-enforcement-jan-4",
    "category": "safety",
    "counties": [
@@ -10410,5 +10446,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T20:52:13Z"
+ "updated": "2026-12-26T21:03:49Z"
 }
