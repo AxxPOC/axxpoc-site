@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T06:54:00Z",
+ "updated": "2026-12-26T07:27:00Z",
  "alerts": [
   {
    "title": "Level 3 (GO) evacuation order: vegetation fire near 3200 block of Pennys Peak View",
    "time": "Friday, Dec 25 · ordered about 11:49 PM MST",
    "area": "South of Kevin's View, west of S. Peyton Highway, north of Highway 94, east of Centennial Mesa View, El Paso County",
-   "detail": "EVACUATION ORDER: all houses south of Kevin's View, west of S. Peyton Highway, north of Highway 94 and east of Centennial Mesa View are ordered to evacuate now due to a fire near the 3200 block of Pennys Peak View. If you are in this area, leave immediately. Resources from multiple agencies are responding; fire location is approximate and subject to change.",
+   "detail": "EVACUATION ORDER: all houses south of Kevin's View, west of S. Peyton Highway, north of Highway 94 and east of Centennial Mesa View are ordered to evacuate now due to a fire near the 3200 block of Pennys Peak View. If you are in this area, leave immediately. Resources from multiple agencies are responding; fire location is approximate and subject to change. Update 12:24 a.m. Dec 26: Incident Command reports the fire is now 75% contained. The evacuation order remains in effect.",
    "priority": "Emergency",
    "source_name": "El Paso County Incident Command",
    "source_url": "https://www.watchduty.org/",
