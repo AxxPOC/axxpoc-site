@@ -8337,7 +8337,39 @@
       ],
       "pub": "2026-12-26T07:05:43Z",
       "upd": "2026-12-26T07:05:43Z"
+    },
+    {
+      "slug": "shed-antler-collection-ban-jan1",
+      "category": "public-safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Starting Thursday, picking up shed antlers on public land west of I-25 is illegal until April 30",
+      "dek": "Colorado Parks and Wildlife's winter closure for shed antler and horn collection begins Jan. 1 on all public lands west of Interstate 25, to protect deer and elk on winter range.",
+      "writer": "Naomi Kim",
+      "date": "December 26, 2026",
+      "read": 3,
+      "image": "/assets/news/news-highwind.jpg",
+      "tags": [
+        "colorado parks and wildlife",
+        "wildlife",
+        "shed antlers",
+        "el paso county"
+      ],
+      "pub": "2026-12-26T07:35:00Z",
+      "upd": "2026-12-26T07:35:00Z",
+      "body": [
+        "Horn hunters and casual hikers both run into the same rule every January: from Jan. 1 through April 30, collecting or possessing shed antlers or horns is prohibited on all public lands west of Interstate 25, according to Colorado Parks and Wildlife.",
+        "The line matters locally because it runs through Colorado Springs. Public land west of the interstate, including the Pike National Forest country and Rampart Range area west of town, is covered from the first minute of Thursday, Jan. 1.",
+        "The reason is wintering wildlife. Late winter and early spring are the hardest months for deer and elk, and people walking the hills in search of sheds push animals off crucial winter range at the moment they can least afford to burn energy.",
+        "The closure is written broadly on purpose: it applies to possession, not just gathering, so an antler picked up in November cannot be carried across public land west of I-25 in February. Land east of I-25 is unaffected, and private land is not part of the public-land rule.",
+        "When the ban lifts May 1, there is one more wrinkle: in game management units 54, 55, 66, 67 and 551, collection and possession is prohibited between legal sunset and 10 a.m. through mid-May, so the early-morning scouting hike some collectors like is off the table there. CPW's full rules are at cpw.state.co.us under shed antler and horn collection."
+      ]
     }
   ],
-  "updated": "2026-12-26T07:05:43Z"
+  "updated": "2026-12-26T07:35:00Z"
 }
