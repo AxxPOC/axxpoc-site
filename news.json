@@ -10007,7 +10007,39 @@
       ],
       "pub": "2026-12-26T17:50:35Z",
       "upd": "2026-12-26T17:50:35Z"
+    },
+    {
+      "slug": "homewardbound-grand-valley-shelter-outcomes",
+      "category": "community",
+      "counties": [
+        "Mesa"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "After a funding scare and a shelter closure, HomewardBound put 93 people into stable housing in 2026",
+      "dek": "The Grand Valley nonprofit closed its North Avenue shelter in February, consolidated at 29 Road, and ended the year with its highest housing placement rates on record.",
+      "writer": "Sarah Jenkins",
+      "date": "December 26, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "community",
+        "homelessness",
+        "grand junction",
+        "mesa county"
+      ],
+      "body": [
+        "A year after a sudden loss of funding put its future in doubt, HomewardBound of the Grand Valley closed out 2026 with the best housing outcomes in the nonprofit's history. The Daily Sentinel reported this week that the shelter housed 333 individuals this year and 93 of them left with stable housing, results the organization ties to an overhaul it made in March.",
+        "The trouble began in October 2025, when HomewardBound suspended weekend operations at its emergency overnight shelter at 2853 North Avenue in Grand Junction, which served about 150 individuals on average. A rapid community response brought full overnight operations back, but the nonprofit said the North Avenue site remained unsustainable, and it closed for good on Feb. 28. Just under 70 people, half of the building's 140-bed capacity, had stayed there the night before.",
+        "The revamp consolidated operations at the organization's second shelter at 562 29 Road, formerly the Pathways Family Shelter, now the 29 Road Emergency Shelter. It runs as a multi-population setting built around short stays, intensive case management and moving guests into permanent housing, and it added 12 respite beds for vulnerable residents undergoing medical treatment.",
+        "The finances followed. Director of Philanthropy Marvin Duarte said new foundation grants, fundraising proceeds and donations that more than doubled 2025's totals, and streamlined operations steadied the nonprofit after interim CEO Dan Prinster warned in February that cash flow could turn negative by the end of October. Prinster stepped down in September, and former chief operating officer Chris Masters, who had taken over as interim CEO, was designated executive director on Dec. 21.",
+        "The per-bed cost is part of the pitch: HomewardBound estimates just under $50 per bed per night, against $49 to $99 at Denver metro-area shelters. Masters credits one-on-one case management for every guest after intake and stabilization for the record placement rates. The shelter's elevator has also been out of service, and the organization is asking the community for help covering the repair."
+      ],
+      "pub": "2026-12-26T18:07:12Z",
+      "upd": "2026-12-26T18:07:12Z"
     }
   ],
-  "updated": "2026-12-26T17:50:35Z"
+  "updated": "2026-12-26T18:07:12Z"
 }
