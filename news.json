@@ -9470,7 +9470,72 @@
    ],
    "pub": "2026-12-26T12:38:21Z",
    "upd": "2026-12-26T12:38:21Z"
+  },
+  {
+   "slug": "hwy115-cheyenne-mountain-fatal-crash",
+   "category": "traffic",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "One driver killed in two-vehicle crash at Highway 115 and Cheyenne Mountain Blvd",
+   "dek": "The crash happened Friday night around 9:55 p.m.; the Major Crash Team is investigating.",
+   "writer": "Naomi Kim",
+   "date": "December 19, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "traffic",
+    "colorado springs",
+    "fatal crash",
+    "highway 115"
+   ],
+   "body": [
+    "One driver died and another was injured in a two-vehicle collision Friday night at Highway 115 and East Cheyenne Mountain Boulevard in Colorado Springs, police said.",
+    "Officers were called around 9:55 p.m. Friday, Dec. 18, to the busy intersection. One driver was taken to a hospital and later died from their injuries, according to the Colorado Springs Police Department. The other motorist suffered injuries that were not life-threatening.",
+    "The Colorado Springs Police Department's Major Crash Team has taken over the investigation. Investigators said impairment does not appear to have been a factor, though authorities are still examining speed and right-of-way.",
+    "Nearly 39,000 vehicles travel through the Highway 115 and East Cheyenne Mountain Boulevard intersection daily, according to CDOT data. Police asked anyone with information about the crash to contact Colorado Springs police."
+   ],
+   "pub": "2026-12-26T12:52:21Z",
+   "upd": "2026-12-26T12:52:21Z"
+  },
+  {
+   "slug": "colorado-crime-midyear-report-decline",
+   "category": "safety",
+   "counties": [
+    "Denver",
+    "El Paso",
+    "Arapahoe"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Colorado violent and property crime rates drop 17% in first half of 2026",
+   "dek": "The state's midyear report counts 2,396 fewer violent crimes and 11,425 fewer property crimes than a year earlier.",
+   "writer": "Owen Brooks",
+   "date": "November 5, 2026",
+   "read": "4 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "safety",
+    "crime statistics",
+    "statewide",
+    "division of criminal justice"
+   ],
+   "body": [
+    "Colorado's violent and property crime rates each fell about 17 percent in the first six months of 2026 compared with the same period last year, according to a mid-year statewide report released by Gov. Jared Polis and the Colorado Division of Criminal Justice.",
+    "Violent crime rates decreased 16.9 percent, representing 2,396 fewer reported crimes. Property crime rates also decreased 16.9 percent, representing 11,425 fewer reported crimes, the report found. The analysis draws on crime data submitted by law enforcement agencies to the Colorado Bureau of Investigation.",
+    "The declines were broad among the state's largest cities. Denver reported 447 fewer violent crimes in the first half of 2026, Colorado Springs reported 205 fewer and Aurora reported 176 fewer. Property crime also fell, with Colorado Springs recording 1,184 fewer incidents, Denver 876 fewer and Aurora 530 fewer.",
+    "The motor vehicle theft rate fell 41 percent, or 4,325 fewer offenses, and the larceny/theft rate dropped 11 percent, 5,287 fewer incidents. The state has now met two of the Governor's crime-reduction targets ahead of the June 2027 deadline: motor vehicle theft in February 2026 and aggravated assault in June 2026.",
+    "\"A 17 percent reduction in both violent and property crime rates shows that our data-driven crime prevention strategies are delivering safer Colorado communities,\" Polis said. \"There is still more work ahead,\" added Matt Lunn, director of the Division of Criminal Justice."
+   ],
+   "pub": "2026-12-26T12:52:21Z",
+   "upd": "2026-12-26T12:52:21Z"
   }
  ],
- "updated": "2026-12-26T12:38:21Z"
+ "updated": "2026-12-26T12:52:21Z"
 }
