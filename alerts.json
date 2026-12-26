@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:55:00Z",
+ "updated": "2026-12-26T19:57:00Z",
  "alerts": [
   {
    "title": "Red Flag Warning",
@@ -82,10 +82,10 @@
    "ends": "2026-12-26T00:55:00-07:00"
   },
   {
-   "title": "Vegetation fire near Prairie Fire Point in Fountain",
-   "time": "Active now · reported 12:39 PM Sat",
-   "area": "20700 block of Prairie Fire Point, Fountain Valley, Fountain (El Paso County)",
-   "detail": "Fire crews are on scene of an estimated 3-5 acre vegetation fire per the first arriving unit. An evacuation notice has been requested for homes in the surrounding area, per Incident Command. Crews are getting a good knock on the fire; a grader is also on scene. Stay clear of the area, keep roads open for fire apparatus, and dial 911 in any emergency.",
+   "title": "PRE-EVACUATION WARNING issued for Prairie Fire Point fire in Fountain",
+   "time": "Active now · warning issued 12:51 PM Sat",
+   "area": "1/2 mile radius from the 20700 block of Prairie Fire Pt, Fountain Valley (El Paso County)",
+   "detail": "The El Paso County Sheriff's Office issued a PRE-EVACUATION WARNING for a 1/2 mile radius from the 20700 block of Prairie Fire Pt due to a fire near 20725 Prairie Fire Pt. Be prepared to leave. If you are in danger, EVACUATE NOW. Fire crews are getting a good knock on the estimated 3-5 acre vegetation fire; a grader is also on scene, per Incident Command. Dial 911 in any emergency.",
    "priority": "Emergency",
    "source_name": "Watch Duty incident report",
    "source_url": "https://www.watchduty.org/",

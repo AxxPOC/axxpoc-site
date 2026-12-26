@@ -108,8 +108,8 @@
     "vanguard",
     "frontier"
    ],
-   "title": "Vegetation fire burning near Prairie Fire Point in Fountain",
-   "dek": "Fire crews are on scene of an estimated 3 to 5 acre vegetation fire off the 20700 block of Prairie Fire Point in Fountain, per the first arriving unit.",
+   "title": "Sheriff's office issues pre-evacuation warning for Prairie Fire Point fire in Fountain",
+   "dek": "The El Paso County Sheriff's Office issued a pre-evacuation warning for a 1/2 mile radius from the 20700 block of Prairie Fire Pt. Be prepared to leave; if you are in danger, evacuate now.",
    "writer": "Marcus Reyes",
    "date": "December 26, 2026",
    "read": 3,
@@ -124,11 +124,11 @@
     "breaking"
    ],
    "pub": "2026-12-26T19:46:00Z",
-   "upd": "2026-12-26T19:55:00Z",
+   "upd": "2026-12-26T19:57:00Z",
    "body": [
     "Fire crews are on scene of a vegetation fire in the Fountain Valley area of Fountain, per the first arriving unit. The incident came in off the 20700 block of Prairie Fire Point shortly after 12:39 p.m. Saturday.",
     "The first arriving unit estimated the fire at 3 to 5 acres, and the incident is marked active as crews work it at this hour.",
-    "An evacuation notice has been requested for homes in the surrounding area of the fire, per Incident Command. Crews are getting a good knock on the fire and a grader is also on scene.",
+    "The El Paso County Sheriff's Office issued a PRE-EVACUATION WARNING about 12:51 p.m. Saturday for a 1/2 mile radius from the 20700 block of Prairie Fire Pt due to a fire near 20725 Prairie Fire Pt. Be prepared to leave, the sheriff's office said. If you are in danger, evacuate now. Residents who need extra time or help evacuating can sign up for emergency notifications through El Paso County's alert system.",
     "AxxPOC is monitoring the incident and will update this article as officials release more information, including containment, any structure threats and evacuation guidance.",
     "Incident details come from the Watch Duty incident report and the first arriving unit's initial sizeup. In any emergency, dial 911 immediately."
    ],
@@ -136,6 +136,10 @@
     {
      "ts": "12:51 p.m. Dec 26",
      "text": "An evacuation notice has been requested for homes in the surrounding area, per Incident Command. Crews are getting a good knock on the fire, and a grader is on scene."
+    },
+    {
+     "ts": "12:51 p.m. Dec 26",
+     "text": "The El Paso County Sheriff's Office issued a PRE-EVACUATION WARNING for a 1/2 mile radius from the 20700 block of Prairie Fire Pt. Be prepared to leave; if you are in danger, evacuate now."
     }
    ]
   },
@@ -10256,5 +10260,5 @@
    "upd": "2026-12-26T19:05:36Z"
   }
  ],
- "updated": "2026-12-26T19:55:00Z"
+ "updated": "2026-12-26T19:57:00Z"
 }
