@@ -113,7 +113,7 @@
    "writer": "Rosa Delgado",
    "date": "December 25, 2026",
    "read": 2,
-   "image": "/assets/news/news-firewatch.jpg",
+   "image": "/assets/news/news-hwy24-fire.jpg",
    "tags": [
     "outside fire",
     "highway 24",
@@ -121,14 +121,15 @@
     "black forest",
     "el paso county",
     "fire crews",
-    "dispatch audio"
+    "dispatch audio",
+    "photo"
    ],
    "pub": "2026-12-26T06:23:00Z",
-   "upd": "2026-12-26T06:23:00Z",
+   "upd": "2026-12-26T06:27:00Z",
    "body": [
     "Fire crews from the Black Forest response area were sent to Highway 24 near Peyton late Friday night after an outside fire was reported along the highway, according to El Paso County fire dispatch traffic. The call went out around 11:12 p.m. Christmas night.",
     "Dispatch audio captured the assignment: “Talking with Black Forest, respond — Highway 24 for an outside fire,” time-stamped 11:13 p.m., with the responding unit’s number withheld on the air. The incident was logged as a fire on US-24 in the Peyton area, 80831.",
-    "No details on the size of the fire, what was burning or whether anyone was hurt were carried on the dispatch channel before the call wrapped, and no official confirmation had been issued as of late Friday night.",
+    "A photo taken near the scene late Friday night shows a line of flames burning across an open field beside the highway, with smoke rising off it and emergency vehicle lights visible along the road.",
     "This article is based on publicly available dispatch audio, which can be incomplete or inaccurate, and is not an official report. It will be updated when El Paso County fire officials release confirmed information."
    ]
   },
@@ -8267,5 +8268,5 @@
    "upd": "2026-12-26T05:53:20Z"
   }
  ],
- "updated": "2026-12-26T06:23:00Z"
+ "updated": "2026-12-26T06:27:00Z"
 }
