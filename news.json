@@ -9978,7 +9978,39 @@
       ],
       "pub": "2026-12-26T17:11:38Z",
       "upd": "2026-12-26T17:11:38Z"
+    },
+    {
+      "slug": "holiday-leftovers-two-hour-rule",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The two-hour clock on the holiday leftovers: what USDA says about the fridge, the freezer and 165 degrees",
+      "dek": "Christmas turkey has a two-hour window on the counter and about four days in the refrigerator, and reheating is only safe at 165 degrees.",
+      "writer": "Naomi Kim",
+      "date": "December 26, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "food safety",
+        "usda",
+        "holiday",
+        "winter"
+      ],
+      "body": [
+        "The holiday meal is over, the leftovers are still on the counter, and federal food-safety rules say the clock is already running. Perishable food, meat and poultry included, needs to be in the refrigerator within two hours of coming off the stove or out of the warming dish, according to USDA's Food Safety and Inspection Service. That window shrinks to one hour if the room is above 90 degrees.",
+        "The reason is the danger zone: bacteria grow fast between 40 and 140 degrees, and the ones that make people sick have no smell, taste or look to warn you. Food left out past the two-hour mark should be discarded, not tasted. Cookies, crackers, bread and whole fruits are the exceptions; everything with meat, dairy, cheese, or cut fruit and vegetables in it is not.",
+        "To store leftovers properly, cut whole roasts, hams and turkeys into smaller pieces, and use small, shallow containers so the food cools quickly. Most leftovers keep about four days in the refrigerator. Anything that won't be eaten within four days goes into the freezer, where it stays safe indefinitely and holds its best quality for two to six months.",
+        "Reheating only counts when the food reaches an internal temperature of 165 degrees, measured with a food thermometer. In the microwave, cover the dish, stir or rotate the food, and add a little liquid if it has dried out. When in doubt about any container in the back of the fridge, FSIS's rule is blunt: throw it out.",
+        "Questions about a specific dish go to the USDA Meat and Poultry Hotline at 1-888-674-6854 or MPHotline@usda.gov, answered 10 a.m. to 6 p.m. Eastern, Monday through Friday. FoodSafety.gov estimates about one in six Americans gets a foodborne illness each year, so the shallow containers and the thermometer are doing more work than they look like they are."
+      ],
+      "pub": "2026-12-26T17:25:47Z",
+      "upd": "2026-12-26T17:25:47Z"
     }
   ],
-  "updated": "2026-12-26T17:11:38Z"
+  "updated": "2026-12-26T17:25:47Z"
 }
