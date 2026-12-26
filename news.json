@@ -99,6 +99,40 @@
   },
   "articles": [
     {
+      "slug": "grand-junction-christmas-stabbing-murder-arrest",
+      "category": "crime",
+      "counties": [
+        "Mesa"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Grand Junction man arrested for second-degree murder in Christmas Day fatal stabbing",
+      "dek": "Christopher Rock, 53, was booked into the Mesa County Detention Center after a man died from stab wounds in the 1500 block of North Avenue on Christmas night.",
+      "writer": "Owen Brooks",
+      "date": "December 26, 2026",
+      "read": "2 min",
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "crime",
+        "grand junction",
+        "homicide",
+        "arrest",
+        "christmas"
+      ],
+      "body": [
+        "GRAND JUNCTION, Colo. — The Grand Junction Police Department has arrested a 53-year-old Grand Junction man in connection with a fatal stabbing that happened on Christmas Day in the 1500 block of North Avenue.",
+        "Police announced Saturday morning that officers identified the suspect as Christopher Rock. He was arrested for second-degree murder and booked into the Mesa County Detention Center.",
+        "The incident was reported around 5:07 p.m. on Christmas night. Officers arrived and found a man with apparent stab wounds, then administered medical aid until EMS personnel with the Grand Junction Fire Department arrived and transported him to the hospital. The victim later died from the injuries he received during the assault, according to police.",
+        "Police did not release the victim's name. The relationship between Rock and the victim has not been disclosed, and no charges beyond second-degree murder have been announced.",
+        "GJPD stated that it believes this was an isolated incident and there is no ongoing threat to the community. The investigation remains active, and anyone with information can contact the Grand Junction Police Department.",
+        "This article draws on reporting by FOX21 News Colorado and KREX. Details are those stated by the Grand Junction Police Department; further details will be added as they are confirmed."
+      ],
+      "pub": "2026-12-26T23:55:00Z",
+      "upd": "2026-12-26T23:55:00Z"
+    },
+    {
       "slug": "aurora-old-hammer-christmas-homicide",
       "category": "crime",
       "counties": [
@@ -10656,5 +10690,5 @@
       ]
     }
   ],
-  "updated": "2026-12-26T23:33:04Z"
+  "updated": "2026-12-26T23:54:17Z"
 }
