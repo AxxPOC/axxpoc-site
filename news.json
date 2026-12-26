@@ -99,6 +99,42 @@
  },
  "articles": [
   {
+   "slug": "fema-aid-expanded-southwest-colorado-flooding",
+   "category": "community",
+   "counties": [
+    "Archuleta",
+    "Conejos",
+    "La Plata",
+    "Rio Grande"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "FEMA expands disaster aid for southwest Colorado flooding after reversal",
+   "dek": "The amended declaration covers both back-to-back storms and adds individual assistance for residents of Archuleta, Conejos, La Plata and Rio Grande counties.",
+   "writer": "Owen Brooks",
+   "date": "December 26, 2026",
+   "read": "3",
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "fema",
+    "disaster aid",
+    "flooding",
+    "southwest colorado",
+    "pagosa springs"
+   ],
+   "body": [
+    "Southwest Colorado flood survivors will now qualify for direct federal help. President Trump amended the major disaster declaration Thursday to cover both of the back-to-back storms that swamped the region in October and November, adding FEMA's Individual Assistance Program for residents of four counties, Gov. Jared Polis announced.",
+    "The amended declaration covers the full two weeks of flooding, according to a Colorado Newsline report on the announcement, and makes residents of Archuleta, Conejos, La Plata and Rio Grande counties eligible for FEMA's Individual Assistance Program. That aid can cover home repair, rent, the replacement of household items and appliances and other recovery needs.",
+    "The reversal unwinds a December 2 decision that approved public assistance for the October 22-25 storm in Archuleta and Rio Grande counties but denied the request tied to the November flooding. Colorado's entire congressional delegation had asked the president to approve both declarations. U.S. Sen. Michael Bennet called the reversal \"an important step toward ensuring that communities have the federal support to recover.\"",
+    "State and federal damage assessments put the two storms at more than $55.5 million in damage to public infrastructure, $27 million from the first flood and $28.5 million from the second. The flooding devastated Pagosa Springs and surrounding areas, closed U.S. Highway 160 over Wolf Creek Pass and Colorado Highway 151 between Pagosa Springs and Durango, and destroyed the Piedra Bridge on Highway 160, which will need to be replaced.",
+    "Flood survivors can apply for help online at DisasterAssistance.gov or by calling FEMA at 1-800-621-3362. Polis, in a statement, called the expansion \"wonderful news for flood survivors and Southwest Colorado for Christmas.\""
+   ],
+   "pub": "2026-12-26T19:34:01Z",
+   "upd": "2026-12-26T19:34:01Z"
+  },
+  {
    "slug": "chavez-timberview-officer-assault",
    "category": "crime",
    "counties": [
@@ -10179,5 +10215,5 @@
    "upd": "2026-12-26T19:05:36Z"
   }
  ],
- "updated": "2026-12-26T19:05:36Z"
+ "updated": "2026-12-26T19:34:01Z"
 }
