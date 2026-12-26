@@ -108,8 +108,8 @@
         "vanguard",
         "frontier"
       ],
-      "title": "Sheriff's office lifts pre-evacuation warning for Prairie Fire Point fire in Fountain",
-      "dek": "The El Paso County Sheriff's Office issued a pre-evacuation warning for a 1/2 mile radius from the 20700 block of Prairie Fire Pt. Be prepared to leave; if you are in danger, evacuate now.",
+      "title": "Prairie Fire Point fire in Fountain contained; pre-evacuation warning lifted",
+      "dek": "The El Paso County Sheriff's Office lifted the pre-evacuation warning for a 1/2 mile radius from the 20700 block of Prairie Fire Pt at 1:00 p.m. Saturday, and the fire is now contained.",
       "writer": "Marcus Reyes",
       "date": "December 26, 2026",
       "read": 3,
@@ -124,16 +124,21 @@
         "breaking"
       ],
       "pub": "2026-12-26T19:46:00Z",
-      "upd": "2026-12-26T20:01:07Z",
+      "upd": "2026-12-26T20:08:06Z",
       "body": [
         "Fire crews are on scene of a vegetation fire in the Fountain Valley area of Fountain, per the first arriving unit. The incident came in off the 20700 block of Prairie Fire Point shortly after 12:39 p.m. Saturday.",
         "The first arriving unit estimated the fire at 3 to 5 acres, and the incident is marked active as crews work it at this hour.",
         "The El Paso County Sheriff's Office issued a PRE-EVACUATION WARNING about 12:51 p.m. Saturday for a 1/2 mile radius from the 20700 block of Prairie Fire Pt due to a fire near 20725 Prairie Fire Pt. Be prepared to leave, the sheriff's office said. If you are in danger, evacuate now. Residents who need extra time or help evacuating can sign up for emergency notifications through El Paso County's alert system.",
         "UPDATE 1:00 p.m. Saturday: The El Paso County Sheriff's Office has LIFTED the pre-evacuation warning for the 1/2 mile radius from the 20700 block of Prairie Fire Pt. It is safe to return to the area, the sheriff's office said. Crews remain on scene working the fire.",
         "AxxPOC is monitoring the incident and will update this article as officials release more information, including containment, any structure threats and evacuation guidance.",
+        "UPDATE 1:07 p.m. Saturday: The fire is now contained. Emergency personnel may remain on scene for a little while checking hot spots and investigating.",
         "Incident details come from the Watch Duty incident report and the first arriving unit's initial sizeup. In any emergency, dial 911 immediately."
       ],
       "updates": [
+        {
+          "ts": "1:07 p.m. Dec 26",
+          "text": "The fire is now contained. Emergency personnel may remain on scene for a little while checking hot spots and investigating."
+        },
         {
           "ts": "12:51 p.m. Dec 26",
           "text": "An evacuation notice has been requested for homes in the surrounding area, per Incident Command. Crews are getting a good knock on the fire, and a grader is on scene."
@@ -318,7 +323,7 @@
       "body": [
         "Crews responded to Highway 24 near Peyton late Friday night after an outside fire was reported along the highway, according to El Paso County fire officials. The call went out around 11:12 p.m. Christmas night.",
         "El Paso County fire officials notified AxxPOC of the fire late Friday night. The incident was logged as a fire on US-24 in the Peyton area, 80831.",
-        "Evacuations escalated from a request about 11:35 p.m. to a Level 3 \u201cGo\u201d evacuation order about 11:49 p.m. Everyone in the area south of Kevin's View, west of S. Peyton Highway, north of Highway 94 and east of Centennial Mesa View is ordered to evacuate immediately due to the fire near the 3200 block of Pennys Peak View. Resources from multiple agencies are responding to what is being tracked as a wildland fire, and additional resources have been requested.",
+        "Evacuations escalated from a request about 11:35 p.m. to a Level 3 “Go” evacuation order about 11:49 p.m. Everyone in the area south of Kevin's View, west of S. Peyton Highway, north of Highway 94 and east of Centennial Mesa View is ordered to evacuate immediately due to the fire near the 3200 block of Pennys Peak View. Resources from multiple agencies are responding to what is being tracked as a wildland fire, and additional resources have been requested.",
         "The Level 3 evacuation zone (shown in red) covers homes south of Kevin's View, west of S. Peyton Highway, north of Highway 94 and east of Centennial Mesa View. Map: Watch Duty.",
         "No details on the size of the fire, what was burning or whether anyone was hurt have been released yet. Emergency vehicles have arrived on scene, confirmed by AxxPOC late Friday night. The El Paso County Sheriff's Office was on scene.",
         "Crews have moved into the mop-up phase. Emergency vehicles are expected to remain on scene for a while as crews put out hotspots and make sure nothing rekindles, AxxPOC confirmed from the scene shortly after 12:50 a.m. The Level 3 evacuation order issued about 11:49 p.m. has been lifted, per a Peak Alerts notification received by AxxPOC.",
@@ -825,7 +830,7 @@
         "frontier"
       ],
       "title": "Need food, a warm coat or a place to sleep tonight? Start here",
-      "dek": "AxxPOC\u2019s new Self-Help Center lists verified Colorado Springs help for food, shelter, clothing, mental health and more, each resource with its own page.",
+      "dek": "AxxPOC’s new Self-Help Center lists verified Colorado Springs help for food, shelter, clothing, mental health and more, each resource with its own page.",
       "writer": "Sarah Jenkins",
       "date": "December 21, 2026",
       "read": 4,
@@ -839,11 +844,11 @@
       ],
       "body": [
         "Not every hard night ends with a tow truck. Sometimes the emergency is an empty refrigerator, a shutoff notice, or nowhere warm to sleep, and the hardest part is knowing who to call. That is why the AxxPOC newsroom put together a Self-Help Center: a directory of verified local organizations, each with its own page of contact details and what it actually provides.",
-        "For food, the directory covers the full chain: Care and Share (2605 Preamble Point, (719) 528-1247) supplies the region\u2019s pantries, the Marian House (14 W Bijou St, (719) 475-7314) serves free hot meals daily with no questions asked, and Crossfire Ministries (3975 Academy Blvd, (719) 447-1806) runs a client-choice pantry where you shop the shelves yourself, no documents required.",
-        "For shelter, Springs Rescue Mission (5 W Las Vegas St, (719) 632-1822) takes people in 24 hours a day, and the Salvation Army\u2019s Family Hope Center (709 S Sierra Madre St, (719) 578-9190) helps families with housing, clothing vouchers and rent and utility assistance. Families with children have dedicated options in Family Promise and Partners in Housing.",
+        "For food, the directory covers the full chain: Care and Share (2605 Preamble Point, (719) 528-1247) supplies the region’s pantries, the Marian House (14 W Bijou St, (719) 475-7314) serves free hot meals daily with no questions asked, and Crossfire Ministries (3975 Academy Blvd, (719) 447-1806) runs a client-choice pantry where you shop the shelves yourself, no documents required.",
+        "For shelter, Springs Rescue Mission (5 W Las Vegas St, (719) 632-1822) takes people in 24 hours a day, and the Salvation Army’s Family Hope Center (709 S Sierra Madre St, (719) 578-9190) helps families with housing, clothing vouchers and rent and utility assistance. Families with children have dedicated options in Family Promise and Partners in Housing.",
         "Mental health gets its own section, and the most important entry needs no address: call or text 988, free and confidential, any hour, or text HOME to 741741 if typing is easier. Diversus Health runs a 24-hour walk-in crisis center at 115 S Parkside Dr with no appointment needed, and NAMI Colorado Springs runs free peer support groups.",
-        "The single most useful entry might be the simplest: dial 2-1-1. Pikes Peak United Way\u2019s community resource line answers around the clock and can route you to any of the above and dozens more, from utility assistance through Project COPE to senior rides through Silver Key.",
-        "The directory lives at axxpoc.com/self-help.html. Every listing was checked against the organization\u2019s own information before it went up. If a number has changed, tell dispatch and we will fix it."
+        "The single most useful entry might be the simplest: dial 2-1-1. Pikes Peak United Way’s community resource line answers around the clock and can route you to any of the above and dozens more, from utility assistance through Project COPE to senior rides through Silver Key.",
+        "The directory lives at axxpoc.com/self-help.html. Every listing was checked against the organization’s own information before it went up. If a number has changed, tell dispatch and we will fix it."
       ],
       "pub": "2026-12-21T10:12:00Z",
       "upd": "2026-12-21T10:12:00Z"
@@ -3033,7 +3038,7 @@
       "pub": "2026-12-22T16:43:25Z",
       "upd": "2026-12-22T16:43:25Z",
       "body": [
-        "Colorado Springs' parks fill with frozen ponds every winter, and every winter the Colorado Springs Fire Department puts out the same warning: ice that looks solid is rarely frozen evenly, and the department's standing advice is to stay off lakes and ponds that have frozen over. Going out on the ice is always a risk, the department says, not a\u8ba1\u7b97risky-versus-safe decision.",
+        "Colorado Springs' parks fill with frozen ponds every winter, and every winter the Colorado Springs Fire Department puts out the same warning: ice that looks solid is rarely frozen evenly, and the department's standing advice is to stay off lakes and ponds that have frozen over. Going out on the ice is always a risk, the department says, not a计算risky-versus-safe decision.",
         "The city's ice-safety guidance still publishes the thickness table rescuers train around: 4 inches supports about 200 pounds, roughly one person; 5 inches about 800 pounds, one snowmobile; 7 inches about 1,500 pounds, a small group; 8 inches about 2,000 pounds, a small car. The catch is that a backyard pond rarely freezes to any one of those numbers across its whole surface, and springs, currents and recent warm days leave thin spots where the white surface is weakest.",
         "Pets are the most common reason people end up on the ice at all. The fire department and Colorado Parks and Wildlife both ask owners to keep dogs leashed near any frozen water, and to never walk out to rescue a pet that has gone onto the ice or fallen through; go for help instead, because rescuers carry ice suits for exactly that call.",
         "If someone does fall in, the guidance is to stay calm, get horizontal, kick until you reach solid ice and crawl or roll away from the hole rather than standing, and to shout for help and throw something that reaches, a rope, a branch, a scarf, rather than forming a human chain. Firefighters responding to an ice call work from shore first for the same reason.",
@@ -5627,7 +5632,7 @@
         "The best-known soak is Mount Princeton Hot Springs Resort at 15870 County Road 162 in Nathrop, between Buena Vista and Salida. The resort keeps its pools open year-round, 9 a.m. to 9 p.m. daily, and sells day passes at the gate with no reservation required. Posted rates in late 2026 ran about $40 for adults midweek and $45 on weekends, with child pricing from ages 4 to 15 and free admission for 3 and under. The resort can be reached at (719) 395-2447.",
         "Farther up the valley, Salida Hot Springs Aquatic Center at 410 West Rainbow Boulevard is the budget pick and the rain-day pick, because the spring-fed pool is indoors. The city lists weekday sessions from early morning through evening, with shorter weekend blocks; check the city's pool page before driving out, since holiday schedules shift. About 45 minutes south of Salida, Joyful Journey Hot Springs Spa in Moffat rounds out the corridor for travelers headed that way.",
         "Cottonwood Hot Springs, at 18999 County Road 306 roughly five miles west of Buena Vista, is the rustic option: naturally fed pools in a quiet canyon. Hours there have shifted between seasons in recent years, so call or check before making it the anchor of a trip. On single-digit mornings, some outdoor pools along the corridor have closed in past winters, while Mount Princeton has stayed open year-round.",
-        "The drive itself runs about two hours each way from the Springs, roughly 100 miles. Take US 24 west toward Buena Vista for the Nathrop pools, or CO 115 and US 50 through Ca\u00f1on City for Salida. Winter drivers should watch conditions on the passes and build in time for ice on the valley roads; a late-morning start and an early-evening return keeps the whole trip in daylight."
+        "The drive itself runs about two hours each way from the Springs, roughly 100 miles. Take US 24 west toward Buena Vista for the Nathrop pools, or CO 115 and US 50 through Cañon City for Salida. Winter drivers should watch conditions on the passes and build in time for ice on the valley roads; a late-morning start and an early-evening return keeps the whole trip in daylight."
       ],
       "pub": "2026-12-24T06:05:00Z",
       "upd": "2026-12-24T06:05:00Z"
@@ -5920,7 +5925,7 @@
       "body": [
         "The zoo's mountainside light show is dark for exactly one night. Electric Safari, Cheyenne Mountain Zoo's holiday lights event now in its 36th year, runs nightly from 5 to 8:30 p.m. through January 1, 2027, and the only closed night in the whole run is Christmas Eve. It reopens on Christmas Day, which the zoo prices as a peak night, and the final night of the season is Friday, January 1. The zoo sits at 4250 Cheyenne Mountain Zoo Road, Colorado Springs, CO 80906.",
         "There is no buying a ticket at the gate. The zoo requires advance timed tickets for everyone, members included, and warns that some nights sell out; on-site parking needs its own timed ticket, with a free rideshare ticket as the alternative. Tickets are reserved at cmzoo.org/electric, the zoo charges no extra ticketing fees, and it does not authorize other ticket sellers, so a discounted listing elsewhere is not the real ticket. Adults pay $19.75 on non-peak nights and $24.75 on peak nights, a $5 spread that adds up for a family, and children 2 and under still need their own ticket at 75 cents. Seventy-five cents of every ticket goes to the zoo's Quarters for Conservation fund.",
-        "What's on the hillside: more than 85 hand-built light sculptures across over 50 acres, with select habitats open and animal demonstrations and keeper talks scheduled through the evening. The Mountaineer Sky Ride runs weather permitting, and the nightly Centennial Drone Show launches at 7:30 p.m., also weather permitting. Giraffe and budgie feedings run as paid add-ons, and Grizzly Grill, Cozy Goat, Pizza with a View and Longneck Caf\u00e9 stay open for dinner.",
+        "What's on the hillside: more than 85 hand-built light sculptures across over 50 acres, with select habitats open and animal demonstrations and keeper talks scheduled through the evening. The Mountaineer Sky Ride runs weather permitting, and the nightly Centennial Drone Show launches at 7:30 p.m., also weather permitting. Giraffe and budgie feedings run as paid add-ons, and Grizzly Grill, Cozy Goat, Pizza with a View and Longneck Café stay open for dinner.",
         "The show has a new trophy to justify the trip. Electric Safari placed third in USA TODAY's 10Best reader poll for best zoo lights in 2026, extending a run in which the display has finished top three for six straight years. One thing to know before Christmas Day: Santa's visits in Safari Lodge ended December 23, so the man himself is not on the list for the rest of the run.",
         "Practical notes for a mountain night in December: member early entry runs 4 to 5 p.m., general admission entry windows run 5 to 7:30 p.m., and everything wraps by 8:30. Paths can be icy after dark, so warm layers, gloves and grippy shoes earn their place, and the drive up Cheyenne Mountain gets slick when snow moves through."
       ],
@@ -5985,7 +5990,7 @@
       "body": [
         "If tomorrow's plan is someone else's kitchen, the options in the Springs break into three groups: the chains that never close, the hotel and resort tables taking reservations, and everything else that isn't opening at all. The Gazette counted eight spots with availability for Christmas Day in a guide published December 16, and OpenTable lists 10 Christmas Day dining experiences in Colorado Springs, so the pickings are real but not wide.",
         "The chains are the safe bet. Waffle House runs every day of the year and keeps most locations around the clock, per holiday guides published this week. Denny's is open at most U.S. locations, though franchise owners set the final schedule, and IHOP keeps most stores open with varying hours; the Southgate IHOP at 2290 Southgate Road, Colorado Springs, CO 80906 (719-635-0777) is listed for 24-hour service. Hours can still differ by store, so a quick call beats a surprise dark dining room.",
-        "The headline change this year is P.F. Chang's: for the first time in its history, the chain opens nationwide on Christmas Day, from 2 to 9 p.m., with a three-course holiday meal starting at $30 per person at participating locations and reservations recommended. Further up the price ladder, Fogo de Ch\u00e3o, Ruth's Chris, Morton's and Red Lobster take dinner guests on December 25.",
+        "The headline change this year is P.F. Chang's: for the first time in its history, the chain opens nationwide on Christmas Day, from 2 to 9 p.m., with a three-course holiday meal starting at $30 per person at participating locations and reservations recommended. Further up the price ladder, Fogo de Chão, Ruth's Chris, Morton's and Red Lobster take dinner guests on December 25.",
         "Locally, Cheyenne Mountain Resort's Mountain View Restaurant is open Christmas Day with a buffet built for the holiday: a carving station with lamb, prime rib and spiral ham, a cold station with shrimp and salmon, and a brunch station with waffles, omelets and eggs benedict. It runs $110 for adults, $50 for children 5 to 11, and kids 4 and under eat free, per the resort's listing in the Gazette's guide.",
         "Know who's closed so you don't circle an empty parking lot: Chick-fil-A shuts on Christmas Day so its teams can spend the day with family, Olive Garden closes at 8 p.m. on Christmas Eve and stays closed Christmas Day, and Cracker Barrel had not posted 2026 holiday hours as of December 22, though it closed on Christmas Day last year. McDonald's, Starbucks and Dunkin' vary store by store, so the app or the door sign is the final word."
       ],
@@ -6263,7 +6268,7 @@
         "frontier"
       ],
       "title": "Helen Hunt Falls runs all winter: the free waterfall, the 5-to-9 gates and the icy truth",
-      "dek": "North Cheyenne Ca\u00f1on stays open through the cold months, with winter hours at Starsmore and locked gates at 9 p.m.",
+      "dek": "North Cheyenne Cañon stays open through the cold months, with winter hours at Starsmore and locked gates at 9 p.m.",
       "writer": "Owen Brooks",
       "date": "December 24, 2026",
       "read": 4,
@@ -6275,9 +6280,9 @@
         "winter"
       ],
       "body": [
-        "The waterfalls don't take the winter off. Helen Hunt Falls, the free waterfall at the end of North Cheyenne Ca\u00f1on Park, is open all winter, and the city keeps the gates at the park entrance open daily from 5 a.m. to 9 p.m. through April 30. When the park closes each evening, the gates on North Cheyenne Ca\u00f1on Road near the Starsmore Visitor and Nature Center and at the north end of Gold Camp Road are locked.",
-        "Getting there is straightforward: from the park entrance, North Cheyenne Ca\u00f1on Road climbs about 2.5 miles up the canyon to a parking lot at the base of the falls. The falls are visible right from the lot, a short walk leads to the bridge across the top, and hikers who keep going are rewarded with Silver Cascade Falls and a view over the canyon. Winter makes one rule matter more than usual: no buses, RVs or oversized vehicles are allowed on the canyon road.",
-        "The Starsmore Visitor and Nature Center at the park entrance, 2120 S Cheyenne Ca\u00f1on Road, runs on winter hours Tuesday through Sunday, 9 a.m. to 3 p.m.; questions go to (719) 385-6086. Roughly 450,000 people visit the park in a year, and winter is when the number thins out enough to hear the creek.",
+        "The waterfalls don't take the winter off. Helen Hunt Falls, the free waterfall at the end of North Cheyenne Cañon Park, is open all winter, and the city keeps the gates at the park entrance open daily from 5 a.m. to 9 p.m. through April 30. When the park closes each evening, the gates on North Cheyenne Cañon Road near the Starsmore Visitor and Nature Center and at the north end of Gold Camp Road are locked.",
+        "Getting there is straightforward: from the park entrance, North Cheyenne Cañon Road climbs about 2.5 miles up the canyon to a parking lot at the base of the falls. The falls are visible right from the lot, a short walk leads to the bridge across the top, and hikers who keep going are rewarded with Silver Cascade Falls and a view over the canyon. Winter makes one rule matter more than usual: no buses, RVs or oversized vehicles are allowed on the canyon road.",
+        "The Starsmore Visitor and Nature Center at the park entrance, 2120 S Cheyenne Cañon Road, runs on winter hours Tuesday through Sunday, 9 a.m. to 3 p.m.; questions go to (719) 385-6086. Roughly 450,000 people visit the park in a year, and winter is when the number thins out enough to hear the creek.",
         "An extensive trail system runs through the park for hikers, bikers and runners, and dogs are welcome on a leash. Ice is the real hazard this time of year: the shaded stretches of trail along the creek stay iced over even on a sunny day, so traction matters on the walk up to the falls bridge.",
         "Plan the drive while there's light. The canyon road is narrow and shaded, and with the gates locked at 9 p.m. sharp, a late-afternoon start is the safe version of the trip."
       ],
@@ -9228,7 +9233,7 @@
         "Health inspectors cited the dining area at the Colorado Springs Airport for multiple food safety violations during a routine inspection on Wednesday, Dec. 16, FOX21 reported Dec. 25, a warning worth noting for holiday travelers passing through the airport.",
         "The inspection found staff members were not washing their hands properly and handled ready-to-eat food without gloves, along with improper glove use. Inspectors also found chicken stored at 50 degrees and ranch dressing at 48 degrees, both above safe cold-holding temperatures; the station reported both were thrown away.",
         "Two of the facility's sinks were found linked directly to sewage lines, and inspectors noted there was no tool on site to measure dishwasher temperatures, which inspectors use to verify sanitizing heat.",
-        "SSP America, the company that manages the airport's dining facility, addressed the findings in a statement to FOX21. \u201cWe take these findings seriously and are committed to meeting food safety standards for the travelers and airport employees we serve,\u201d the company said. \u201cAll issues were addressed immediately and continue to be monitored.\u201d",
+        "SSP America, the company that manages the airport's dining facility, addressed the findings in a statement to FOX21. “We take these findings seriously and are committed to meeting food safety standards for the travelers and airport employees we serve,” the company said. “All issues were addressed immediately and continue to be monitored.”",
         "SSP America also said the dining area received a nearly perfect score from an independent safety auditor the week before the inspection. The inspection was the source for all details in this report; no closure or fine was reported."
       ]
     },
@@ -10126,7 +10131,7 @@
         "The idea behind the tournament is population control, not trophies. Lake trout shorter than 24 inches eat the largest share of the roughly 3.5 million kokanee salmon fry CPW stocks in Blue Mesa each year, so the tournament pays anglers for harvesting them. Around 7,000 lake trout are taken from the reservoir annually; after the 2026 tournament, CPW estimated the lake trout population 11 inches and longer at about 16,000, down from roughly 20,000 the year before.",
         "The $10,000 cash purse is split two ways. The four anglers who turn in the most heads take the biggest checks: $3,000 for first place, $1,500 for second, $1,000 for third and $500 for fourth. The remaining $4,000 goes out as a raffle, with each head turned in earning one entry and each draw paying $200 across 20 draws. Every angler who turns in a head has a shot at at least $200, and each angler can claim up to two prizes.",
         "Heads go to one of three collection points at the reservoir, at Elk Creek, Iola and Fork marinas, or to CPW's Gunnison and Montrose offices. The rules: fish must be caught legally by licensed anglers, heads can't be pooled or handed to other anglers, and all fish must be prepared for consumption. Only lake trout 24 inches or smaller count for the tournament, though larger fish can still be kept; there's no daily bag limit on lake trout under 32 inches, with one over 32 inches allowed per day.",
-        "Last winter was a dud: warm conditions left only 1,018 heads turned in by 46 anglers, down from 2,770 heads and 81 anglers in 2025. This year the reservoir is just 24 percent full despite rising 16 feet since October, and CPW aquatic biologist Giulio Del Piccolo said recent cold has ice starting to form. \u201cWe are really hoping to get good ice this year,\u201d he said. CPW's standing ice advice applies on Blue Mesa as anywhere: never go onto the ice alone, and remember no agency certifies ice as safe, so test thickness as you go."
+        "Last winter was a dud: warm conditions left only 1,018 heads turned in by 46 anglers, down from 2,770 heads and 81 anglers in 2025. This year the reservoir is just 24 percent full despite rising 16 feet since October, and CPW aquatic biologist Giulio Del Piccolo said recent cold has ice starting to form. “We are really hoping to get good ice this year,” he said. CPW's standing ice advice applies on Blue Mesa as anywhere: never go onto the ice alone, and remember no agency certifies ice as safe, so test thickness as you go."
       ],
       "pub": "2026-12-26T17:11:38Z",
       "upd": "2026-12-26T17:11:38Z"
@@ -10251,11 +10256,11 @@
         "sports"
       ],
       "body": [
-        "DENVER \u2014 The Broncos' fourth-quarter magic ran out on Christmas. Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining Friday at Empower Field at Mile High, and the Buffalo Bills left with a 24-20 win that snapped Denver's NFL-record run of 18 consecutive victories in one-score games.",
-        "The game followed both teams' season-long script of slow starts. Buffalo led 10-6 at halftime on Allen's 5-yard touchdown pass to tight end Dalton Kincaid and Tyler Bass's 43-yard field goal, while Wil Lutz's two field goals \u2014 from 23 and 27 yards \u2014 came after the Broncos stalled inside the Buffalo 10 twice. Denver's first opening-drive touchdown in more than a year nearly arrived, but Courtland Sutton dropped one pass in the shadowed end zone and Evan Engram didn't see another.",
+        "DENVER — The Broncos' fourth-quarter magic ran out on Christmas. Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining Friday at Empower Field at Mile High, and the Buffalo Bills left with a 24-20 win that snapped Denver's NFL-record run of 18 consecutive victories in one-score games.",
+        "The game followed both teams' season-long script of slow starts. Buffalo led 10-6 at halftime on Allen's 5-yard touchdown pass to tight end Dalton Kincaid and Tyler Bass's 43-yard field goal, while Wil Lutz's two field goals — from 23 and 27 yards — came after the Broncos stalled inside the Buffalo 10 twice. Denver's first opening-drive touchdown in more than a year nearly arrived, but Courtland Sutton dropped one pass in the shadowed end zone and Evan Engram didn't see another.",
         "Bo Nix flipped the game early in the fourth quarter, hitting Pat Bryant on a 2-yard scoring toss and keeping the ball himself on the 2-point conversion for a 17-10 lead. Allen answered by driving the Bills 71 yards in 14 plays, finding Khalil Shakir in the back of the end zone for the tying touchdown with 3:35 remaining. The Broncos went three-and-out for the first time all afternoon, and Bills returner Greg Dortch coughed up the ball after a 17-yard return, and Denver nudged back ahead 20-17 with a late field goal.",
-        "Then Allen closed it. Operating from his own 37 on a three-play, 63-yard drive, he stepped up and hit Moore \u2014 who briefly left the game earlier in the second half with a hyperextended left knee \u2014 on a perfect deep throw against cornerback Ja'Quan McMillian, the hero of last year's playoff game between these teams. \"I know it's a field goal to tie but let's go for the win,\" Bills coach Joe Brady said. \"And Josh obviously made an incredible play.\" Allen said afterward, \"being in the fourth quarter on Christmas Day, down a score, throw a bomb touchdown \u2014 that's literally what dreams are made of.\"",
-        "Denver got one last chance, and Nix quickly moved the Broncos into Buffalo territory. But Bryant \u2014 who finished with 10 catches for 131 yards and a touchdown \u2014 fumbled after an 8-yard catch while fighting for extra yards, and Bills safety Amani Hooker recovered at the Buffalo 23 with seconds left. The Bills improved to 13-2 and can lock up the AFC's No. 1 seed Sunday if Dallas beats or ties Jacksonville; the best the Broncos (11-4) can now do is the conference's No. 2."
+        "Then Allen closed it. Operating from his own 37 on a three-play, 63-yard drive, he stepped up and hit Moore — who briefly left the game earlier in the second half with a hyperextended left knee — on a perfect deep throw against cornerback Ja'Quan McMillian, the hero of last year's playoff game between these teams. \"I know it's a field goal to tie but let's go for the win,\" Bills coach Joe Brady said. \"And Josh obviously made an incredible play.\" Allen said afterward, \"being in the fourth quarter on Christmas Day, down a score, throw a bomb touchdown — that's literally what dreams are made of.\"",
+        "Denver got one last chance, and Nix quickly moved the Broncos into Buffalo territory. But Bryant — who finished with 10 catches for 131 yards and a touchdown — fumbled after an 8-yard catch while fighting for extra yards, and Bills safety Amani Hooker recovered at the Buffalo 23 with seconds left. The Bills improved to 13-2 and can lock up the AFC's No. 1 seed Sunday if Dallas beats or ties Jacksonville; the best the Broncos (11-4) can now do is the conference's No. 2."
       ],
       "pub": "2026-12-26T19:05:36Z",
       "upd": "2026-12-26T19:05:36Z"
