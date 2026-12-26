@@ -99,6 +99,42 @@
   },
   "articles": [
     {
+      "slug": "dry-gusty-sunday-fire-danger-i25",
+      "category": "weather",
+      "counties": [
+        "El Paso",
+        "Pueblo"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Dry, gusty Sunday lifts fire danger along the I-25 corridor",
+      "dek": "Sunday turns milder with west gusts near 30 mph and humidity in the 20s, conditions that can lift fire danger in grassy stretches south of the Springs. No watches or warnings were in effect Saturday afternoon.",
+      "writer": "Sarah Jenkins",
+      "date": "December 26, 2026",
+      "read": 3,
+      "image": "/assets/news/news-redflag.jpg",
+      "tags": [
+        "fire danger",
+        "weather",
+        "I-25",
+        "Pueblo",
+        "Colorado Springs",
+        "wind",
+        "colorado"
+      ],
+      "body": [
+        "Sunday looks like the mildest day of the holiday weekend along the central I-25 corridor, and it comes with a trade-off: dry air and a stiff westerly wind. Forecasts show sunny skies with highs near 52 degrees in Colorado Springs and near 56 in Pueblo, with west gusts around 30 mph and humidity dropping into the 20s and low 30s.",
+        "That mix of dry air, breeze and cured winter grasses can lift fire danger in grassy stretches of the corridor, especially south toward Pueblo, where weekend brush fires like Christmas night's near Falcon have shown how fast fire can move. As of Saturday afternoon, no red flag warnings or fire weather watches were in effect for the region, and forecasters had not issued any fire weather products for Sunday.",
+        "Travelers will notice the wind more than anything. Drivers of high-profile vehicles and anyone towing a trailer should watch for gusty west crosswinds on I-25, U.S. 24 and U.S. 50 on Sunday. Roads themselves stay dry, and no closures were reported along the corridor.",
+        "Monday stays sunny but calmer and cooler, with highs in the mid-40s around the Springs and light wind. Clouds build back in Tuesday and Wednesday with only a slight chance of rain or snow, and highs slip back into the 40s.",
+        "Conditions can change quickly in winter wind events. Check for updated warnings before any burning, and keep an eye on smoke or flames from area roads. AxxPOC will update this story if fire weather products are issued."
+      ],
+      "pub": "2026-12-26T21:34:41Z",
+      "upd": "2026-12-26T21:34:41Z"
+    },
+    {
       "slug": "pennys-peak-view-grass-fire-evacuations-lifted",
       "category": "public-safety",
       "counties": [
@@ -10447,5 +10483,5 @@
       ]
     }
   ],
-  "updated": "2026-12-26T21:18:21Z"
+  "updated": "2026-12-26T21:34:41Z"
 }
