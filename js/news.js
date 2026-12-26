@@ -30,8 +30,8 @@ function card(a){
     art.style.display='none';f.style.display='';f.innerHTML='';
     var list=D.articles.slice().reverse().filter(function(a){
       if(Q.cat!=='all'&&a.category!==Q.cat)return false;
-      if(Q.st!=='all'&&a.station.indexOf(Q.st)<0)return false;
-      if(Q.q){var hay=(a.title+' '+a.dek+' '+a.writer+' '+a.counties.join(' ')+' '+(a.tags||[]).join(' ')+' '+a.body.join(' ')).toLowerCase();
+      if(Q.st!=='all'&&(a.station||[]).indexOf(Q.st)<0)return false;
+      if(Q.q){var hay=(a.title+' '+a.dek+' '+a.writer+' '+((a.counties||[]).join(' '))+' '+((a.tags||[]).join(' '))+' '+(Array.isArray(a.body)?a.body.join(' '):String(a.body||''))).toLowerCase();
         return Q.q.toLowerCase().split(/\s+/).every(function(w){return hay.indexOf(w)>=0})}
       return true;
     });
@@ -51,14 +51,14 @@ function card(a){
   function article(a){
     var f=document.getElementById('news-feed'),art=document.getElementById('news-article');
     f.style.display='none';art.style.display='';art.innerHTML='';
-    var body=a.body.map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
+    var bl=Array.isArray(a.body)?a.body:[String(a.body||'')];var body=bl.map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
     var au=location.origin+location.pathname+'#/'+a.slug;
     var share='<div class="newsshare"><strong>Share</strong><button type="button" class="sbtn s-share" data-t="'+esc(a.title)+'" data-u="'+esc(au)+'">Share</button><button type="button" class="sbtn s-copy" data-u="'+esc(au)+'">Copy link</button><a class="sbtn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+encodeURIComponent(a.title)+'&url='+encodeURIComponent(au)+'">X</a><a class="sbtn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(au)+'">Facebook</a></div>';
     var ups='';if(a.updates&&a.updates.length){ups='<div class="newsupdates"><h2>Updates</h2>'+a.updates.map(function(u){return '<div class="newsupd"><strong>'+esc(u.ts||'')+'</strong><p>'+esc(u.text||'')+'</p></div>'}).join('')+'</div>'}
     function fmtT(v){var t=new Date(v);return isNaN(t)?esc(v||''):t.toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'})}
     var updTs=a.upd||a.pub||a.pub||'';
     var foot='<div class="artmeta">Published '+fmtT(a.pub||'')+(updTs?' &middot; Last updated '+fmtT(updTs):'')+'</div>';
-    var rel=D.articles.filter(function(x){return x.slug!==a.slug&&(x.category===a.category||x.station.some(function(s){return a.station.indexOf(s)>=0}))}).slice(-3).reverse();
+    var rel=D.articles.filter(function(x){return x.slug!==a.slug&&(x.category===a.category||(x.station||[]).some(function(s){return (a.station||[]).indexOf(s)>=0}))}).slice(-3).reverse();
     art.innerHTML='<a href="#" class="newsback">&larr; All stories</a>'+
       '<div class="newsmeta"><span class="newscat c-'+esc(a.category)+'">'+esc(CATN[a.category]||a.category)+'</span><span>'+esc(a.date)+'</span><span>'+a.read+' min read</span>'+'</div>'+
       '<h1>'+esc(a.title)+'</h1><p class="newsdek">'+esc(a.dek)+'</p>'+byline(a)+
