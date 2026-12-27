@@ -99,6 +99,42 @@
   },
   "articles": [
     {
+      "slug": "aiken-audubon-free-birding-field-trips",
+      "category": "events",
+      "counties": [
+        "El Paso",
+        "Pueblo",
+        "Park"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Birding with backup: Aiken Audubon's free field trips turn the Pikes Peak region into a group sport",
+      "dek": "The Colorado Springs nonprofit runs volunteer-led birding walks year round, and January alone has six of them, from a New Year's Day trip to Lake Pueblo to a rosy-finch run in Park County. Beginners can just show up.",
+      "writer": "sarah",
+      "date": "December 26, 2026",
+      "read": 3,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "Aiken Audubon Society",
+        "birding",
+        "field trips",
+        "Colorado Springs",
+        "Pikes Peak",
+        "free events",
+        "New Year's Day",
+        "colorado"
+      ],
+      "pub": "2026-12-27T03:10:57Z",
+      "body": [
+        "Birding has a reputation as a solitary hobby, but a Colorado Springs nonprofit is making it a group sport, and the price of admission is zero. The Aiken Audubon Society, which promotes the study and conservation of birds of the Pikes Peak region, runs free field trips led by volunteer birders, and its January calendar alone holds six outings.",
+        "The trips go to places most locals drive past: past walks have visited Evergreen Cemetery for Halloween birding and Cross Creek Regional Park in Fountain, where the group circled Hale Reservoir, a small pond that turned out to be a bonanza of waterfowl. Newcomers are welcome at every level, and leaders often loan out binoculars and scopes. 'People can just show up if they've never birded before,' field trip organizer Meredith Nash-Martin told The Gazette. 'The best thing to bring is curiosity, even if you think you have all the strategies down on how to find birds in the area.'",
+        "January's lineup starts big: a daylong New Year's Day trip to Lake Pueblo State Park, co-hosted with the Denver Field Ornithologists. On Friday, Jan. 2, the group heads to Park County for one of winter's strangest spectacles, flocks of rosy-finches gathered around the feeders at the cabin of Aiken's volunteers. On Saturday, Jan. 23, the destination is Bear Creek Nature Center to look for winter birds.",
+        "Each trip is listed with a difficulty rating, a Goldilocks-style scale that matches the hike or walk and the time commitment to the birder, and some outings are capped at a small number of participants. Nash-Martin aims to keep at least one walk on the books every month, and spots fill through the group's mailing list. The calendar and sign-ups live at aikenaudubon.com."
+      ]
+    },
+    {
       "slug": "treecycle-christmas-tree-recycling-el-paso-county",
       "category": "community",
       "counties": [
@@ -11034,5 +11070,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T02:34:36Z"
+  "updated": "2026-12-27T03:10:57Z"
 }
