@@ -11378,7 +11378,43 @@
       ],
       "pub": "2026-12-27T03:56:28Z",
       "upd": "2026-12-27T03:58:40Z"
+    },
+    {
+      "slug": "falcon-pennys-peak-grass-fire-evacuations-lifted",
+      "category": "public-safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Evacuations lifted after 79-acre grass fire southeast of Falcon on Christmas night",
+      "dek": "Crews from Ellicott, Schriever Space Force Base and Cimarron Hills contained the blaze in the 3000 block of Penny's Peak View. No homes or lives were lost, and residents were allowed home just before 1 a.m.",
+      "writer": "Owen Brooks",
+      "date": "December 26, 2026",
+      "read": 4,
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "grass fire",
+        "Falcon",
+        "Ellicott Fire Protection District",
+        "evacuation",
+        "Peak Alert",
+        "El Paso County",
+        "Schriever Space Force Base",
+        "colorado"
+      ],
+      "pub": "2026-12-27T05:22:39Z",
+      "upd": "2026-12-27T05:22:39Z",
+      "body": [
+        "A grass fire that broke out Christmas night southeast of Falcon is out, and everyone who was told to leave is back home. The fire started in the 3000 block of Penny's Peak View and burned 79 acres before crews knocked it down, according to the Ellicott Fire Protection District.",
+        "The first crews arrived at 10:51 p.m. Friday and found the fire spreading to the south and east. Fire officials ordered residents just before 11:45 p.m. to evacuate the area south of Kevin's View, west of North Peyton Highway, north of Colorado 94 and east of Centennial Mesa View, issuing the notice as a Peak Alert.",
+        "Ellicott firefighters were joined by crews from Schriever Space Force Base and the Cimarron Hills fire departments, with assistance from the El Paso County Sheriff's Office and surrounding departments. Other units that were rolling were canceled before they arrived. \"Through coordinated firefighting efforts, crews successfully contained the fire,\" the district said in a social media post.",
+        "About an hour after crews arrived, the fire was knocked down, and the all clear on Peak Alert came just before 1 a.m., letting residents return home. No homes or lives were lost in the fire, fire officials said.",
+        "Crews will keep returning to the scene through the day to monitor conditions and check for remaining hot spots. Fire officials had not announced what sparked the blaze as of Saturday evening; the district's post credited coordinated firefighting for the contain."
+      ]
     }
   ],
-  "updated": "2026-12-27T04:53:05Z"
+  "updated": "2026-12-27T05:22:39Z"
 }
