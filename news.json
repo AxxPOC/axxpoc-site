@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "cspd-parent-strikes-officer-timberview-arrest",
+      "category": "crime",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado Springs parent arrested after striking an officer during a child abuse investigation",
+      "dek": "Police say a 38-year-old parent struck an officer who had just told her she was detained at a home on Timberview Point Friday night. The officer was hurt but finished the shift.",
+      "writer": "Naomi Kim",
+      "date": "December 26, 2026",
+      "read": "1 min",
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "crime",
+        "colorado springs",
+        "police",
+        "el paso county",
+        "arrest"
+      ],
+      "pub": "2026-12-27T15:02:36Z",
+      "upd": "2026-12-27T15:02:36Z",
+      "body": [
+        "Colorado Springs police arrested a 38-year-old parent Friday night after she struck an officer during a child abuse investigation at a home in the 4300 block of Timberview Point, according to the Colorado Springs Police Department.",
+        "Officers went to the home at about 9:25 p.m. Friday to investigate a report of child abuse. When they arrived, a minor child left the house and spoke with one officer while another officer contacted the parent, identified as Kelli Chavez, according to the department's account.",
+        "Police said Chavez refused to speak further with officers and went back inside the house. A few seconds later she came back outside and demanded her child, police said.",
+        "Officers told Chavez she was detained, and police said she immediately turned and struck an officer. Officers restrained her and placed her under arrest.",
+        "The officer sustained a bodily injury but was able to complete the shift, according to police. The department's account did not list charges or booking details, and the investigation remains active."
+      ]
+    },
+    {
       "slug": "greenwood-village-arapahoe-clinton-hit-and-run-manhunt",
       "category": "crime",
       "counties": [
@@ -12386,5 +12419,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T14:26:00Z"
+  "updated": "2026-12-27T15:02:36Z"
 }
