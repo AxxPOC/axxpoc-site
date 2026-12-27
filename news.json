@@ -99,6 +99,36 @@
   },
   "articles": [
     {
+      "slug": "east-pikes-peak-pedestrian-joshua-dial-identified",
+      "category": "traffic",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Coroner identifies pedestrian killed in November East Pikes Peak Avenue crash",
+      "dek": "The El Paso County Coroner's Office has named 43-year-old Joshua Dial, who died in the Nov. 9 crash near Ruskin Drive. Police are still investigating.",
+      "writer": "Owen Brooks",
+      "date": "December 27, 2026",
+      "read": 4,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "traffic",
+        "colorado springs",
+        "cspd",
+        "crash"
+      ],
+      "body": [
+        "COLORADO SPRINGS, Colo. (AxxPOC) — The El Paso County Coroner's Office has identified the pedestrian killed in a November traffic crash on East Pikes Peak Avenue as 43-year-old Joshua Dial. The Colorado Springs Police Department announced the identification this week while its investigation into the crash remains open and active.",
+        "According to CSPD, officers responded around 9:48 p.m. on Nov. 9 to a vehicle-versus-pedestrian crash on East Pikes Peak Avenue near Ruskin Drive. The El Paso County Coroner's Office later identified the man who died as Dial.",
+        "Police say their initial investigation determined the vehicle was traveling eastbound on East Pikes Peak Avenue when it struck Dial in the roadway. CSPD has not released further details about the driver or the circumstances, and the investigation remains open.",
+        "It is the second pedestrian-crash identification CSPD announced this week. On Dec. 23, the coroner's office identified 47-year-old Steven Smith as the man killed in a separate Nov. 17 crash at East Woodmen Road and Rangewood Drive, which AxxPOC previously reported.",
+        "Anyone with information about the East Pikes Peak Avenue crash, or who witnessed it, is asked to call CSPD at (719) 444-7000. Tipsters who wish to remain anonymous can call the Crime Stoppers Tip Line at (719) 634-7867 or 1-800-222-8477."
+      ]
+    },
+    {
       "slug": "aurora-akron-st-home-invasion-nine-gunpoint",
       "category": "crime",
       "counties": [
@@ -11676,5 +11706,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T07:39:17Z"
+  "updated": "2026-12-27T08:17:28Z"
 }
