@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "fort-carson-soldier-not-guilty-insanity-k9-roam",
+   "category": "crime",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Fort Carson soldier found not guilty by reason of insanity in K-9 Roam stabbing",
+   "dek": "An El Paso County judge ruled Anthony Bryant was insane when he stabbed Colorado Springs police K-9 Roam three times in 2025. Roam lost a leg and was forced into retirement.",
+   "writer": "Sarah Jenkins",
+   "date": "December 27, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "crime",
+    "colorado springs",
+    "police",
+    "k-9",
+    "el paso county",
+    "courts"
+   ],
+   "pub": "2026-12-27T16:09:18Z",
+   "upd": "2026-12-27T16:09:18Z",
+   "body": [
+    "A Fort Carson soldier charged in the near-fatal stabbing of Colorado Springs police K-9 Roam was insane at the time of the incident, an El Paso County judge has ruled. Court records from a Dec. 9 hearing show El Paso County District Judge Erin Sokol found Anthony Bryant, 38, not guilty by reason of insanity after reviewing a psychiatric evaluation performed by a doctor in November.",
+    "Bryant has been transferred from the El Paso County jail to the Colorado Mental Health Institute at Pueblo, where a court order states he will be kept and cared for until he is eligible for release by Sokol.",
+    "The ruling drew a sharp response from Colorado Springs Police Chief Adrian Vasquez, who called it disappointing and frustrating in a statement. \"(Roam) nearly lost his life. He did lose a leg and was forced into retirement from police service,\" Vasquez wrote. \"This was not an insignificant incident. It was a violent encounter that put the life of a police service dog at risk and had a lasting impact on the officers who were there and our department as a whole.\"",
+    "The incident unfolded in October 2025, when police said Bryant barricaded himself inside a residence in the 7400 block of Gorgeted Quail Road. While authorities attempted to detain him on a warrant related to a burglary, Bryant stabbed Roam three times, in the neck, head and abdomen. The K-9 underwent surgery and several blood transfusions and lost his left hind leg.",
+    "Prosecutors charged Bryant with obstruction, resisting arrest and attempted felony aggravated cruelty to law enforcement animals. According to his arrest papers, he appeared to be suffering from hallucinations and delusions. The affidavit states Bryant expressed remorse for harming Roam and told police he stabbed the dog out of concern for his own body.",
+    "At the time of the incident, Bryant was a sergeant first class stationed at Fort Carson with the Army's 10th Special Forces Group, Gazette news partner KOAA reported, with almost 17 years of service. Fort Carson would not confirm his current status because its public affairs officers were on leave for the holidays."
+   ]
+  },
+  {
    "slug": "cspd-serendipity-cir-fatal-shooting-arrest",
    "category": "crime",
    "counties": [
@@ -12488,5 +12523,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T15:52:47Z"
+ "updated": "2026-12-27T16:09:18Z"
 }
