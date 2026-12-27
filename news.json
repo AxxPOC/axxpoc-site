@@ -99,6 +99,67 @@
   },
   "articles": [
     {
+      "slug": "saguache-moffat-christmas-day-murder-arrest",
+      "category": "crime",
+      "counties": [
+        "Saguache"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "19-year-old charged with Christmas Day murder in Moffat",
+      "dek": "Marcus O'Cana, 19, was arrested at the scene of a Christmas Day shooting in Moffat that killed 24-year-old Isiah Wellman-Wheeler, the Saguache County Sheriff's Office says. He is being held on a $1 million bond.",
+      "writer": "Sarah Jenkins",
+      "date": "December 26, 2026",
+      "read": 3,
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "crime",
+        "saguache county",
+        "moffat",
+        "shooting",
+        "christmas day",
+        "arrest"
+      ],
+      "body": [
+        "SAGUACHE COUNTY, Colo. (AxxPOC) — A 19-year-old is facing a murder charge after a Christmas Day shooting in the small town of Moffat, and the Saguache County Sheriff's Office says he was arrested before he ever left the scene.",
+        "Sheriff's officials said a 9-1-1 caller reported the shooting at 1:35 p.m. Thursday, Dec. 25. Deputies arrived to find 24-year-old Isiah Wellman-Wheeler with a gunshot wound, already receiving treatment from EMS on scene. He later died from his injuries.",
+        "The sheriff's office announced Saturday that 19-year-old Marcus O'Cana was charged with the shooting. Deputies say O'Cana was arrested at the scene after being restrained by witnesses.",
+        "O'Cana is being held in the Saguache County Jail on a $1 million bond. The sheriff's office says the Colorado Bureau of Investigation is helping with the criminal investigation."
+      ]
+    },
+    {
+      "slug": "denver-garfield-lake-missing-teen-body-found",
+      "category": "public-safety",
+      "counties": [
+        "Denver"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Family identifies body found in icy Denver lake as missing 17-year-old",
+      "dek": "Police were called to Garfield Lake Park in southwest Denver on Saturday morning after someone spotted a body in the partially frozen lake. Family members say the teen is Marco Jesus Valdez-Arcos, 17, who had been missing since Dec. 17.",
+      "writer": "Naomi Kim",
+      "date": "December 26, 2026",
+      "read": 3,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "public-safety",
+        "denver",
+        "garfield lake park",
+        "missing teen",
+        "ice safety"
+      ],
+      "body": [
+        "DENVER (AxxPOC) — Denver police are investigating after a body was spotted Saturday morning in the partially frozen lake at Garfield Lake Park in southwest Denver, and family members at the scene say the teen in the water is a 17-year-old who had been missing for more than a week.",
+        "Officers were called to the park, which includes a small lake, after someone spotted a body wearing a red jacket in the water. The lake is partially frozen over after recent frigid temperatures, but it is not yet known whether the teen fell through the ice or died of another cause.",
+        "Family members at the scene told CBS Colorado that the 17-year-old is Marco Jesus Valdez-Arcos, who had been missing since Dec. 17. The Denver Police Department has not confirmed the identification and has released little else, saying only that it is investigating an outside death in the 3500 block of Mississippi Avenue.",
+        "The Denver Office of the Medical Examiner will release the cause of death at a later time."
+      ]
+    },
+    {
       "slug": "east-pikes-peak-pedestrian-joshua-dial-identified",
       "category": "traffic",
       "counties": [
@@ -11707,5 +11768,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T08:38:37Z"
+  "updated": "2026-12-27T08:51:09Z"
 }
