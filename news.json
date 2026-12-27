@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "wackadoo-brewery-free-christmas-meal-veteran",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "A free Christmas table for anyone alone: veteran-owned Wackadoo Brewing keeps its holiday meal tradition going",
+   "dek": "Steven Fuller, a former Army infantryman, opened his Centennial Boulevard brewery for a free Christmas dinner, part of an annual tradition of feeding those who would otherwise spend the holiday alone.",
+   "writer": "Naomi Kim",
+   "date": "December 26, 2026",
+   "read": 3,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "Wackadoo Brewing",
+    "veteran",
+    "Christmas meal",
+    "Colorado Springs",
+    "community",
+    "Centennial Boulevard"
+   ],
+   "pub": "2026-12-27T04:37:00Z",
+   "upd": "2026-12-27T04:37:00Z",
+   "body": [
+    "Wackadoo Brewing on Centennial Boulevard opened its doors on Christmas Day for a free holiday meal, continuing an annual tradition of making sure nobody in the Springs spends the holiday alone.",
+    "The brewery's founder, Steven Fuller, served 14 years in the Army infantry and completed three tours in Iraq. He says opening the brewery was another way to keep serving others after the military, and the Christmas table has become part of that mission.",
+    "“We're supposed to be a community center. It's a place where people can come hang out, be social, meet new friends,” Fuller told KOAA News5. The meal is open to everyone, including those without family nearby and people who would otherwise sit down to a holiday with no one.",
+    "In past years the feast has run to 40 pounds of turkey, three honey-roasted hams and tables of pies and cupcakes, and it has drawn veterans, newcomers to the city and anyone facing the holidays without relatives around.",
+    "The mission does not stop when the holidays end. Wackadoo stays open year-round as a gathering spot, and Fuller says the goal is the same on any given week: give people a place to connect."
+   ]
+  },
+  {
    "slug": "cdot-message-signs-cameras-takeover-springs",
    "category": "traffic",
    "counties": [
@@ -11275,5 +11309,5 @@
    "upd": "2026-12-27T03:58:40Z"
   }
  ],
- "updated": "2026-12-27T04:17:07Z"
+ "updated": "2026-12-27T04:37:00Z"
 }
