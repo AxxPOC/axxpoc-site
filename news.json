@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "peak-vista-sliding-scale-health-care",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "No insurance? Peak Vista still takes you: the Pikes Peak region's largest community health center runs on a sliding fee scale",
+      "dek": "Peak Vista is a nonprofit federally qualified health center serving more than 90,000 patients across the Pikes Peak region, with care for all ages regardless of ability to pay. Call (719) 632-5700 to enroll or book.",
+      "writer": "Naomi Kim",
+      "date": "December 27, 2026",
+      "read": 3,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "peak vista",
+        "community health center",
+        "sliding fee scale",
+        "colorado springs",
+        "medicaid",
+        "el paso county"
+      ],
+      "body": [
+        "Health care does not stop being necessary when the insurance lapses, and Peak Vista Community Health Centers is built for exactly that situation. Peak Vista is a nonprofit federally qualified health center, which by federal rule means it takes patients regardless of insurance status or ability to pay, and it says it provides high-quality, compassionate care to all patients.",
+        "The organization says it serves more than 90,000 patients through more than 20 outpatient health centers in the Pikes Peak and East Central Plains regions. Services run from medical and dental to behavioral health, for children and adults alike.",
+        "The Sliding Fee Scale Discount Program adjusts what a patient pays based on household income. People can apply in person or by calling Peak Vista's Enrollment Services Department at (719) 344-6889; questions about insurance, payment options or scheduling go to the main number at (719) 632-5700. Medicaid and Medicare are accepted.",
+        "One location to start with is Health Center Downtown at 111 East Las Vegas Street in Colorado Springs. Peak Vista has also opened a Pediatric Walk-In Center for children and young adults from birth through age 21, open Monday through Saturday, 8 a.m. to 8 p.m.",
+        "The AxxPOC Self-Help Center lists Peak Vista in its medical directory at axxpoc.com/selfhelp/peak-vista.html, alongside other local clinics and assistance programs. Contact details there were verified December 2026; if a number does not connect, check peakvista.org."
+      ]
+    },
+    {
       "slug": "diversus-lighthouse-walk-in-crisis-center",
       "category": "safety",
       "counties": [
@@ -13097,5 +13129,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T21:25:32Z"
+  "updated": "2026-12-27T21:36:27Z"
 }
