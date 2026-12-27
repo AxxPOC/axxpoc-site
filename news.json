@@ -12336,7 +12336,54 @@
       ],
       "pub": "2026-12-27T12:26:47Z",
       "upd": "2026-12-27T12:26:47Z"
+    },
+    {
+      "slug": "polis-disaster-aid-expanded-southwest-flooding",
+      "category": "public-safety",
+      "counties": [
+        "Archuleta",
+        "Conejos",
+        "La Plata",
+        "Rio Grande",
+        "Mineral",
+        "Montezuma",
+        "Alamosa",
+        "Dolores",
+        "Hinsdale",
+        "Ouray",
+        "San Juan",
+        "San Miguel"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "FEMA aid widens for southwestern Colorado's fall flooding: Individual Assistance now covers four more counties",
+      "dek": "Gov. Jared Polis said the president amended the major disaster declaration on Dec. 24 to cover the full two weeks of flooding and add Individual Assistance for Archuleta, Conejos, La Plata and Rio Grande counties. Applications open at DisasterAssistance.gov.",
+      "writer": "Sarah Jenkins",
+      "date": "December 27, 2026",
+      "read": 3,
+      "image": "/assets/news/news-redflag.jpg",
+      "tags": [
+        "FEMA",
+        "flood",
+        "disaster declaration",
+        "Gov. Polis",
+        "southwestern Colorado",
+        "Individual Assistance",
+        "colorado"
+      ],
+      "pub": "2026-12-27T14:02:07Z",
+      "upd": "2026-12-27T14:02:07Z",
+      "body": [
+        "Residents of four southwestern Colorado counties can now apply for direct federal flood aid. Gov. Jared Polis announced Dec. 24 that the president amended the previously approved major disaster declaration for southwestern Colorado, extending it to cover the full two weeks of flooding and adding FEMA's Individual Assistance program for Archuleta, Conejos, La Plata and Rio Grande counties.",
+        "The amendment also expands Public Assistance, which helps local governments with debris removal, emergency work and repairs to public facilities, to Conejos, La Plata, Mineral and Montezuma counties. Polis said the state is still reviewing the updates with its federal partners to make sure the region gets the resources it needs to recover.",
+        "Individual Assistance covers damage from the severe storms, flooding, landslides and mudslides that hit between Oct. 22 and Nov. 5, 2026. Polis first declared a disaster emergency on Oct. 22 for Alamosa, Archuleta, Dolores, Hinsdale, La Plata, Mineral, Montezuma, Ouray, Rio Grande, San Juan and San Miguel counties, then amended the declaration on Oct. 23 to add Conejos County after the flooding worsened.",
+        "\"This is wonderful news for flood survivors and Southwest Colorado for Christmas,\" Polis said in the announcement. \"Colorado thanks the President for granting Individual Assistance, providing much needed help to impacted Coloradans.\"",
+        "Individual Assistance means affected residents can qualify for direct financial help to recover: housing assistance for home repair and paying rent, money to replace damaged items such as household appliances, and supportive services including disaster unemployment assistance and crisis counseling. Assistance types run for varying lengths of time, typically two to eighteen months after a disaster; rental assistance, for example, is initially granted for two months and can be extended to eighteen months based on family circumstance.",
+        "The state notes the federal aid is not a substitute for insurance, and residents should keep working with their insurance companies. Eligible residents can apply online at DisasterAssistance.gov or by calling FEMA at 1-800-621-3362."
+      ]
     }
   ],
-  "updated": "2026-12-27T13:46:13Z"
+  "updated": "2026-12-27T14:02:07Z"
 }
