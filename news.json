@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "cdot-message-signs-cameras-takeover-springs",
+   "category": "traffic",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "CDOT taking over Colorado Springs' highway message signs, adding 28 cameras",
+   "dek": "CDOT is taking ownership of 11 aging message signs and installing 28 new traffic cameras along I-25 and US 24 inside Colorado Springs in a yearlong, $4 million partnership with the city. Crews are doing the work at night.",
+   "writer": "Vic Torres",
+   "date": "December 26, 2026",
+   "read": 3,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "CDOT",
+    "message signs",
+    "traffic cameras",
+    "Interstate 25",
+    "US 24",
+    "Colorado Springs",
+    "road project"
+   ],
+   "body": [
+    "The electronic message signs and traffic cameras along Colorado Springs' stretch of Interstate 25 and US 24 are changing hands. The Colorado Department of Transportation is about two weeks into a yearlong project to upgrade or replace the variable message signs and camera poles along both highways inside the city limits, under a partnership with the city that started at the city's request.",
+    "Under the agreement, CDOT will take ownership of 11 message signs and install 28 new closed-circuit traffic cameras, at a cost of $4 million. Many of the existing devices were outdated or no longer working. CDOT says it was unable to use the highway electronics within city limits before, and owning them lets the agency expand the round-the-clock operations of its statewide network.",
+    "The city keeps a hand in the system even after the switch. A city spokesman said Colorado Springs will retain access to the signs and cameras and can coordinate with CDOT to use them when necessary.",
+    "The scope of work is lopsided by design. All of the existing cameras will be removed and replaced, but only about half of the message signs will be: the other half got a technology upgrade last year that made a full replacement unnecessary. CDOT says all of the message signs along I-25 have already been upgraded.",
+    "Drivers will notice crews working at night. Recent work included the message sign on northbound I-25 between the MLK Bypass and the Nevada Avenue/Tejon Street interchange, and a sign on eastbound US 24 (Cimarron Street) just west of 8th Street. Tuesday's snow slowed work on a sign near the Voyager Parkway interchange."
+   ]
+  },
+  {
    "slug": "e470-parker-rollover-arrest-angel-lewis",
    "category": "traffic",
    "counties": [
@@ -11242,5 +11275,5 @@
    "upd": "2026-12-27T03:58:40Z"
   }
  ],
- "updated": "2026-12-27T03:58:40Z"
+ "updated": "2026-12-27T04:17:07Z"
 }
