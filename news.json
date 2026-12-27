@@ -99,6 +99,42 @@
   },
   "articles": [
     {
+      "slug": "cdot-caic-drone-avalanche-mitigation-demo",
+      "category": "traffic",
+      "counties": [
+        "Clear Creek",
+        "Summit"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "CDOT and avalanche forecasters watched a drone avalanche-mitigation demo at Arapahoe Basin",
+      "dek": "Colorado's transportation department and the Colorado Avalanche Information Center attended a demonstration of drone-based avalanche mitigation at Arapahoe Basin, part of a push to keep crews out of hazardous terrain above the state's mountain highways.",
+      "writer": "Owen Brooks",
+      "date": "December 27, 2026",
+      "read": "2 min",
+      "image": "/assets/news/news-highwind.jpg",
+      "tags": [
+        "traffic",
+        "cdot",
+        "avalanche",
+        "i-70",
+        "loveland pass",
+        "drones",
+        "colorado"
+      ],
+      "pub": "2026-12-27T15:41:24Z",
+      "upd": "2026-12-27T15:41:24Z",
+      "body": [
+        "Colorado transportation officials and avalanche forecasters are looking at a new way to keep mountain highways open: doing the avalanche work with drones. Representatives from the Colorado Department of Transportation and the Colorado Avalanche Information Center attended a demonstration of drone-based avalanche mitigation at Arapahoe Basin Ski Area near Loveland Pass this month. The avalanche center shared footage from the demonstration on Instagram on December 23, noting the visit with CDOT.",
+        "The scale of the job is large. According to CDOT, there are 522 known avalanche paths above Colorado highways, and 278 of them are regularly monitored and controlled by transportation officials and avalanche forecasters. During the active 2018-19 winter season, CDOT crews logged 1,707 hours of road closures for avalanche control, conducted 1,615 explosions for avalanche mitigation, and responded to 72 naturally occurring avalanches, with more than 8 miles of avalanche debris measured along highway centerlines.",
+        "Colorado has already moved to take crews out of harm's way with other technology. In November 2025, CDOT tested a new remote avalanche control system near the Eisenhower-Johnson Memorial Tunnels on Interstate 70, replacing the World War II-era howitzers previously used for avalanche work on the corridor. Remote systems, which can be operated overnight before morning traffic, now account for nearly half of CDOT's avalanche mitigation, with 49 in use, and the agency has retired its howitzers from the I-70 mountain corridor.",
+        "Drones are already doing some of the forecasting work. CAIC researchers piloted survey drones over avalanche terrain above Interstate 70 and U.S. Highway 6 near Loveland Pass last winter, mapping the ground before the first snowfall and re-surveying the same slopes after winter storms to measure snow accumulation. The data feeds computer models that estimate how far an avalanche could travel; during the project's initial winter, a model identified a release area similar to where a real avalanche originated and correctly indicated the slide would stop well short of the highway.",
+        "Colorado would not be the first state to trigger avalanches with drones. In January 2024, the Alaska Department of Transportation and Public Facilities partnered with the Alaska Railroad Corporation to demonstrate drone-based avalanche mitigation, setting off two controlled avalanches to protect transportation infrastructure. CAIC's post about the Arapahoe Basin demonstration does not say whether drones will be used for control work above Colorado highways this winter, and no deployment timeline has been announced."
+      ]
+    },
+    {
       "slug": "cspd-parent-strikes-officer-timberview-arrest",
       "category": "crime",
       "counties": [
@@ -12419,5 +12455,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T15:02:36Z"
+  "updated": "2026-12-27T15:41:24Z"
 }
