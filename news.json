@@ -291,7 +291,7 @@
         "frontier"
       ],
       "title": "One dead, suspect arrested after a fatal shooting at an east Colorado Springs home",
-      "dek": "Colorado Springs police say a man was killed and a second man wounded in a shooting late Saturday in the 2600 block of East Serendipity Circle, near Academy Boulevard and Maizeland Road. Officers found the suspect hiding in a drainage ditch behind the home.",
+      "dek": "Colorado Springs police say a man was killed and a second man wounded in a shooting late Saturday in the 2600 block of East Serendipity Circle, near Academy Boulevard and Maizeland Road. A drone search led officers to the suspect hiding in a drainage ditch behind the home; he faces murder and assault charges.",
       "writer": "Owen Brooks",
       "date": "December 27, 2026",
       "read": 3,
@@ -305,11 +305,12 @@
         "public safety"
       ],
       "pub": "2026-12-27T15:52:47Z",
-      "upd": "2026-12-27T15:52:47Z",
+      "upd": "2026-12-27T19:50:00Z",
       "body": [
         "One man is dead and another was wounded in a shooting at an east Colorado Springs home late Saturday, and the suspected gunman is in custody. Colorado Springs police said officers responded at 10:20 p.m. to a call about a shooting at a residence in the 2600 block of East Serendipity Circle, near Academy Boulevard and Maizeland Road.",
-        "Inside the home, officers found two males who had been shot. One was pronounced dead at the scene, and the other man's wounds were determined to be non-life-threatening, police said.",
-        "The initial call reported that the suspect had fled on foot, but officers located him hiding in a drainage ditch behind the home. He was taken to a hospital and treated for unspecified injuries. Police said they have identified the suspect but have not released his name; when he is released from the hospital, he faces felony charges including second-degree murder, first-degree assault and menacing.",
+        "Inside the home, officers found two males who had been shot. One was pronounced dead at the scene, and the other man's wounds were determined to be non-life-threatening, police said. The Gazette and KOAA both reported a second injured person: the suspect himself, who was also hurt in the shooting.",
+        "The initial call reported that the suspect had fled on foot, but officers deployed a drone to search the area and located him hiding in a drainage ditch behind the home, KOAA reported. He was taken to a hospital and treated for unspecified injuries.",
+        "Police said they have identified the suspect but have not released his name. When he is released from the hospital, KOAA reported, he will be taken to the El Paso County Criminal Justice Center and faces felony charges including second-degree murder, first-degree assault and felony menacing.",
         "Anyone with information that could help the investigation can contact Colorado Springs police at (719) 444-7000. Callers who wish to remain anonymous can reach the Crime Stoppers tip line at (719) 634-7867."
       ]
     },
@@ -12925,5 +12926,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T19:47:00Z"
+  "updated": "2026-12-27T19:50:00Z"
 }
