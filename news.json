@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "treecycle-christmas-tree-recycling-el-paso-county",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "TreeCycle returns Jan. 2: six spots to drop your Christmas tree and $5 that goes to local kids",
+   "dek": "El Paso County's TreeCycle runs the first two weekends of January at six drop-off sites, and Rocky Top Resources starts taking trees Monday. A $5 suggested donation funds youth sports programs, and the trees come back as mulch in the spring.",
+   "writer": "Ivy Chen",
+   "date": "December 26, 2026",
+   "read": 3,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "TreeCycle",
+    "Christmas tree recycling",
+    "El Paso County",
+    "Colorado Springs",
+    "youth sports",
+    "mulch",
+    "colorado"
+   ],
+   "pub": "2026-12-27T02:13:38Z",
+   "body": [
+    "The tree in the living room has a better ending than the trash can. TreeCycle, El Paso County's Christmas tree recycling program, opens for the season Friday, Jan. 2, with six drop-off sites running the first two weekends of January, and a donation that goes straight to youth programs in the Pikes Peak region.",
+    "The six sites run Saturday and Sunday, Jan. 2-3, and again Jan. 9-10, from 9:30 a.m. to 4 p.m.: Baptist Road Trailhead (Baptist Road and Old Denver Highway), Falcon Trailhead (south of Woodmen Road and McLaughlin Road), Cottonwood Creek Park (Dublin Boulevard and Montarbor Drive), Martin 'Ed' Ragain Field (Barnes Road and Tutt Boulevard), Rock Ledge Ranch (Gateway Road and 30th Street) and Memorial Park (Pikes Peak Avenue and Union Boulevard).",
+    "If the tree is coming down sooner, Rocky Top Resources at 1755 E. Las Vegas St. takes trees starting Monday, Dec. 28, weekdays from 7:30 a.m. to 5 p.m. and Saturdays from 8 a.m. to 4 p.m., through Jan. 30. It is closed Sundays and holidays. A suggested donation of $5 per tree helps fund the program; organizers say all of it goes to participating youth sports and development programs, including Peyton and Manitou Springs high school athletics, Palmer High School lacrosse, the Baptist Road and Falcon trailheads, Memorial and Cottonwood Creek parks, and Boy Scout troops 194 and 268. The Gazette reports TreeCycle collects more than 4,000 trees in a typical year.",
+    "The rules are short: trees only. Stands, stand spikes, garland, plastic wrap, twine and lights all have to come off before drop-off, and tree debris from anything other than a Christmas tree is not accepted. Drop-offs are personal vehicles only, no commercial loads.",
+    "The payoff comes back in the spring, when the trees return as mulch. Free mulch can be picked up at three spots: Colorado Springs Utilities' Leon Young Service Center at 1521 S. Hancock Expressway, the city's Forestry office at 1601 Recreation Way, and El Pomar Youth Sports Park at 2212 Executive Circle. TreeCycle is an El Paso County program run with the City of Colorado Springs, Colorado Springs Utilities and Colorado Springs Youth Sports, and donations can also be made online at givebutter.com/tree."
+   ]
+  },
+  {
    "slug": "salvation-army-christmas-meal-pikes-peak",
    "category": "community",
    "counties": [
@@ -10963,5 +10997,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T01:51:36Z"
+ "updated": "2026-12-27T02:13:38Z"
 }
