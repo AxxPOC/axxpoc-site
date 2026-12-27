@@ -151,8 +151,8 @@
         "vanguard",
         "frontier"
       ],
-      "title": "Colorado roads have logged 16 deadly crashes since Dec. 19, a running holiday tally shows",
-      "dek": "A holiday crash tracker counts 25 road crashes in Colorado news since Dec. 19, 16 of them deadly and two with a driver suspected of being impaired. El Paso County leads the state with six of the deadly crashes.",
+      "title": "Colorado roads have logged 15 deadly crashes since Dec. 19, a running holiday tally shows",
+      "dek": "A holiday crash tracker counts 24 road crashes in Colorado news since Dec. 19, 15 of them deadly and two with a driver suspected of being impaired, after a Sunday recount trimmed the totals. El Paso County leads the state with six of the deadly crashes.",
       "writer": "Sarah Jenkins",
       "date": "December 27, 2026",
       "read": 3,
@@ -167,15 +167,15 @@
         "colorado"
       ],
       "body": [
-        "Colorado newsrooms have reported 25 road crashes across the state since Dec. 19, and 16 of them have been deadly, according to CrashDaily's running Christmas and New Year's holiday tracker for Colorado. Two more involved a driver suspected of being impaired. The site, which counts crash stories published by local news outlets and counts follow-up stories about the same crash only once, puts the holiday pace at about 2.0 deadly crashes a day, 18 percent fewer than the 2.4 a day it logged in the two weeks before the holiday.",
-        "Monday, Dec. 21 was the busiest day of the stretch so far, with 7 crashes reported and 4 of them deadly, followed by Wednesday, Dec. 24 with 5 crashes and 4 deadly. Christmas Day itself was quieter: 1 crash reported statewide, and it was deadly. Saturday, Dec. 26 brought 1 non-fatal crash, and no crashes had been reported in Colorado news through Sunday afternoon.",
-        "By county, El Paso County leads the state with 7 crashes reported and 6 of them deadly. Pueblo County follows at 4 crashes with 3 deadly, Jefferson County at 3 and 3, and Arapahoe County at 2 and 2. Douglas County's 5 crashes include 1 deadly, and single crashes were logged in Pitkin County (deadly), Weld County, La Plata County and Las Animas County.",
-        "The El Paso County cases line up with stories the AxxPOC Newsroom has covered this week: the passenger killed in the E-470 crash near Parker on Dec. 25 with the driver jailed, the fatal Colorado Springs hit-and-run with a driver arrested Dec. 24, the Dec. 24 I-25 pileup that critically injured a 19-year-old, the motorcyclist named in the fatal Austin Bluffs crash, the Highway 115 crash that killed one and injured another on Dec. 19, and the identification of a pedestrian killed in November on Woodman Road, announced Dec. 24.",
+        "Colorado newsrooms have reported 24 road crashes across the state since Dec. 19, and 15 of them have been deadly, according to CrashDaily's running Christmas and New Year's holiday tracker for Colorado. Two more involved a driver suspected of being impaired. The site, which counts crash stories published by local news outlets and counts follow-up stories about the same crash only once, puts the holiday rate at about 1.9 deadly crashes a day, 27% fewer than the 2.6 a day in the two weeks before the holiday. The tracker's live count stood at 25 crashes and 16 deadly earlier Sunday, per the newsroom's morning check, before a recount trimmed it to 24 and 15, so the tally can shift as follow-up stories are deduplicated.",
+        "Thursday, Dec. 24 was the deadliest day of the stretch so far, with 5 crashes reported and 4 of them deadly, followed by Monday, Dec. 21, the busiest day with 7 crashes reported and 3 of them deadly, and Tuesday, Dec. 23 with 4 crashes and 3 deadly. Christmas Day itself was quiet: 1 crash reported statewide, and it was deadly. Saturday, Dec. 26 brought 1 non-fatal crash, and no crashes had been reported in Colorado news through Sunday afternoon.",
+        "By county, El Paso County leads the state with 7 crashes reported and 6 of them deadly. Pueblo County follows at 4 crashes with 3 deadly, Jefferson County at 3 and 2, and Arapahoe County at 2 and 2. Douglas County's 4 crashes include 1 deadly, and single crashes were logged in Pitkin County (deadly), Weld County, La Plata County and Las Animas County.",
+        "The El Paso County cases line up with stories the AxxPOC Newsroom has covered this week: the passenger killed in the E-470 crash near Parker on Dec. 25 with the driver jailed, the fatal Colorado Springs hit-and-run with a driver arrested Dec. 24, the Dec. 24 I-25 pileup that critically injured a 19-year-old, the motorcyclist named in the fatal Austin Bluffs crash, and the Highway 115 crash that killed one and injured another on Dec. 19.",
         "The tally reaches beyond the Pikes Peak region too. It counts the death of a 5-year-old boy in an auto-pedestrian crash in Arapahoe County on Dec. 19, the killing of a 27-year-old in a collision with an RFTA bus in Aspen on Dec. 21, and chase crashes in Pueblo, including one that killed an ATM theft suspect.",
-        "The tracker is explicit that its numbers are not official statistics: they come from crash stories published by local news outlets, with deadly and impaired status taken from the wording of those stories, and police and federal totals do not come out for months. With New Year's Eve on Wednesday, extra DUI patrols and sobriety checkpoints from the Colorado State Patrol and 17 local agencies under CDOT's Heat Is On campaign run through Jan. 4, and CDOT and AAA are still offering $10 Uber credits to help people get home."
+        "The tracker is explicit that its numbers are not official statistics: they come from crash stories published by local news outlets, with deadly and impaired status taken from the wording of those stories, and police and federal totals do not come out for months. With New Year's Eve on Wednesday, extra DUI patrols and sobriety checkpoints from the Colorado State Patrol and 17 local agencies under CDOT's Heat Is On campaign run through Jan. 4."
       ],
       "pub": "2026-12-27T17:17:33Z",
-      "upd": "2026-12-27T17:17:33Z"
+      "upd": "2026-12-27T19:47:00Z"
     },
     {
       "slug": "red-flag-warning-huerfano-las-animas",
@@ -12925,5 +12925,5 @@
       ]
     }
   ],
-  "updated": "2026-12-27T19:20:44Z"
+  "updated": "2026-12-27T19:47:00Z"
 }
