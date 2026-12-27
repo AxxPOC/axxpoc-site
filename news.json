@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "family-promise-springs-family-shelter",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Family Promise of Colorado Springs: shelter that keeps families with children under one roof",
+   "dek": "Family Promise of Colorado Springs provides emergency shelter, prevention and stabilization for families with children facing a housing crisis. Intake is by phone at (719) 329-1244.",
+   "writer": "Naomi Kim",
+   "date": "December 27, 2026",
+   "read": 3,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "Colorado Springs",
+    "Family Promise",
+    "shelter",
+    "homelessness",
+    "families",
+    "community resources",
+    "El Paso County"
+   ],
+   "pub": "2026-12-27T17:56:01Z",
+   "upd": "2026-12-27T17:56:01Z",
+   "body": [
+    "When a family with children loses its housing in the Pikes Peak region, one of the first calls is Family Promise of Colorado Springs, a nonprofit built around a simple promise: parents and kids stay together while the family works its way back to stable housing. The organization's emergency shelter keeps the whole family under one roof rather than splitting parents into one program and children into another.",
+    "Family Promise also works upstream. Its prevention programs step in early, paying or intervening before an eviction or other crisis leaves a family with nowhere to sleep, with the goal that no family in its program has to sleep in a car or split up. Families who are about to lose housing can call to ask about that help before it becomes an emergency.",
+    "After the crisis itself is over, stabilization services carry families through the next step: help with deposits, case management and connections back into work and school. The intent is that a family leaves the program housed, not just temporarily sheltered.",
+    "Intake is by phone. Families can reach Family Promise of Colorado Springs at (719) 329-1244; the office is at 519 N Tejon St in downtown Colorado Springs. Contact details were verified in December 2026.",
+    "More family services, shelters and food resources across El Paso County are listed in the AxxPOC Self-Help Center at axxpoc.com/self-help.html."
+   ]
+  },
+  {
    "slug": "colorado-holiday-crash-tally-dec27",
    "category": "safety",
    "counties": [
@@ -12679,5 +12714,5 @@
    "upd": "2026-12-27T17:39:02Z"
   }
  ],
- "updated": "2026-12-27T17:39:02Z"
+ "updated": "2026-12-27T17:56:01Z"
 }
