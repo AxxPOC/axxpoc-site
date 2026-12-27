@@ -99,6 +99,41 @@
   },
   "articles": [
     {
+      "slug": "adaman-newest-member-rich-monaco-109th",
+      "category": "community",
+      "counties": [
+        "El Paso",
+        "Teller"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Meet the AdAmAn Club's 109th member: the climber who helped save a life on the mountain",
+      "dek": "Rich Monaco, a Colorado Springs physical therapist, leads this year's climb up Barr Trail and will launch the first fireworks at midnight on New Year's Eve, four years after the summit rescue that made his name with the club.",
+      "writer": "Owen Brooks",
+      "date": "December 27, 2026",
+      "read": 4,
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "AdAmAn Club",
+        "Pikes Peak",
+        "New Year's Eve",
+        "fireworks",
+        "Manitou Springs",
+        "community"
+      ],
+      "pub": "2026-12-27T13:28:03Z",
+      "upd": "2026-12-27T13:28:03Z",
+      "body": [
+        "When midnight strikes Wednesday night, the first fireworks over Pikes Peak will be lit by this year's newest AdAmAn: Rich Monaco, the club's 109th member dating back to the Frozen Five of 1922. The Colorado Springs physical therapist leads the club's annual climb up Barr Trail starting Dec. 30 and, per the tradition for each year's new member, launches the opening shell of the midnight show from the 14,115-foot summit.",
+        "Monaco earned the spot the hard way. On the Dec. 31, 2021 climb, as a blizzard blew across the tundra above treeline, club members came across a stranger in trail-running shoes who appeared hypothermic and barely conscious. The group Bob Sommers came to call the Magnificent Six bundled the man up and carried him down the steep, icy trail in turns for more than three hours until search and rescue reached him. \"We couldn't have done it without Rich,\" Sommers said.",
+        "Club president David Artusi said the aging club needs members who are young, strong and experienced in emergencies, and Monaco fits all three. Fellow member Jack Donley, the club's 1999 addition, met him during physical therapy sessions before the 2019 climb and vouched for him early. \"When you get up on the face of Pikes Peak and the wind is blowing 50 mph and the temperature is below zero, the chill factor at 40 below, you need people who know what they're doing,\" Donley said.",
+        "Monaco grew up in New York's Hudson Valley, cut his teeth on the Adirondacks and went on to climb Mount Washington, Mount Rainier and Mount Kilimanjaro, where he and his wife summited for their 10th wedding anniversary. Of Colorado's 58 fourteeners, he has climbed all but one: Snowmass Mountain. He moved to Colorado in 2010 and works as a physical therapist.",
+        "\"There's something pretty cool about being part of history and being part of something bigger,\" Monaco said, \"but also for the community, keeping this weird, quirky tradition of Colorado Springs going.\" The club's two-day climb resumes its traditional rhythm this week: send-off breakfast at 7 a.m. and the 9 a.m. start up Barr Trail on Dec. 30, an overnight at Barr Camp, then the summit around 2:30 p.m. New Year's Eve, a brief 9 p.m. show honoring the founding Frozen Five, and the full display at midnight before the club drives down to Manitou Springs. The show is visible from Colorado Springs on a clear night with a sightline to the peak. Source: The Gazette, Dec. 27, 2026."
+      ]
+    },
+    {
       "slug": "aurora-old-hammer-christmas-backyard-shooting",
       "category": "crime",
       "counties": [
@@ -12270,5 +12305,5 @@
       "upd": "2026-12-27T12:26:47Z"
     }
   ],
-  "updated": "2026-12-27T12:54:02Z"
+  "updated": "2026-12-27T13:28:03Z"
 }
