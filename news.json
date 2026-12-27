@@ -99,6 +99,42 @@
  },
  "articles": [
   {
+   "slug": "jeffco-overnight-rooming-10th-circuit-appeal",
+   "category": "community",
+   "counties": [
+    "Jefferson"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "10th Circuit revives Jeffco families' lawsuit over overnight rooming policy",
+   "dek": "A three-judge federal appeals panel ruled unanimously Dec. 23 that four Jefferson County families can pursue their religious-exercise challenge to the district's policy of assigning overnight trip rooms by gender identity. The case goes back to a Denver federal judge, and the policy stays in effect while the litigation continues.",
+   "writer": "Sarah Jenkins",
+   "date": "December 26, 2026",
+   "read": 4,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "Jeffco Public Schools",
+    "10th Circuit",
+    "religious liberty",
+    "Outdoor Lab",
+    "Jefferson County",
+    "lawsuit",
+    "colorado"
+   ],
+   "pub": "2026-12-27T04:39:56Z",
+   "upd": "2026-12-27T04:39:56Z",
+   "body": [
+    "A federal appeals court has given four Jefferson County families a new chance to challenge how the school district assigns rooms on overnight trips. The 10th U.S. Circuit Court of Appeals ruled unanimously Dec. 23 that the families may pursue their claim that the policy of rooming students by gender identity rather than sex burdens their right to raise their children in their faith. The ruling came in Wailes v. Jefferson County Public Schools, case No. 25-1341.",
+    "The disputed policy, titled \"Equal Education Opportunities - Transgender Students,\" provides that in most cases a transgender student is assigned overnight accommodations based on the gender identity the student has consistently asserted at school. The Wailes, Roller, Perlman and Brinkman families sued in September 2024, saying their children had been assigned rooms, beds or shower facilities with a transgender student, or were at risk of such an assignment going forward.",
+    "Judge Nancy L. Moritz wrote for the three-judge panel, with Judges Harris L. Hartz and Scott M. Matheson Jr. joining, that the rooming policy \"imposes on students the view that an individual can identify as a gender that differs from their biological sex,\" an idea that, no matter how one views its merits, is at odds with the religious beliefs the parents seek to instill in their children.",
+    "The ruling does not strike down the policy. The panel sent the case back to U.S. District Chief Judge Regina M. Rodriguez, who had dismissed it in August 2025, and agreed with the district that she should re-evaluate the families' request to block the policy in light of the evidence gathered since. Until a judge rules otherwise, rooms on district trips continue to be assigned the same way.",
+    "For Jeffco families the fight centers on Outdoor Lab, the weeklong sixth-grade residential camp that serves about 5,000 participants each year, along with team and activity travel. The case began in June 2023, when, according to the lawsuit, one family's fifth-grade daughter was assigned to share a hotel bed with another student on a district trip to Philadelphia and Washington, D.C.",
+    "Jeffco has argued families have ways around the policy, including attending Outdoor Lab only during the day rather than overnight. The district and the families are now set to fight over the injunction question on remand, with the district's rooming rules still in place while the case proceeds."
+   ]
+  },
+  {
    "slug": "wackadoo-brewery-free-christmas-meal-veteran",
    "category": "community",
    "counties": [
@@ -11309,5 +11345,5 @@
    "upd": "2026-12-27T03:58:40Z"
   }
  ],
- "updated": "2026-12-27T04:37:00Z"
+ "updated": "2026-12-27T04:39:56Z"
 }
