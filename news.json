@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "salvation-army-christmas-meal-pikes-peak",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Salvation Army serves nearly 2,000 people across the Pikes Peak region on Christmas Day",
+   "dek": "Roughly 400 volunteers handed out free holiday meals at four Southern Colorado locations, with home deliveries for those who could not travel.",
+   "writer": "Naomi Kim",
+   "date": "December 26, 2026",
+   "read": 2,
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "salvation army",
+    "christmas",
+    "pikes peak region",
+    "volunteers",
+    "community"
+   ],
+   "pub": "2026-12-27T01:51:36Z",
+   "upd": "2026-12-27T01:51:36Z",
+   "body": [
+    "The Salvation Army served nearly 2,000 people across the Pikes Peak region on Christmas Day, Friday, Dec. 25, hosting a complimentary community holiday meal, according to the organization.",
+    "The annual gathering provided free dinners to locals at multiple locations in Southern Colorado and offered a gathering space for individuals and families who could not afford holiday meals or lacked nearby relatives.",
+    "Major Stephen Ball, Coordinator of the El Paso County branch of the Salvation Army, said the annual event consistently draws large crowds from across the area. “We pretty much see 1500 plus every year. You know, some people just aren’t able to have family near or afford the meals and things like that. So this is just free, and it’s fun. And that’s what we try to make a fellowship place, a place where you can come and relax.”",
+    "To stage the gathering, roughly 400 volunteers distributed food and coordinated operations across four designated locations in the region. Ball explained that community backing remains essential to carrying out the operation each holiday season. “Really, we wouldn’t be doing it at all if there wasn’t a whole swell of people from the community who see the mission and want to partner in it with us.”",
+    "Local community members volunteered their time to serve meals and connect with attendees. Gavin Joines, a volunteer at the event, noted his family feels a personal connection to the organization’s outreach. “I think it’s just we like helping the community; my grandpa is actually a war vet. He used to be on the streets as well for a little bit. So we can definitely relate that back to home.”",
+    "In addition to sit-down dining, personnel organized home deliveries to bring warm meals directly to those who were unable to travel from their homes. Beyond the holiday event, Ball said the organization maintains its community service operations throughout the entire year. “The needs of people in the community are still there,” Ball said. “And so, we’re on duty all year round. And it’s only because of the help of many, many volunteers to make it happen.”"
+   ]
+  },
+  {
    "slug": "gj-north-avenue-stabbing-murder-arrest",
    "category": "crime",
    "counties": [
@@ -10929,5 +10963,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T01:22:24Z"
+ "updated": "2026-12-27T01:51:36Z"
 }
