@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "martins-christmas-eve-arrest-officer-assault",
+   "category": "crime",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Woman arrested on domestic violence warrant kicked Colorado Springs officer at hospital, police say",
+   "dek": "Police say 27-year-old Samantha Martins was booked into the El Paso County jail on Christmas Eve after two encounters with officers, including one at a hospital where she kicked an officer twice in the chest.",
+   "writer": "Sarah Jenkins",
+   "date": "December 26, 2026",
+   "read": "1 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "crime",
+    "colorado springs",
+    "police",
+    "el paso county",
+    "arrest",
+    "domestic violence"
+   ],
+   "body": [
+    "COLORADO SPRINGS, Colo. — A 27-year-old Colorado Springs woman landed in jail on Christmas Eve after two separate encounters with police in the same night, the second of which ended with an officer kicked twice in the chest at a hospital.",
+    "According to Colorado Springs police, officers were seeking Samantha Martins, 27, on Thursday on an outstanding domestic violence warrant tied to a stalking case, and said her behavior toward the victim kept escalating through the day. Officers located her at an apartment in the 4400 block of Pikes Peak Avenue on the city's east side.",
+    "Police said they contacted Martins just before 10 p.m. and forced their way into the apartment when they believed she was trying to barricade herself inside. Officers said she was arrested without incident and taken to a hospital for a medical evaluation, where she became combative and kicked an officer in the chest twice, causing the officer pain. Police said she was controlled with minimal force.",
+    "Martins was booked into the El Paso County Criminal Justice Center on the outstanding domestic violence warrant and new charges for assaulting an officer. Anyone affected by domestic violence can reach TESSA of Colorado Springs' 24/7 Safeline at (719) 633-3819 for free, confidential help. Arrest details in this report come from the Colorado Springs Police Department as reported by KRDO."
+   ],
+   "pub": "2026-12-27T00:52:37Z",
+   "upd": "2026-12-27T00:52:37Z"
+  },
+  {
    "slug": "csp-timberview-officer-assault-arrest",
    "category": "crime",
    "counties": [
@@ -10797,5 +10830,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T00:34:55Z"
+ "updated": "2026-12-27T00:52:37Z"
 }
