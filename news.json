@@ -12142,7 +12142,56 @@
    ],
    "pub": "2026-12-27T09:54:25Z",
    "upd": "2026-12-27T09:54:25Z"
+  },
+  {
+   "slug": "csp-first-dui-costs-holiday-convictions",
+   "category": "safety",
+   "counties": [
+    "El Paso",
+    "Teller",
+    "Elbert",
+    "Douglas",
+    "Pueblo",
+    "Fremont",
+    "Denver",
+    "Arapahoe",
+    "Adams",
+    "Jefferson",
+    "Weld",
+    "Larimer",
+    "Boulder",
+    "Pueblo",
+    "Mesa",
+    "Fremont"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "CSP: a holiday DUI costs far more than the arrest",
+   "dek": "Troopers investigated 167 impaired-driving crashes last December. A first DUI in Colorado brings a nine-month suspension, alcohol education and an ignition interlock that must be calibrated every 60 days.",
+   "writer": "Owen Brooks",
+   "date": "December 27, 2026",
+   "read": 3,
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "DUI",
+    "Colorado State Patrol",
+    "New Year's Eve",
+    "sober ride",
+    "interlock",
+    "colorado"
+   ],
+   "body": [
+    "CSP is reminding Coloradans heading into New Year's Eve that the cost of a DUI reaches well past the night of the arrest. In December 2025, troopers investigated 167 crashes involving an impaired driver and arrested 50 additional people during traffic stops, and the agency expects another busy enforcement season as celebrations pick up Thursday night.",
+    "\"Intoxicated drivers happen every day of the week and at all hours,\" CSP Chief Col. Matthew C. Packard said. \"December was a busy month for our Troopers last year for some very depressing reasons. No one wants to associate a DUI with the holiday season, so make a responsible choice.\"",
+    "For a first-time DUI conviction in Colorado, the consequences stack up quickly: a license suspension of nine months, mandatory alcohol education or treatment, and an ignition interlock device that can stay in the vehicle for up to nine months after a driver is legally allowed to drive again.",
+    "The interlock itself carries ongoing costs. Drivers pay for installation, leasing and maintenance, and they must take the vehicle to a certified service provider for inspection and calibration at least once every 60 days. Each start requires a breath sample, and rolling retests are required while driving.",
+    "Extra patrols from CDOT, CSP and local agencies remain on the roads through Jan. 4 as part of the holiday enforcement period. Anyone heading out Thursday night is urged to arrange a sober ride in advance, whether that means a designated driver, a rideshare or a taxi booked before the celebration starts."
+   ],
+   "pub": "2026-12-27T12:26:47Z",
+   "upd": "2026-12-27T12:26:47Z"
   }
  ],
- "updated": "2026-12-27T11:57:07Z"
+ "updated": "2026-12-27T12:26:47Z"
 }
