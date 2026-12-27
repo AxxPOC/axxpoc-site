@@ -99,6 +99,49 @@
  },
  "articles": [
   {
+   "slug": "aaa-tow-to-go-free-holiday-towing-jan-4",
+   "category": "safety",
+   "counties": [
+    "El Paso",
+    "Teller",
+    "Elbert",
+    "Douglas",
+    "Pueblo",
+    "Fremont",
+    "Denver",
+    "Boulder",
+    "Larimer"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "AAA Tow to Go: a free, confidential tow and ride home through Jan. 4",
+   "dek": "Impaired drivers in Colorado Springs, Denver, Boulder and Fort Collins can call (855) 2-TOW-2-GO through 6 a.m. Monday, Jan. 4, and AAA will take them and their car somewhere safe within 10 miles, free.",
+   "writer": "Owen Brooks",
+   "date": "December 27, 2026",
+   "read": 3,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "AAA",
+    "Tow to Go",
+    "impaired driving",
+    "New Year's Eve",
+    "sobriety",
+    "holiday travel",
+    "colorado"
+   ],
+   "pub": "2026-12-27T12:36:57Z",
+   "upd": "2026-12-27T12:36:57Z",
+   "body": [
+    "The stretch between Christmas and New Year's is one of the busiest impaired-driving weeks of the year, and AAA's Tow to Go program is running through it. The service is active from 6 p.m. Thursday, Dec. 24, 2026 through 6 a.m. Monday, Jan. 4, 2027, and it covers four Colorado cities: Denver, Boulder, Fort Collins and Colorado Springs. The number is (855) 2-TOW-2-GO, which dials as (855) 286-9246.",
+    "How it works is simple. A caller who has had too much to drink and has no safe way home reaches AAA at the toll-free number, and AAA sends a tow truck that carries both the driver and the vehicle to a safe location within about 10 miles. The ride is free and confidential, and it is open to AAA members and nonmembers alike, because the point of the program is keeping impaired drivers off the road.",
+    "AAA frames Tow to Go as a safety net, not a ride service: appointments cannot be scheduled in advance, it is meant for people who did not plan a sober ride, and it may not be available in rural areas or during severe weather. Anyone with a planned ride should still use it, and callers should be ready for possible waits on a busy night like New Year's Eve.",
+    "The timing lines up with extra enforcement on Colorado roads. Colorado State Patrol is running holiday DUI patrols through Jan. 4, and troopers investigated 167 impaired-driving crashes across Colorado last December, plus 50 more drivers arrested during traffic stops. For anyone heading out Thursday night, the order of operations AAA suggests is to plan the ride first and keep Tow to Go as the backup, not the plan.",
+    "The program is in its final days this cycle: the window closes at 6 a.m. Monday, Jan. 4. AAA asks callers to remember the service exists to prevent crashes, and anyone who sees an impaired driver on the road should call 911 instead."
+   ]
+  },
+  {
    "slug": "springs-rescue-mission-24-7-shelter-meals",
    "category": "community",
    "counties": [
@@ -12193,5 +12236,5 @@
    "upd": "2026-12-27T12:26:47Z"
   }
  ],
- "updated": "2026-12-27T12:26:47Z"
+ "updated": "2026-12-27T12:36:57Z"
 }
