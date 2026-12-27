@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "greenwood-village-arapahoe-clinton-hit-and-run-manhunt",
+      "category": "crime",
+      "counties": [
+        "Arapahoe"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Police still hunting the truck that killed a pedestrian in a Greenwood Village crosswalk",
+      "dek": "A 35-year-old man was walking in a marked crosswalk near Arapahoe Road and Clinton Street when a Dodge Ram pickup struck him before dawn on Dec. 20; the truck pulled into a gas station, then left north on I-25.",
+      "writer": "Sarah Jenkins",
+      "date": "December 27, 2026",
+      "read": 3,
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "Greenwood Village",
+        "hit-and-run",
+        "Arapahoe County",
+        "pedestrian",
+        "I-25",
+        "public safety"
+      ],
+      "pub": "2026-12-27T13:46:13Z",
+      "upd": "2026-12-27T13:46:13Z",
+      "body": [
+        "A 35-year-old man was killed in a hit-and-run in Greenwood Village on Sunday, Dec. 20, and a week later police are still asking for the public's help finding the driver. The crash happened around 1:07 a.m. at East Arapahoe Road and South Clinton Street, near the Interstate 25 corridor.",
+        "Investigators said the man was walking in a marked crosswalk with the green light for westbound traffic when a dark-colored, possibly dark gray, Dodge Ram crew-cab pickup struck him. The truck then pulled into a nearby gas station before the driver left the scene northbound on I-25, according to Greenwood Village police.",
+        "On Tuesday, Dec. 22, the city released new photos of the suspect and the vehicle in hopes of generating tips. No arrest has been announced since. Anyone who may have been on Arapahoe Road, Clinton Street or the gas-station lot early that Sunday morning, or with dash-cam footage from the area, is asked to come forward.",
+        "Tips can go to the Greenwood Village Police Department tip line at 303-486-1555 or by email to GVPDTipline@GreenwoodVillage.com. The investigation remains active."
+      ]
+    },
+    {
       "slug": "adaman-newest-member-rich-monaco-109th",
       "category": "community",
       "counties": [
@@ -12305,5 +12338,5 @@
       "upd": "2026-12-27T12:26:47Z"
     }
   ],
-  "updated": "2026-12-27T13:28:03Z"
+  "updated": "2026-12-27T13:46:13Z"
 }
