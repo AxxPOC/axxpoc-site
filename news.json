@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "estes-park-rabbit-gulch-fire-evacuations-lifted",
+   "category": "public-safety",
+   "counties": [
+    "Larimer"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Rabbit Gulch Fire Contained Near Estes Park; Evacuations Lifted on Highway 34",
+   "dek": "A wildfire near Highway 34 west of Estes Park prompted mandatory evacuations Sunday morning. Crews had it contained in about two hours.",
+   "writer": "Naomi Kim",
+   "date": "December 27, 2026",
+   "read": "3 min read",
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "estes park",
+    "rabbit gulch fire",
+    "wildfire",
+    "larimer county",
+    "highway 34",
+    "evacuations"
+   ],
+   "body": [
+    "A wildfire that broke out in Larimer County near Estes Park on Sunday morning prompted a mandatory evacuation order before crews contained it, according to the Estes Valley Fire Protection District.",
+    "Mandatory evacuations were ordered around 7:30 a.m. Sunday for residents along Highway 34 from Mall Road east to Seven Pines Campground, the fire district said in a post.",
+    "About two hours later, the district announced the fire, dubbed the Rabbit Gulch Fire, had been contained. The mandatory evacuation order along that stretch of Highway 34 was lifted, and Highway 34 westbound from County Road 43 into Estes Park was reopened.",
+    "The district has not released the fire's cause or acreage, and no injuries or structure damage had been reported as of Sunday afternoon. Residents can check the fire district's own alert page for updates.",
+    "The fire came during a dry stretch along the Front Range. The Springs area saw a 50-degree Christmas week, and forecasters expect mild, dry weather to carry into New Year's Eve, which has kept fire danger a running concern across the region this holiday week.",
+    "AxxPOC News will update this story when officials release more information."
+   ],
+   "pub": "2026-12-27T20:38:00Z",
+   "upd": "2026-12-27T20:38:00Z"
+  },
+  {
    "slug": "marshall-fire-five-years-colorado-changes",
    "category": "safety",
    "counties": [
@@ -12961,5 +12996,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T20:19:35Z"
+ "updated": "2026-12-27T20:38:00Z"
 }
