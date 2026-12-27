@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "grand-junction-i70b-cyclist-csp-family-search",
+   "category": "traffic",
+   "counties": [
+    "Mesa"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "CSP still searching for family of Grand Junction bicyclist critically hurt on I-70B",
+   "dek": "Gary Wade, 58, was struck by a pickup while riding across I-70 Business Loop near 31 1/2 Road on Dec. 21. The Colorado State Patrol still has not located his family, believed to be in Florida.",
+   "writer": "Owen Brooks",
+   "date": "December 26, 2026",
+   "read": 4,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "traffic",
+    "mesa county",
+    "grand junction",
+    "i-70b",
+    "bicycle crash",
+    "colorado state patrol",
+    "family search"
+   ],
+   "body": [
+    "GRAND JUNCTION, Colo. (AxxPOC) — Nearly a week after a bicycle-versus-pickup crash on Interstate 70 Business Loop in Grand Junction, the Colorado State Patrol is still asking the public's help finding the family of the man who was critically hurt in it.",
+    "Troopers say the crash happened around 11:50 a.m. on Monday, Dec. 21, near 31 1/2 Road, when a bicycle ridden by 58-year-old Gary Wade crossed the highway northbound from 31 1/2 Road outside a crosswalk and was struck by a westbound GMC Sierra 3500. The pickup's driver, a 59-year-old Grand Junction man, stayed on scene and was not hurt. Wade was taken by ambulance to an area hospital with life-threatening injuries, and westbound I-70B was closed at the intersection while troopers worked the scene.",
+    "Investigators believe Wade has family out of Florida, and the State Patrol has not been able to reach them. Anyone who is related to Wade, or knows how to reach a family member, is asked to call the Colorado State Patrol Dispatch Center at 970-249-4392 and reference case number 4A261480.",
+    "The agency's request was first issued through Colorado media outlets on Tuesday and Wednesday and remains active as of this weekend. The crash investigation itself is separate from the family search; troopers have not announced any charges or citations in the collision."
+   ],
+   "pub": "2026-12-27T05:38:00Z",
+   "upd": "2026-12-27T05:38:00Z"
+  },
+  {
    "slug": "crossroads-turning-points-withdrawal-management-springs",
    "category": "community",
    "counties": [
