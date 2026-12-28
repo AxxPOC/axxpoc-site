@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "mugshot-monday-dec-28-most-wanted",
+      "category": "crime",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Mugshot Monday: Pikes Peak Area Crime Stoppers seeks eight wanted fugitives",
+      "dek": "Felony arrest warrants are out for eight people in the Colorado Springs area; tips to Crime Stoppers are anonymous and can earn up to $1,000.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": 4,
+      "image": "assets/news/news-police.jpg",
+      "tags": [
+        "Crime Stoppers",
+        "most wanted",
+        "Pikes Peak",
+        "fugitives",
+        "Colorado Springs"
+      ],
+      "body": [
+        "Pikes Peak Area Crime Stoppers is asking for the public's help finding eight people for whom felony arrest warrants have been issued in the Colorado Springs area, in its weekly most-wanted list published Monday.",
+        "The fugitives and the allegations against them: Michael Lorenzo Dixon, 40, assault causing serious bodily injury, third-degree assault and telephone obstruction; Carl Lee Greer, 48, third-degree assault, felony menacing, child abuse and harassment; Alexandria Rebecca Jolly, 42, domestic violence, stalking and harassment; and John Anthony Eloy Madrid, 26, aggravated motor vehicle theft, a controlled-substance charge, DUI, leaving the scene of an injury accident, driving under restraint, careless driving, theft and fraud.",
+        "Also on the list: Motique Jimmie Morton, 34, stalking, trespassing, second-degree burglary, harassment, false imprisonment and violation of a protection order; Jaiden James Taylor-Kraft, 19, robbery, first- and second-degree assault, first- and second-degree burglary and careless driving; Megan Britney Turner, 37, felony menacing, criminal mischief, tampering and violation of a protection order; and Jamarcus James Williams, 34, robbery, motor vehicle theft, second-degree assault, resisting arrest, third-degree assault, violation of a protection order, child abuse and tampering.",
+        "Anyone with information can call Crime Stoppers at 719-634-7867. Callers are never asked for their name or identification and can earn a reward of up to $1,000 for information given to Crime Stoppers. A list of featured fugitives in the Pikes Peak region is on the Crime Stoppers website at crimestop.net.",
+        "People already holding a Crime Stoppers reference number should call 719-444-7866 and cite one of these numbers: 277-C31439, 277-W31363, 277-M31297, 277-W31603, 277-M31677, 277-C31737, 277-M31862 or 277-M31977."
+      ],
+      "pub": "2026-12-28T08:33:52Z",
+      "upd": "2026-12-28T08:33:52Z"
+    },
+    {
       "slug": "hartsook-ethics-complaint-israel-trip",
       "category": "community",
       "counties": [
@@ -14468,5 +14501,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T08:21:11Z"
+  "updated": "2026-12-28T08:33:52Z"
 }
