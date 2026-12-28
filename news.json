@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "colorado-springs-new-years-eve-2026-lineup",
+   "category": "events",
+   "counties": [
+    "el-paso",
+    "teller"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "From Gershwin to Gutfire: a last-minute guide to New Year's Eve around Colorado Springs",
+   "dek": "Tickets are still out there for Thursday night: the Philharmonic's Gershwin program, a bubble circus for the kids, country and 2000s dance parties, castle and resort galas, and the AdAmAn fireworks off the summit.",
+   "writer": "Sarah Jenkins",
+   "date": "December 27, 2026",
+   "read": "4 min",
+   "image": "news-holiday",
+   "tags": [
+    "new year's eve",
+    "events",
+    "colorado springs",
+    "things to do",
+    "pikes peak"
+   ],
+   "body": [
+    "If Thursday's plans are still up in the air, Colorado Springs has you covered from matinée to midnight. The Colorado Springs Philharmonic closes its holiday run with \"New Year's Eve: Rhapsody in Blue\" at 7:30 p.m. Wednesday and Thursday at the Pikes Peak Center, 190 S. Cascade Ave., with conductor Thomas Wilson, guest pianist Natalie Tenenbaum and vocalist Gina Milne performing Gershwin and more. Tickets run $49 to $124 through pikespeakcenter.com.",
+    "Families have an early option too: Art Guffaw's \"Bubbles! Bubbles! Bubbles! Big Bubble Circus\" plays the Millibo Art Theatre, 1626 S. Tejon St., at 11 a.m., 2 and 4:30 p.m. Thursday, with helium, smoke and horse-sized bubbles plus aerial acrobatics. Tickets are $16, or $50 for a family four-pack, at themat.org.",
+    "Music fans can pick a decade. Stargazers Theatre, 10 S. Parkside Drive, hosts a Santana tribute with the nine-piece Santa Rios ensemble at 8 p.m. Thursday for $33, while Phil Long Music Hall at Bourbon Brothers, 13071 Bass Pro Drive, runs a '90s country bash with Double Wide and Ashlee and the Long Shot Revival starting at 9 p.m. with a dinner buffet and midnight champagne toast, $43.95 to $128.53. The Black Sheep, 2106 E. Platte Ave., goes the other way with a 2000s hip-hop and R&B dance party at 10 p.m., $21.12 to $23.12.",
+    "For a quieter send-off, Singing Bowls of the Rockies hosts \"Letting 2026 Go: New Year's Eve Sound Bath\" at 6 p.m. Thursday at 76 S. Sierra Madre St., $39, with live singing bowls, gongs and chimes. Glen Eyrie Castle, 3820 N. 30th St., stages its formal gala at 5 p.m. with a four-course dinner and the Gentle Rain Band, $140, and the Broadmoor splits the night between a $340 five-course gala in Broadmoor Hall, 15 Lake Circle, and a $80 funk-and-blues bash in the International Center, 21 Lake Circle.",
+    "Downtown leans late: a five-bar block party at 20 N. Tejon St. runs 7 p.m. to 2 a.m. for $25, COATI's masquerade at 514 S. Tejon St. and ICONS' decades party at 16 E. Kiowa St. both start at 8 p.m., and ViewHouse, 7114 Campus Drive, runs a casino-themed affair from 7 p.m. Woodland Park joins in with the Western-themed Midnight on Main Street party at the Ute Pass Cultural Center, 210 E. Midland Ave., at 7 p.m., $40 to $80.",
+    "And the free show stays where it always is: the AdAmAn Club fires two shows off the summit of Pikes Peak at 9 p.m. and midnight Thursday, visible from anywhere with a clear western view. With a dry, mild forecast for the Front Range, the sky over the peak should cooperate."
+   ],
+   "pub": "2026-12-28T02:20:22Z",
+   "upd": "2026-12-28T02:20:22Z"
+  },
+  {
    "slug": "peak-vista-sliding-scale-health-care",
    "category": "community",
    "counties": [
@@ -13678,5 +13713,5 @@
    "upd": "2026-12-28T02:10:28Z"
   }
  ],
- "updated": "2026-12-28T02:10:28Z"
+ "updated": "2026-12-28T02:20:22Z"
 }
