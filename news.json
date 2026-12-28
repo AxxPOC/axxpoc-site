@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "nami-colorado-springs-free-peer-support-groups-classes",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "NAMI Colorado Springs: free mental health support groups and classes led by peers",
+      "dek": "No-cost support groups and education for people living with mental health conditions and the family and friends who love them, led by people who have been through it themselves.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "NAMI",
+        "mental health",
+        "support groups",
+        "Colorado Springs",
+        "self-help"
+      ],
+      "pub": "2026-12-28T13:41:15Z",
+      "upd": "2026-12-28T13:41:15Z",
+      "body": [
+        "NAMI Colorado Springs runs free support groups and classes for people living with mental health conditions, and for the family and friends who love them. The groups are led by peers who have been through it themselves.",
+        "Signature programs include Peer-to-Peer and Family-to-Family. Groups mostly meet evenings and weekends, and registration is on the NAMI Colorado Springs website.",
+        "NAMI is not a crisis line and does not provide treatment: in a mental health crisis, call or text 988. The NAMI office is at 1615 S Murray Blvd, Colorado Springs, CO 80916, open weekdays from 9 a.m. to 5 p.m. The main number is (719) 473-8477, and more information is at namicoloradosprings.org.",
+        "Contact details on our self-help page were verified December 2026; if a number does not connect, check the website. In a life-threatening emergency, always dial 911."
+      ]
+    },
+    {
       "slug": "salvation-army-family-hope-center-shelter-rent-utility-help-cs",
       "category": "community",
       "counties": [
@@ -15075,5 +15107,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T13:19:37Z"
+  "updated": "2026-12-28T13:41:15Z"
 }
