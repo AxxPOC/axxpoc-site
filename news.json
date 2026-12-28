@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "tessa-colorado-springs-domestic-violence-safeline-24-7",
+      "category": "safety",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "TESSA of Colorado Springs: a 24/7 lifeline for survivors of abuse",
+      "dek": "The El Paso County nonprofit answers its Safeline around the clock, runs a confidential safehouse, and offers counseling, children's programs and legal help with protection orders, all free.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "TESSA",
+        "domestic violence",
+        "Colorado Springs",
+        "crisis services",
+        "self-help"
+      ],
+      "pub": "2026-12-28T11:49:53Z",
+      "upd": "2026-12-28T11:49:53Z",
+      "body": [
+        "For survivors of domestic and sexual violence in El Paso County, TESSA of Colorado Springs keeps its Safeline answered day and night. The 24/7 Safeline, (719) 633-3819, is staffed around the clock by advocates who can talk through a caller's options, and texts are accepted as well.",
+        "TESSA helps survivors of domestic and sexual violence, stalking and human trafficking in El Paso County. Beyond the crisis line, the nonprofit provides a confidential safehouse, victim advocacy, counseling, children's programs, and legal help with protection orders. Everything the organization offers is free and confidential.",
+        "The office at 435 Gold Pass Heights in Colorado Springs runs Monday through Thursday from 7:30 a.m. to 4:30 p.m. and Friday from 7:30 a.m. to noon, but the Safeline never closes. More information, including how to reach services, is at tessacs.org.",
+        "Advocates are quick to stress the first rule of crisis response: if you are in immediate danger, call 911 first. For everything that follows an emergency, TESSA's line is the front door to safehousing, counseling and the court paperwork that keeps a survivor protected."
+      ]
+    },
+    {
       "slug": "el-paso-military-veteran-events-weekly-guide",
       "category": "events",
       "counties": [
@@ -14882,5 +14914,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T11:35:25Z"
+  "updated": "2026-12-28T11:49:53Z"
 }
