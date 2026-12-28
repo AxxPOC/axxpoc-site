@@ -99,6 +99,37 @@
   },
   "articles": [
     {
+      "slug": "southern-ute-disaster-declaration-congressmen-urge-trump",
+      "category": "public-safety",
+      "counties": [
+        "La Plata County",
+        "Archuleta County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado's senators and Rep. Hurd urge Trump to declare a disaster for the Southern Ute Tribe",
+      "dek": "Sens. Michael Bennet and John Hickenlooper and Rep. Jeff Hurd asked the president to approve a major disaster declaration after October's floods tore through the Southern Ute Reservation, saying the tribe has exhausted its own resources.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-mountain.jpg",
+      "tags": [
+        "Southern Ute Indian Tribe",
+        "disaster declaration",
+        "flooding",
+        "Southwest Colorado"
+      ],
+      "body": [
+        "Colorado's three federal lawmakers are asking President Trump to approve a major disaster declaration for the Southern Ute Indian Tribe after historic flooding tore through the reservation in late October, according to a letter from Sens. Michael Bennet and John Hickenlooper and Rep. Jeff Hurd reported by The Gazette.",
+        "The letter backs Acting Chairman Marjorie Barry's December 18 request for a Presidential Major Disaster Declaration for flooding that hit the reservation between October 31 and November 2, following an earlier round of storms in late October. \"The Tribe has exhausted all currently available resources for this disaster,\" the lawmakers wrote, urging the administration to expedite approval and provide the federal assistance the tribe needs to recover.",
+        "The storms were destructive across southwestern Colorado, not just the reservation. Back-to-back systems in late October and early November ripped apart highways, isolated communities and forced evacuations, according to The Colorado Sun, including a collapsed section of Colorado 151, the road that runs from Pagosa Springs across the reservation toward Ignacio. The Durango Herald reported roughly $11 million in road and infrastructure damage tied to the floods.",
+        "The tribe is the largest employer in southwest Colorado, and the lawmakers say severe damage to transportation and energy infrastructure threatens the livelihoods of tribal members, reservation residents and the surrounding regional economy. Barry's request asks for public assistance, categories A through G, and hazard mitigation funding reservation-wide, according to the senators' office.",
+        "The request is one of several similar asks from the flood-stricken region, and the Sun notes some earlier requests have been denied. The tribe is working through road repairs and home access improvements now, with a push to get roads and culverts in shape before the spring runoff."
+      ]
+    },
+    {
       "slug": "colorado-springs-nye-forecast-warm-dry-end-to-2026",
       "category": "weather",
       "counties": [
@@ -216,6 +247,36 @@
         "The Colorado State Patrol says the crash happened around 9:30 a.m. Monday, when two gravel hauling trucks were driving along Highway 96 east of Highway 165. According to CSP, the truck in front lost control, and the truck behind it also lost control while trying to avoid the first. FOX21 reported the crashed haulers are from a Pueblo company.",
         "The sheriff's office reported one major injury in the crash. Crews requested assistance from the Colorado State Patrol's hazardous materials team and the United States Forest Service, along with other agencies, according to the sheriff's office, which shared the closure on its Facebook page.",
         "Drivers in the Wetmore and Mackenzie Junction area were being asked to avoid the stretch of Highway 96 while crews worked the scene. The sheriff's office said the closure would last until at least 1 p.m., and this is a developing story; check the Custer County Sheriff's Office and the Colorado State Patrol for the latest on when the highway reopens."
+      ]
+    },
+    {
+      "slug": "csp-epc-springs-dui-patrols-new-years-eve",
+      "category": "public-safety",
+      "counties": [
+        "El Paso County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "CSP, sheriff's office and Springs police adding DUI patrols for New Year's Eve",
+      "dek": "Colorado State Patrol's DUI Task Force Travel Team is teaming up with El Paso County deputies and Colorado Springs police on December 31 and January 1, and it is asking drivers to report suspected impaired drivers.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "El Paso County",
+        "Colorado State Patrol",
+        "DUI",
+        "New Year's Eve"
+      ],
+      "body": [
+        "Colorado State Patrol's DUI Task Force Travel Team will partner with the El Paso County Sheriff's Office and the Colorado Springs Police Department for increased patrols on New Year's Eve, according to CSP. The effort targets impaired drivers across El Paso County and Colorado Springs during one of the busiest drinking-and-driving nights of the year.",
+        "The travel team will concentrate its resources on December 31 and January 1, focusing on deterring impaired drivers on major arteries and feeder roads, CSP said. Troopers will look for drivers under the influence of alcohol, drugs or a combination of the two.",
+        "The holiday has kept troopers busy before. On last year's New Year's holiday, CSP said troopers arrested almost 50 impaired drivers statewide and responded to 21 crashes. So far this year in El Paso County, CSP has investigated 165 crashes involving an impaired driver.",
+        "CSP is also asking the public's help in spotting impaired drivers. Troopers say to keep your distance from a suspected impaired driver and get out of the way, then contact CSP by calling *CSP (*277) or 911. When you call, CSP asks for what you can provide from the vehicle description, license plate number, location, direction of travel, driver description and the behavior you are seeing.",
+        "If your New Year's Eve plans include drinks, CSP's advice is simple: plan a sober ride before the night starts, whether that is a designated driver, rideshare or staying put until it is safe to drive."
       ]
     },
     {
@@ -15618,5 +15679,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T21:02:42Z"
+  "updated": "2026-12-28T21:15:44Z"
 }
