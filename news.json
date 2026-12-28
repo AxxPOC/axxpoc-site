@@ -99,6 +99,37 @@
   },
   "articles": [
     {
+      "slug": "silver-key-senior-services-food-rides-benefits-help",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Silver Key: food, rides and benefits help so older neighbors stay independent",
+      "dek": "The Colorado Springs nonprofit supports people 60 and older with a food pantry, meal programs, door-to-door rides to medical appointments, benefits help, free tax preparation and social activities.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-community.jpg",
+      "tags": [
+        "Silver Key",
+        "seniors",
+        "Colorado Springs",
+        "food assistance",
+        "self-help"
+      ],
+      "pub": "2026-12-28T12:36:13Z",
+      "upd": "2026-12-28T12:36:13Z",
+      "body": [
+        "Silver Key Senior Services supports people 60 and older across Colorado Springs so they can keep living on their own. Its programs cover a food pantry and meal programs, door-to-door rides to medical appointments and errands, help with benefits, free tax preparation, and activities that keep seniors connected.",
+        "The rides stand out: call the main number, (719) 884-2300, to sign up as a rider, then schedule trips where you need to go. Family members can call on a parent's behalf as well.",
+        "Silver Key's office at 1625 S Murray Blvd is open Monday through Friday from 8 a.m. to 5 p.m., and more information is at silverkey.org. Contact details on our self-help page were verified December 2026; if a number does not connect, check the website."
+      ]
+    },
+    {
       "slug": "988-suicide-crisis-lifeline-free-24-7-help",
       "category": "safety",
       "counties": [
@@ -14979,5 +15010,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T12:23:36Z"
+  "updated": "2026-12-28T12:36:13Z"
 }
