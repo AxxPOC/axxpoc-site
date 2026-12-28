@@ -99,6 +99,36 @@
   },
   "articles": [
     {
+      "slug": "star-act-veterans-benefits-bill-passes-congress",
+      "category": "community",
+      "counties": [
+        "El Paso County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The Star Act, pushed hard by Pikes Peak veterans, clears Congress",
+      "dek": "Congress approved the bill named for Maj. Richard Star so 59,000 combat-injured retirees can collect full retirement and disability pay, after Colorado Springs-area advocates helped strip out a provision that would have cut $57 billion in benefits.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": "4 min",
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "veterans",
+        "Star Act",
+        "VA benefits",
+        "Colorado Springs"
+      ],
+      "body": [
+        "More than five years after Maj. Richard Star died of lung cancer, Congress has approved the bill named in his honor, and it now waits only for President Trump's signature, according to The Gazette. The Star Act was folded into an omnibus package of about 60 measures, known collectively as the Maj. Richard Star Take Care of America's Veterans Act, that legislation Pikes Peak region veterans fought to improve and pass.",
+        "The core promise: the package ensures 59,000 combat-injured military retirees receive both their retirement and disability pay in full. Under the old rule, their retirement pay was reduced dollar-for-dollar by their disability benefits, the Senate Armed Services Committee said. The change applies without regard to years of service or disability rating.",
+        "Colorado Springs-area advocates were central to shaping the final bill. Steve Kjonaas, Colorado's legislative director for the VFW, and Russ Miller, the national commandant of the Marine Corps League, helped push lawmakers to strip out a provision that would have cut disability benefits for veterans with sleep apnea and tinnitus, conditions that account for some of the most common service-connected claims. Sen. Jerry Moran, R-Kan., chairman of the Senate Veterans Affairs Committee, agreed to remove the roughly $57 billion cut on December 11, which Kjonaas called the turning point. More than 20 national veterans organizations, including the VFW, American Legion and Iraq and Afghanistan Veterans of America, followed with a joint letter urging passage.",
+        "Star, an Army combat engineer who served in Desert Shield/Desert Storm and then Iraq and Afghanistan, spent the final months of his life advocating for fellow veterans while being treated for lung cancer that followed exposure to burn pits and other environmental hazards, according to the Military Officers Association of America. The bill carrying his name was introduced shortly after his death in February 2021.",
+        "For Miller, a medically retired Marine injured in the late 1980s, the stakes are practical: many younger veterans cannot live on a disability pension alone in today's economy. The bill also funds expanded health care access and studies of conditions like repetitive low-level blast exposure, though the American Federation of Government Employees has criticized its shift toward community care as a threat to the VA's direct-care system."
+      ]
+    },
+    {
       "slug": "southern-ute-disaster-declaration-congressmen-urge-trump",
       "category": "public-safety",
       "counties": [
@@ -15679,5 +15709,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T21:15:44Z"
+  "updated": "2026-12-28T21:47:23Z"
 }
