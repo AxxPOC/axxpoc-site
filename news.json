@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "cmzoo-grizzly-cubs-scout-ranger-first-christmas",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Scout and Ranger got their first Christmas: Cheyenne Mountain Zoo's grizzly cubs tore into holiday presents",
+   "dek": "The zoo's two orphaned grizzly cubs, who arrived from Montana in June, spent Christmas Day unwrapping treat-filled presents, per the zoo.",
+   "writer": "Naomi Kim",
+   "date": "December 27, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-holiday.jpg",
+   "tags": [
+    "Cheyenne Mountain Zoo",
+    "grizzly cubs",
+    "Scout and Ranger",
+    "Christmas",
+    "Colorado Springs"
+   ],
+   "pub": "2026-12-28T04:50:55Z",
+   "upd": "2026-12-28T04:50:55Z",
+   "body": [
+    "Cheyenne Mountain Zoo marked Christmas Day by handing presents to its two grizzly bear cubs, Scout and Ranger, wrapping boxes stuffed with holiday treats for the pair to tear into, per FOX21 News Colorado and the zoo.",
+    "It was the cubs' first Christmas since arriving at the zoo. Scout and Ranger came to Colorado Springs in June 2026 as six-month-old orphans after a 10-hour drive from Montana, and they are the first orphaned grizzlies to call the zoo home in more than 20 years, according to the zoo.",
+    "The cubs did not step into public view right away after their arrival, and zookeepers spent the fall getting them settled. By Christmas they were comfortable enough to rip through wrapping paper and go straight for the fish inside, the zoo's holiday video shows.",
+    "The cubs' arrival also carried a conservation note: combined with the zoo's existing funds, a public effort around the pair put $18,000 toward grizzly bear conservation, according to the zoo.",
+    "With their first Christmas behind them, Scout and Ranger continue settling into life at the zoo, two cubs who started as Montana orphans and now spend winter afternoons chasing treats through their Colorado Springs habitat."
+   ]
+  },
+  {
    "slug": "winter-grass-fire-risk-dry-winds-drought-explainer",
    "category": "safety",
    "counties": [
@@ -13921,5 +13954,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T04:35:47Z"
+ "updated": "2026-12-28T04:50:55Z"
 }
