@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "project-cope-utility-shutoff-assistance-colorado-springs",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Project COPE: utility shutoff help for Colorado Springs Utilities customers, year-round",
+      "dek": "The local program dedicated entirely to keeping utility customers connected applies year-round, with a shutoff notice moving you up the list.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "Project COPE",
+        "utility assistance",
+        "Colorado Springs Utilities",
+        "2-1-1",
+        "self-help"
+      ],
+      "pub": "2026-12-28T14:38:23Z",
+      "upd": "2026-12-28T14:38:23Z",
+      "body": [
+        "Project COPE is the local program dedicated entirely to utility payment assistance, helping Colorado Springs Utilities customers who are facing disconnection because of a crisis or emergency. It runs year-round, not just in winter.",
+        "Applications go through Pikes Peak United Way's 2-1-1 line, which records and routes utility-assistance requests to the right intake site. If you have a shutoff notice in hand, say so when you call: it moves you up.",
+        "Project COPE takes applications via 2-1-1 or through Pikes Peak United Way at 518 N Nevada Ave. The 2-1-1 line answers 24 hours a day. More information is at projectcopecs.org.",
+        "Contact details on our self-help page were verified December 2026; if a number does not connect, check the website. In a life-threatening emergency, always dial 911."
+      ]
+    },
+    {
       "slug": "westside-cares-food-pantry-westside-colorado-springs",
       "category": "community",
       "counties": [
@@ -15138,5 +15170,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T13:53:10Z"
+  "updated": "2026-12-28T14:38:23Z"
 }
