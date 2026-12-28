@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "boebert-resigns-before-term-ends",
+      "category": "community",
+      "counties": [
+        "Douglas"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Lauren Boebert resigns from Congress before her term ends; Laubacher sworn in Jan. 3",
+      "dek": "The Windsor Republican announced her immediate resignation on the House floor nearly two weeks early, saying she won't take the roughly $5,000 in remaining salary; her successor takes office with the 120th Congress on Jan. 3.",
+      "writer": "Naomi Kim",
+      "date": "December 27, 2026",
+      "read": 4,
+      "image": "assets/news/news-blackrock.jpg",
+      "tags": [
+        "Lauren Boebert",
+        "Eileen Laubacher",
+        "4th Congressional District",
+        "resignation",
+        "Congress"
+      ],
+      "body": [
+        "U.S. Rep. Lauren Boebert announced on the House floor Dec. 21 that she is resigning from Congress \"immediately,\" vacating her seat nearly two weeks before her term expires. The Windsor Republican lost her bid for reelection last month in Colorado's 4th Congressional District. \"Washington may be losing a congresswoman, but America is not losing a fighter,\" Boebert said in her floor speech.",
+        "Boebert's successor, Democrat Eileen Laubacher, is scheduled to be sworn in with the entire 120th Congress on Jan. 3. Laubacher, a retired rear admiral in the U.S. Navy and first-time candidate, unseated Boebert on Nov. 3 by a margin of just under 1% in the district anchored by Douglas County and covering Colorado's Eastern Plains. The district last elected a Democrat in 2008, and President Donald Trump carried it by more than 18 points in 2024.",
+        "Soon after announcing her resignation, Boebert told reporters the move prevents taxpayers from paying the remaining couple of weeks of her salary, roughly $5,000, while giving her a head start in the private sector. \"I'm not going to sit here and just siphon taxpayer dollars,\" she said. Within the hour, a page appeared on Cameo offering made-to-order videos from Boebert for $138 apiece, soon discounted to $120.",
+        "Serving her third term, Boebert was Colorado's senior elected Republican. She won her first term in 2020 by defeating five-term Rep. Scott Tipton in the 3rd Congressional District, held off Democrat Adam Frisch by 546 votes in 2022 in the closest House race in the country, then moved to the safer 4th District after Rep. Ken Buck declined to seek another term. Her tenure included the late-2023 ejection from a Denver performance of the musical \"Beetlejuice\" that drew international attention.",
+        "Hours before she resigned, bipartisan legislation she championed, the Finish the Arkansas Valley Conduit Act, passed the full House on a voice vote. The bill aims to help finance completion of a long-planned water project intended to bring clean drinking water to 50,000 residents in southeastern Colorado. It already passed the Senate with Democratic Sen. Michael Bennet as chief sponsor and is headed to President Trump's desk; Boebert said Trump told her he will sign it, a reversal from his veto of a nearly identical bill a year ago."
+      ],
+      "pub": "2026-12-28T08:14:26Z",
+      "upd": "2026-12-28T08:14:26Z"
+    },
+    {
       "slug": "colorado-lawmakers-lieder-settlement-165k",
       "category": "community",
       "counties": [
@@ -14402,5 +14435,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T07:48:39Z"
+  "updated": "2026-12-28T08:14:26Z"
 }
