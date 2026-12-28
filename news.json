@@ -99,6 +99,36 @@
   },
   "articles": [
     {
+      "slug": "jefferson-county-dakota-station-targeted-shooting",
+      "category": "crime",
+      "counties": [
+        "Jefferson County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Targeted shooting leaves bullet holes in cars and homes in Dakota Station",
+      "dek": "Deputies in Jefferson County say rapid gunfire struck several cars and a home in the 9600 block of West Chatfield Avenue on Sunday night, injuring no one; the shooting was targeted and there is no threat to the public.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "Jefferson County",
+        "shooting",
+        "Dakota Station",
+        "Jefferson County Sheriff's Office"
+      ],
+      "body": [
+        "A burst of gunfire sent neighbors in Jefferson County's Dakota Station neighborhood ducking for cover Sunday night after bullets struck multiple cars and a nearby home, per FOX31. The Jefferson County Sheriff's Office says the shooting happened around 7:45 p.m. in the 9600 block of West Chatfield Avenue.",
+        "Resident Sarah Stelter was upstairs putting away laundry when she heard what she first thought were fireworks, then roughly ten shots of rapid gunfire. When it stopped, she found the damage was about ten feet from her home: bullet holes in the townhome she shares a wall with, a truck's back window shot out and multiple cars struck.",
+        "The sheriff's office says deputies believe the shooting was targeted and that there is no threat to the public. No one was injured. Investigators are working leads to track down a suspect and have not released a suspect description or what may have led to the shooting.",
+        "One longtime resident told FOX31 the neighborhood had always felt safe before Sunday, saying the incident scared her to the core. Stelter said the close call has changed how she thinks about safety at home.",
+        "Anyone with information is asked to contact the Jefferson County Sheriff's Office."
+      ]
+    },
+    {
       "slug": "co-federal-court-cell-phone-lockup-pilot-jan-4",
       "category": "public-safety",
       "counties": [
@@ -15801,5 +15831,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T22:23:08Z"
+  "updated": "2026-12-28T22:47:20Z"
 }
