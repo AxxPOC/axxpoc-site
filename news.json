@@ -99,6 +99,37 @@
   },
   "articles": [
     {
+      "slug": "highway-91-avalanche-mitigation-closure-copper-leadville",
+      "category": "traffic",
+      "counties": [
+        "Lake County",
+        "Summit County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "CDOT to close Highway 91 Tuesday morning for avalanche mitigation",
+      "dek": "The highway between Leadville and Copper Mountain shuts down Tuesday around 10 a.m. while crews bring down unstable snow and clear debris; the work should wrap near 11 a.m.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "CDOT",
+        "Highway 91",
+        "avalanche",
+        "Leadville",
+        "Copper Mountain"
+      ],
+      "body": [
+        "Highway 91 between Copper Mountain and Leadville will close Tuesday morning while the Colorado Department of Transportation completes avalanche mitigation, per CDOT. The closure runs between Canterbury Lane, just north of Leadville, and Interstate 70 at Copper Mountain, covering mileposts three through 22.",
+        "The avalanche work begins Tuesday at 10 a.m. and is expected to finish around 11 a.m. CDOT says crews bring down unstable snow from the mountainside and clear debris, and that the agency closes highways at the location of an avalanche path when there is a high risk of avalanche danger.",
+        "Travelers between Leadville and the I-70 corridor at Copper Mountain should plan around the hour-long closure, which affects the main route linking the two towns.",
+        "The stretch has a history of avalanche trouble: in 2019, an avalanche on Highway 91 between the two cities buried four cars, though the occupants were unharmed."
+      ]
+    },
+    {
       "slug": "jefferson-county-dakota-station-targeted-shooting",
       "category": "crime",
       "counties": [
@@ -15831,5 +15862,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T22:47:20Z"
+  "updated": "2026-12-28T23:23:08Z"
 }
