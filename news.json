@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "peppermint-porch-monument-year-round-christmas",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "From heartbreak to holiday magic: The Peppermint Porch opens in Monument",
+      "dek": "After losing her mother and her husband two years ago, Monument business owner Tammy Crawford turned a vacant house at 244 Washington St. into a year-round Christmas boutique.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": 5,
+      "image": "assets/news/news-mountain.jpg",
+      "tags": [
+        "Monument",
+        "small business",
+        "The Peppermint Porch",
+        "Tri-Lakes Chamber of Commerce"
+      ],
+      "body": [
+        "What began as an empty house and an uncertain future for longtime Monument business owner Tammy Crawford has become a place where Christmas can be celebrated throughout the year. The Peppermint Porch, a year-round Christmas boutique at 244 Washington St. in historic downtown Monument, celebrated its grand opening Dec. 12 with a ribbon-cutting hosted by the Tri-Lakes Chamber of Commerce. Inside: Christmas-themed kitchen accessories, specialty confections, hot cocoa supplies, vintage-inspired merchandise and colorful holiday decorations.",
+        "Crawford, who also owns The Enchanted Florist in Monument, established that shop in 2010 after a career in fashion design, interior decorating and artistic restoration. The new business is the culmination of a deeply personal journey through grief, financial hardship and faith. Two years ago, after the death of her mother, she traveled to California to help care for her father; the family eventually relocated him to Colorado, and he bought a Monument property with two houses, planning to occupy the smaller one while Crawford moved her floral shop into the larger house facing Washington Street.",
+        "The house needed considerably more renovation than anticipated, and just two months after her father purchased the property, her husband, Tom, unexpectedly died. His death, compounded by financial hardships she subsequently discovered, forced her to abandon her plans, and the house sat vacant. While praying and contemplating what to do with the property, Crawford reflected on the popularity of the Christmas displays she had long built into The Enchanted Florist. \"What if I moved Christmas into its own house?\" she thought.",
+        "A licensed home remodeler, interior designer and artist, Crawford used her professional experience to build an atmosphere that evokes childhood memories and family traditions, with a decorated tree, vintage furnishings and holiday collectibles arranged like a family living room. \"I don't want The Peppermint Porch to feel like just another retail store,\" she said. \"I want people to feel something when they walk through the door.\"",
+        "Christmas merchandise stays central, but the challenge of attracting customers outside the holiday shopping season is real, and Crawford is planning for it with regularly changing displays and seasonal collections. \"I'm not simply selling Christmas decorations,\" she said. \"I'm hoping to help people create memories, carry on family traditions, and rediscover the joy and wonder that make Christmas so special.\""
+      ],
+      "pub": "2026-12-28T09:43:51Z",
+      "upd": "2026-12-28T09:43:51Z"
+    },
+    {
       "slug": "jared-polis-two-terms-exit-interview-legacy",
       "category": "community",
       "counties": [
@@ -14584,5 +14616,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T09:22:05Z"
+  "updated": "2026-12-28T09:43:51Z"
 }
