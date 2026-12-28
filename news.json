@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "hartsook-ethics-complaint-israel-trip",
+      "category": "community",
+      "counties": [
+        "Douglas"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "State Rep. Anthony Hartsook of Parker faces ethics complaint over unreported Israel trip",
+      "dek": "The Independent Ethics Commission accepted Rep. Bob Marshall's complaint alleging the Parker Republican accepted travel and expenses from Israel's foreign ministry for a 2025 delegation trip without reporting them.",
+      "writer": "Owen Brooks",
+      "date": "December 27, 2026",
+      "read": 4,
+      "image": "assets/news/news-police.jpg",
+      "tags": [
+        "Anthony Hartsook",
+        "Bob Marshall",
+        "ethics",
+        "Independent Ethics Commission",
+        "Colorado Legislature"
+      ],
+      "body": [
+        "State Rep. Anthony Hartsook, the Parker Republican who represents House District 44, faces an ethics complaint alleging he accepted an unreported gift from the Israeli government. The complaint with the Colorado Independent Ethics Commission was filed by Rep. Bob Marshall, a Highlands Ranch Democrat, and the commission voted to accept it in November.",
+        "The complaint centers on Hartsook's 2025 gifts and honoraria report. In September 2025, Hartsook joined a four-day trip to Israel that included more than 250 lawmakers from all 50 states, hosted by the Israeli foreign ministry as part of its 50 States One Israel initiative. Travel and expenses for the event were not reported. Hartsook did report a travel gift of $3,875 from the government of Taiwan for a separate trip in October 2025; Rep. Dusty Johnson of Fort Morgan was also on that trip and reported the travel gift at the same amount.",
+        "Other Colorado lawmakers were on the September trip as well. Sen. Kyle Mullica, a Thornton Democrat, told Colorado Politics he did not know he had to report the gift and said he would file the report. Rep. Lori Garcia Sander, an Eaton Republican, and then-Rep. Jacque Phillips, a Northglenn Democrat, did not file gifts or honoraria reports for the trip; Garcia Sander did not return a call for comment. Then-Senate President Pro Tem Dafna Michaelson Jenet also attended but did not report the travel gift; she resigned from the Senate last February, in part over low lawmaker pay, to lead a pro-Israel nonprofit. Speaker-elect Jennifer Bacon of Denver traveled to Israel in late May 2025 and did report the gift, valued at $6,700.",
+        "The complaint started as a campaign finance complaint filed by Lloyd Guthrie of Littleton in November 2025, alleging Hartsook would not have been invited if he were not a sitting lawmaker. The Secretary of State's Elections Division dismissed it, writing that it identified no violation of campaign finance law and that a missing gifts or honoraria report falls outside its jurisdiction. The division noted that failing to report or filing a false or incomplete report can be a misdemeanor charge carrying a fine of not less than $50 and not more than $1,000, handled by the district attorney.",
+        "Marshall filed the ethics complaint on Sept. 14, one day before the one-year statute of limitations expired. His complaint is the only one the commission accepted in 2026. Hartsook did not respond to Colorado Politics' request for comment or explain why he reported one foreign trip in 2025 but not the other."
+      ],
+      "pub": "2026-12-28T08:21:11Z",
+      "upd": "2026-12-28T08:21:11Z"
+    },
+    {
       "slug": "boebert-resigns-before-term-ends",
       "category": "community",
       "counties": [
@@ -14435,5 +14468,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T08:14:26Z"
+  "updated": "2026-12-28T08:21:11Z"
 }
