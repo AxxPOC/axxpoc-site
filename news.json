@@ -99,6 +99,50 @@
   },
   "articles": [
     {
+      "slug": "colorado-2024-housing-laws-progress-update",
+      "category": "community",
+      "counties": [
+        "El Paso",
+        "Teller",
+        "Denver",
+        "Arapahoe",
+        "Adams",
+        "Jefferson",
+        "Boulder",
+        "Weld",
+        "Larimer"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado's 2024 housing laws hit their marks: 424,000 lots now allow ADUs, 210 local governments on board",
+      "dek": "The state's year-end progress report on HB 1152, HB 1313 and SB 174 shows most subject communities complying, though Colorado Springs has pushed back.",
+      "writer": "Sarah Jenkins",
+      "date": "December 27, 2026",
+      "read": 4,
+      "image": "assets/news/news-commute.jpg",
+      "tags": [
+        "housing",
+        "ADU",
+        "HB 1152",
+        "HB 1313",
+        "SB 174",
+        "Polis",
+        "DOLA",
+        "transit-oriented communities"
+      ],
+      "body": [
+        "Three Colorado housing laws passed in 2024 are, by the state's own accounting, moving faster than expected. Gov. Jared Polis, the Department of Local Affairs and the Colorado Energy Office highlighted year-end progress this week on House Bill 1152, House Bill 1313 and Senate Bill 174, which together loosen restrictions on accessory dwelling units, push housing density near transit corridors, and fund local housing planning.",
+        "The headline numbers: 210 local governments have received technical or financial assistance on at least one of the three laws, and 78 communities that are not subject to the mandates have opted in voluntarily. DOLA's assistance team has handed out more than 100 tools and resources and run more than 170 presentations and webinars with cities and counties.",
+        "Under HB 1152, about 80% of the jurisdictions required to allow ADUs are compliant or actively seeking compliance, and 17 more communities have voluntarily opted in. DOLA has awarded over $2.1 million in ADU grants to 18 local governments, and more than 424,000 lots statewide now allow an ADU for the first time or have a streamlined permitting process. Under HB 1313, $13.3 million went to four communities in the first round of transit-oriented infrastructure grants in early 2026, nearly 70% of jurisdictions have cleared the first benchmark of a preliminary assessment report, and five have finished all three benchmarks more than a year ahead of schedule. Under SB 174, DOLA published its first-ever Statewide Housing Needs Assessment in November, and nearly 60% of subject jurisdictions have submitted approved assessments ahead of the Dec. 31 deadline.",
+        "Not everyone is on board. Colorado Public Radio has reported that communities including Westminster, Arvada, Colorado Springs and Northglenn have hinted or outright said they will not comply with some of the new laws, and Polis himself has acknowledged the policies drew mixed reactions from local governments. In May 2025 he signed an executive order declaring that local governments that do not comply will not be eligible for more than $250 million in state grants.",
+        "State officials say the payoff is lower housing costs, less traffic and pollution, and more attainable homeownership, with housing options concentrated near transit and jobs. Whether the holdout communities come around, and how the grant deadline shakes out on Dec. 31, will shape how much of that actually gets built in 2027."
+      ],
+      "pub": "2026-12-28T07:05:43Z",
+      "upd": "2026-12-28T07:05:43Z"
+    },
+    {
       "slug": "colorado-snowpack-below-median-late-december",
       "category": "weather",
       "counties": [
@@ -14243,5 +14287,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T06:53:12Z"
+  "updated": "2026-12-28T07:05:43Z"
 }
