@@ -99,6 +99,35 @@
   },
   "articles": [
     {
+      "slug": "peppermint-porch-christmas-boutique-opens-monument",
+      "category": "community",
+      "counties": [
+        "El Paso County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "A year-round Christmas shop opens in downtown Monument",
+      "dek": "Tammy Crawford turned an empty Washington Street house into The Peppermint Porch after losing her husband and her plans for it, and opened it Dec. 12 with a Tri-Lakes Chamber ribbon-cutting.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "Monument",
+        "The Peppermint Porch",
+        "small business",
+        "Tri-Lakes Chamber"
+      ],
+      "body": [
+        "A house in historic downtown Monument that sat empty through hard times is now The Peppermint Porch, a year-round Christmas boutique at 244 Washington St. Owner Tammy Crawford celebrated its grand opening December 12 with a ribbon-cutting hosted by the Tri-Lakes Chamber of Commerce, per The Gazette.",
+        "Crawford, who has run The Enchanted Florist in Monument since 2010, first planned to move her floral shop into the larger of two houses on a Monument property her father bought so the family could live closer together. The renovation proved bigger than expected, and two months after the purchase her husband, Tom, died unexpectedly. Financial hardships she uncovered afterward forced her to abandon the plan, and the house sat vacant.",
+        "The idea for the shop came later, she said, as she thought about the Christmas displays that had long drawn attention at The Enchanted Florist: what if Christmas got its own house? The Peppermint Porch now carries Christmas decorations, vintage-inspired merchandise, gifts, home decor, specialty confections and seasonal treasures.",
+        "A licensed home remodeler, interior designer and artist, Crawford designed the interior to feel like a family living room at the holidays rather than a retail floor. \"I don't want The Peppermint Porch to feel like just another retail store,\" she told The Gazette. \"I want people to feel something when they walk through the door.\""
+      ]
+    },
+    {
       "slug": "csp-coroner-ids-pedestrians-killed-december-crashes",
       "category": "public-safety",
       "counties": [
@@ -15739,5 +15768,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T22:01:49Z"
+  "updated": "2026-12-28T22:10:12Z"
 }
