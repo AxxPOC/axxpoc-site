@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "colorado-lawmakers-lieder-settlement-165k",
+      "category": "community",
+      "counties": [
+        "Denver"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Lawmakers approve $165,000 settlement for former aide who sued Rep. Sheila Lieder",
+      "dek": "The General Assembly's Committee on Legal Services voted 5-4 on Dec. 18 to settle Nicolas Buttrey's lawsuit, which claimed the Lakewood lawmaker directed campaign work during paid legislative hours; a second aide's lawsuit remains pending.",
+      "writer": "Sarah Jenkins",
+      "date": "December 27, 2026",
+      "read": 4,
+      "image": "assets/news/news-commute.jpg",
+      "tags": [
+        "Sheila Lieder",
+        "Committee on Legal Services",
+        "settlement",
+        "Fair Campaign Practices Act",
+        "Colorado General Assembly"
+      ],
+      "body": [
+        "A Colorado legislative committee has approved a $165,000 payment to settle a lawsuit filed by a former aide against a Democratic lawmaker. The General Assembly's Committee on Legal Services voted 5-4 on Dec. 18 to pay Nicolas Buttrey, one of two former aides who sued Rep. Sheila Lieder, a Lakewood Democrat elected to the state Senate last month. The money comes from the Legislative Expenses Cash Fund, and the settlement also covers a previously undisclosed complaint filed with the Colorado Civil Rights Commission.",
+        "Five of the committee's six Democrats voted for the settlement, while the three Republicans and Sen. Julie Gonzales, a Denver Democrat, voted against. Sen. Lisa Frizell, R-Castle Rock, was excused from the vote. \"If the champion of workers' rights is settling lawsuits out of court, there's a 'there there' we should be paying attention to,\" said Sen. Byron Pelton, R-Sterling.",
+        "Buttrey sued claiming Lieder repeatedly directed him to work on her political campaign, Lieder for Colorado, during hours he was reporting as paid legislative time, which his lawsuit called illegal under the Fair Campaign Practices Act. The suit says that on May 14, Lieder directed him to do endorsement outreach and prepare for a Democratic Party fundraising event during aide hours; he objected in writing, was told to do the work on his lunch break, resigned the campaign manager role that day and reported her conduct to the Legislative Aide Program manager, House Human Resources and the chief clerk of the House. The lawsuit says the chief clerk confirmed in writing that the conduct was improper and copied Lieder.",
+        "A second lawsuit against Lieder is still pending in Denver District Court, filed last August by former aide Jennifer Chick, who claims she was forced to resign after what she describes as unbearable, continued retaliation from December 2022 to August 2024. She alleges Lieder required her to work on reelection business during the 2023 and 2024 interim sessions, and that she was told campaign events were part of her legislative aide duties.",
+        "Lieder, who did not respond to a request for comment from Colorado Politics, is scheduled to take her Senate seat when the legislature convenes next month."
+      ],
+      "pub": "2026-12-28T07:48:39Z",
+      "upd": "2026-12-28T07:48:39Z"
+    },
+    {
       "slug": "primavera-eight-years-lieutenant-governor",
       "category": "community",
       "counties": [
@@ -14369,5 +14402,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T07:34:48Z"
+  "updated": "2026-12-28T07:48:39Z"
 }
