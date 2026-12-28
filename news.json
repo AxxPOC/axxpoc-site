@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "colorado-ev-2030-goal-short-federal-tax-credit",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Colorado likely to fall short of its 2030 electric car goal after the federal tax credit ended, but sales are creeping back",
+   "dek": "The Colorado Energy Office now projects 600,000 to 700,000 electric cars on state roads by 2030, short of the 940,000 target set by Gov. Polis in 2019, and Colorado Springs buyers are feeling the changed math at the dealership.",
+   "writer": "Owen Brooks",
+   "date": "December 27, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "electric vehicles",
+    "Colorado Energy Office",
+    "EV tax credit",
+    "Gov. Jared Polis",
+    "charging stations",
+    "Colorado Springs"
+   ],
+   "pub": "2026-12-28T05:19:23Z",
+   "upd": "2026-12-28T05:19:23Z",
+   "body": [
+    "When Gov. Jared Polis took office, his first executive order set a goal of Coloradans driving 940,000 electric cars by 2030 to clean up air quality and cut greenhouse gas emissions. The state has made real progress toward it, with about 222,000 electric and plug-in hybrid cars now on Colorado roads, roughly 3.5% of the vehicles on the road, up from about 15,900 when Polis took office, according to Colorado Energy Office data. But the office's executive director now says the state is unlikely to reach the goal.",
+    "The Colorado Energy Office invested $71.8 million to install 795 fast-charging ports, including $23.2 million awarded this fall, and the state gave up millions in tax revenue to encourage residents to buy electric. Will Toor, the office's executive director, said Colorado was on pace to meet the 2030 goal during 2024 and early 2025, but adoption dropped off dramatically after the Trump administration ended the federal EV tax credit in September 2025, seven years early. \"I would say we'll end up somewhere in the 600,000 to 700,000 range by 2030,\" Toor said. \"So still, really good progress, but without the federal government working in tandem, it's a lot more difficult to get there.\"",
+    "The numbers show it. Coloradans bought 69,000 electric and hybrid cars in 2025, and that has fallen to 37,500 in 2026 through early December, according to state data. The Colorado Automobile Dealers Association's report found electric sales recovering slightly after plummeting: they now account for about 10% of the market, down from about 22%. Before the rollback, a Colorado buyer could stack a $7,500 federal credit on a $3,500 state credit and knock $11,000 off a new electric car. The state credit is now $750, and it goes back up in 2027.",
+    "The changed math is visible at Colorado Springs dealerships. Michelle Spivy, a sales manager for the Mike Maroone Chevrolet and Volkswagen dealerships in northern Colorado Springs, said the loss of the credits drove a dramatic decline in electric sales while gas-powered sales stayed healthy. Leases on the Volkswagen ID.4, which the credits had made affordable at $200 to $400 a month, are ending, and many customers are returning the cars rather than buying them, she said. On the Chevrolet side, the state's Vehicle Exchange program, a cash-for-clunkers-style trade-in deal, has driven interest by taking up to $9,000 off a new Chevy Bolt, bringing a roughly $30,000 car down to about $20,000.",
+    "Model choices have narrowed too. The Ford F-150 Lightning was discontinued in 2025 and is expected back in 2027 with a gas-powered generator onboard, per Edmunds; Tesla retired the Model S and X, and Honda's Prologue, Nissan's Ariya and Hyundai's Ioniq 6 have also been dropped or pulled from the U.S. market. Congress passed a law last week banning vehicles or components associated with China, Russia, Iran or North Korea, which could keep Polestar out of the U.S. for up to 15 years. Still, Cox Automotive data shows electric sales recovering through the first three quarters of 2026 after collapsing late last year, and Tesla continues to lead the U.S. market.",
+    "One local incentive is coming: in December, as Polis prepared to leave office, the state announced a lottery for 600 Coloradans to win a $3,000 tax credit on a new electric car. Applications open Jan. 4 and close Jan. 8, and the credit must be spent by Feb. 28. Winners can stack it with the 2027 state credit of $2,000, plus an additional $2,500 on lower-cost vehicles, for up to $7,500 off. Toor pointed to China, where more than half of new cars sold are now electric, as where the market is headed. \"I think Colorado is going to be prepared for that future because of all the charging investments we're making and all of the early market adoption,\" he said."
+   ]
+  },
+  {
    "slug": "colorado-first-day-hikes-jan-1-2027-state-parks",
    "category": "events",
    "counties": [
@@ -13989,5 +14024,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T05:11:15Z"
+ "updated": "2026-12-28T05:19:23Z"
 }
