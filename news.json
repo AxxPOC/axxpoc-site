@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "snowstorm-potential-first-weekend-2027-front-range",
+   "category": "weather",
+   "counties": [
+    "El Paso",
+    "Pueblo",
+    "Fremont"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Snowstorm potential is already building for the first weekend of 2027",
+   "dek": "Gusty winds are the last of any major weather for 2026, per the FOX21 Storm Team. Colorado Springs and Pueblo hit the mid-40s Monday, and snowstorm potential builds Friday night into the first weekend of the new year.",
+   "writer": "Grant Mercer",
+   "date": "December 27, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "FOX21 Storm Team",
+    "snowstorm",
+    "New Year 2027",
+    "Front Range",
+    "I-25",
+    "Pikes Peak region"
+   ],
+   "pub": "2026-12-28T03:44:29Z",
+   "upd": "2026-12-28T03:44:29Z",
+   "body": [
+    "Gusty winds will be the last of any major weather for 2026, according to the FOX21 Storm Team. Downslope winds are keeping temperatures slightly elevated across the Pikes Peak region, with gusts of up to 40 mph along the I-25 corridor through Sunday evening.",
+    "Monday looks mild for late December. Colorado Springs and Pueblo should reach mid-40s afternoon highs, while Canon City temperatures could see near-50 degree highs until midweek warming.",
+    "The bigger story builds later in the week. Snowstorm potential stacks up Friday night heading into the first weekend of the new year, right on the heels of the New Year's holiday. FOX21 notes the probability of precipitation is still several days out, and the Storm Team will continue to monitor the measurable precipitation potential.",
+    "With gusty winds closing out 2026, New Year's Eve itself looks quiet before the snow window opens. Anyone with holiday weekend travel plans should keep an eye on the forecast as the storm picture firms up."
+   ]
+  },
+  {
    "slug": "us24-gutierrez-cano-murder-diaz-vasquez-sentenced",
    "category": "crime",
    "counties": [
@@ -13816,5 +13851,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T03:22:06Z"
+ "updated": "2026-12-28T03:44:29Z"
 }
