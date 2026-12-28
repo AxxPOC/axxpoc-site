@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "ep-county-offices-closed-new-years-day",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "El Paso County offices and courts closed Friday for New Year's Day; sheriff's patrol and 911 keep running",
+   "dek": "El Paso County announced administrative and elected offices, the Combined Courts, the District Attorney and DHS among the closures Friday, Jan. 1, while sheriff's emergency services stay on without interruption.",
+   "writer": "Owen Brooks",
+   "date": "December 27, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "El Paso County",
+    "New Year's Day",
+    "office closures",
+    "courts",
+    "sheriff's office",
+    "Colorado Springs"
+   ],
+   "pub": "2026-12-28T06:07:08Z",
+   "upd": "2026-12-28T06:07:08Z",
+   "body": [
+    "El Paso County's administrative and elected administrative offices and affiliated agencies will be closed Friday, January 1, 2027, in observance of New Year's Day, the county announced December 22. The closure covers the Assessor's Office, the Clerk & Recorder's Office, the 4th Judicial District Attorney's Office, the Offices of the El Paso County Combined Courts, the Colorado State University Extension Office, the Coroner's Office, the Department of Human Services, Public Health, and the Public Trustee & Treasurer's Office.",
+    "The Sheriff's Office administration services will be closed Friday as well, but the county says emergency services will continue without disruption: the 9-1-1 Regional Communications Center, detention operations and patrol all stay on through the holiday.",
+    "The courts follow the Colorado Judicial Branch's 2027 holiday closure schedule, which lists Friday, January 1, 2027 as New Year's Day. The judicial branch notes that bond hearings may occur on some holidays, so people with a court matter scheduled around the holiday should confirm with the court.",
+    "The Department of Human Services is among the closed offices on Friday. People managing benefits cases online can still use the state's PEAK system at colorado.gov/PEAK while county lobbies are shut.",
+    "The closure runs one day: offices reopen with their regular business hours on Monday, January 4, 2027. Anyone needing county services before then should plan around the holiday weekend."
+   ]
+  },
+  {
    "slug": "axxpoc-self-help-center-directory",
    "category": "community",
    "counties": [
@@ -14092,5 +14126,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T05:49:00Z"
+ "updated": "2026-12-28T06:07:08Z"
 }
