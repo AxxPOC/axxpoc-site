@@ -99,6 +99,36 @@
   },
   "articles": [
     {
+      "slug": "wheat-ridge-hobby-lobby-crash-three-hospitalized",
+      "category": "public-safety",
+      "counties": [
+        "Jefferson County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Car plows through Wheat Ridge Hobby Lobby, three hospitalized",
+      "dek": "A vehicle tore nearly the length of the store near West 38th Avenue and Youngfield Street Monday afternoon; police say the driver may have had a medical episode, though that is unconfirmed.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "Wheat Ridge",
+        "crash",
+        "Hobby Lobby",
+        "West Metro Fire Rescue"
+      ],
+      "body": [
+        "A car tore through a Hobby Lobby near West 38th Avenue and Youngfield Street in Wheat Ridge Monday afternoon, sending three people to the hospital with non-life-threatening injuries. West Metro Fire Rescue crews responded at around 1:45 p.m., per KDVR.",
+        "The vehicle traveled almost the entire length of the store before stopping roughly 20 feet short of the back wall. A shopper using a wheelchair near the front entrance escaped uninjured, though the wheelchair was damaged, per the same account.",
+        "The Wheat Ridge Police Department says the preliminary investigation indicates the driver may have experienced a medical episode before the crash, though that explanation remains unconfirmed. Dozens of witnesses saw it happen, per CBS Colorado.",
+        "Investigators are examining the crash, and traffic around the shopping center is limited while police work the scene, per CBS Colorado. No protective measures at the site have been reported yet.",
+        "The crash follows a string of similar vehicle-into-building incidents around the Denver metro in recent months, including a car into a Lakewood massage studio early Monday and two hits on Denver's Wax Trax record store in roughly six months."
+      ]
+    },
+    {
       "slug": "highway-91-avalanche-mitigation-closure-copper-leadville",
       "category": "traffic",
       "counties": [
@@ -15862,5 +15892,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T23:23:08Z"
+  "updated": "2026-12-28T23:44:07Z"
 }
