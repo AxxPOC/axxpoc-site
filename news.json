@@ -99,6 +99,50 @@
   },
   "articles": [
     {
+      "slug": "colorado-snowpack-below-median-late-december",
+      "category": "weather",
+      "counties": [
+        "El Paso",
+        "Teller",
+        "Larimer",
+        "Weld",
+        "Adams",
+        "Denver",
+        "Jefferson",
+        "Jackson",
+        "Grand",
+        "Routt"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Holiday storms brought snow, but Colorado's snowpack is still below normal: South Platte basin at 64% of median",
+      "dek": "Federal SNOTEL measurements from Dec. 26 show every northern watershed running behind its median, with the driest station at 36 percent.",
+      "writer": "Owen Brooks",
+      "date": "December 27, 2026",
+      "read": 3,
+      "image": "assets/news/news-mountain.jpg",
+      "tags": [
+        "snowpack",
+        "SNOTEL",
+        "NRCS",
+        "South Platte",
+        "Upper Colorado",
+        "water supply",
+        "drought"
+      ],
+      "body": [
+        "Recent winter storms dropped fresh snow on Colorado's mountains, but federal measurements released Saturday show the snowpack is still running below seasonal norms across the watersheds that matter to northern Colorado and the Front Range. According to the USDA Natural Resources Conservation Service, snow water equivalent in the South Platte River Basin stood at 64% of the median for December 26.",
+        "Snow water equivalent, or SWE, measures the amount of water contained in the snowpack, not just its depth, which is why it is the number water managers watch. Several individual mountain stations important to the region also reported below-median readings: Joe Wright, near Cameron Pass, at 76%; Deadman Hill at 65%; Bear Lake at 63%; Long Draw Reservoir at 50%; and Wild Basin at 36%.",
+        "The Upper Colorado River Basin, another important source of water for communities along the Front Range, stood at 71% of its seasonal median on the same date. No northern basin the service tracks was at or above its median for the date in the Dec. 26 report.",
+        "Mountain snowmelt supplies the rivers, reservoirs and irrigation systems that support Colorado communities and agriculture. Fort Collins Utilities draws from the Cache la Poudre River basin and the Colorado-Big Thompson Project through Horsetooth Reservoir, which Northern Water says also serves Greeley, smaller water providers, farms and industries. When the snowpack lags, those systems have to make up the difference from storage or carry the shortfall into spring.",
+        "There is still a long winter ahead, and the service notes its measurements are provisional and subject to revision. December readings alone do not establish whether Colorado faces water shortages in 2027: future snowfall, spring temperatures, runoff conditions and existing reservoir storage will all help determine what the supply looks like next summer. Water managers will keep tracking the numbers through the winter."
+      ],
+      "pub": "2026-12-28T06:53:12Z",
+      "upd": "2026-12-28T06:53:12Z"
+    },
+    {
       "slug": "south-platte-flood-project-funding-rescission",
       "category": "community",
       "counties": [
@@ -14199,5 +14243,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T06:35:30Z"
+  "updated": "2026-12-28T06:53:12Z"
 }
