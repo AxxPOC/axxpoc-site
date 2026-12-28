@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "el-paso-military-veteran-events-weekly-guide",
+      "category": "events",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado Springs-area military and veteran events: a weekly guide",
+      "dek": "From Honor Bell services at Pikes Peak National Cemetery to StableStrides equine therapy and Wear Blue runs, here are the recurring military and veteran gatherings in the Pikes Peak region, as listed by The Gazette.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "4 min read",
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "Colorado Springs",
+        "veterans",
+        "military",
+        "events",
+        "community"
+      ],
+      "pub": "2026-12-28T11:35:25Z",
+      "upd": "2026-12-28T11:35:25Z",
+      "body": [
+        "The Pikes Peak region has one of the deepest military communities in the country, and its calendar backs that up week after week. The Gazette's military events roundup for the Colorado Springs area lists a full slate of recurring gatherings for service members, veterans and their families, and most of them welcome guests.",
+        "Support and honor are the through lines. Honor Bell is available and free upon request for all veteran services at Pikes Peak National Cemetery (719-310-5190, honorbell.org). Comeback Yoga offers free in-person and virtual classes for military service members, veterans and their families through comebackyoga.org. StableStrides hosts a women's equine-assisted mental health group from 10:30 a.m. to noon on Wednesdays and a men's group from 12:30 to 2 p.m. the same day, both for veterans managing trauma and PTSD (719-495-3908).",
+        "Several veteran organizations run weekly and monthly meetings. DAV Chapter 26 serves a hot meal at 6 p.m. before its 7 p.m. meeting on second Tuesdays at 6880 Palmer Park Blvd. The 410 Veterans Group meets at 10 a.m. Wednesdays at the Black Eyed Pea, 887 N. Academy Blvd., open to all branches, all years and all ranks (605-460-6317). American Legion Post 2008 gathers at 6:15 p.m. on fourth Wednesdays at the Patriot Applied Learning Campus cafeteria, 11990 Swingline Road in Peyton (719-749-1140).",
+        "Bingo nights and social hours anchor the week for several posts. VFW Post 4051 holds bingo from noon to 3 p.m. Tuesdays and Fridays at Carefree Bingo, 3440 N. Carefree Circle. The Military Order of the Purple Heart Chapter 423 opens its Wednesday bingo night at 10 a.m. at Bingo World, 272 S. Academy Blvd., with sheets from $5 to $35. American Legion Post 5, 15 E. Platte Ave., runs membership dinners at 6 p.m. on third Thursdays, game night on second Fridays and steak night on fourth Fridays (719-632-0960).",
+        "Beyond the meeting halls, the National Museum of World War II Aviation, 755 Aviation Way, offers tours from 10 a.m. to 5 p.m. Wednesdays through Sundays, $11 to $17 and free for World War II veterans (719-637-7559). The Colorado Springs chapter of Wear Blue: Run to Remember meets at 9 a.m. on first Saturdays at Cottonwood Creek Park, 7040 Rangewood Drive. The Southern Colorado Retiree Assistance Council meets at 10 a.m. on second Wednesdays at The Hub on Peterson Space Force Base, open to military retirees and surviving spouses (719-556-7153)."
+      ]
+    },
+    {
       "slug": "colorado-new-laws-2027-ai-ride-share-protections",
       "category": "community",
       "counties": [
@@ -14849,5 +14882,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T11:21:03Z"
+  "updated": "2026-12-28T11:35:25Z"
 }
