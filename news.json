@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "adaman-club-109th-member-monaco-new-years-fireworks",
+      "category": "events",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Meet the AdAmAn Club's 109th member: Rich Monaco leads the New Year's Eve climb and midnight fireworks on Pikes Peak",
+      "dek": "The club that has rung in the new year from the summit since 1922 picked its newest member after his 2021 high-country rescue of a hypothermic hiker.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": 5,
+      "image": "assets/news/news-mountain.jpg",
+      "tags": [
+        "AdAmAn Club",
+        "Pikes Peak",
+        "New Year's Eve",
+        "Colorado Springs"
+      ],
+      "body": [
+        "The AdAmAn Club has been setting off midnight fireworks atop Pikes Peak on New Year's Eve since 1922, when five men braved the cold, wind and snow of the 14,115-foot summit and the legend of the Frozen Five was born. Nearly a century on, the club has a new face for its 104th New Year: Rich Monaco, the 109th member in the club's history.",
+        "Monaco earns his spot on more than climbs logged. As a guest on the club's New Year's Eve ascent on Dec. 31, 2021, he was part of what longtime member Bob Sommers came to call the Magnificent Six, a group that hung back while others pushed to the summit in what Sommers describes as nuclear snowfall and found a stranger who was barely conscious and hypothermic, dressed lightly in trail runner shoes.",
+        "The six bundled the man up and took turns carrying him more than three hours through the steep, rocky, icy tundra above treeline until search and rescue reached him, and a life was saved. We couldn't have done it without Rich, Sommers said. Monaco, first invited to the climb in 2019, brought strength and leadership to that rescue.",
+        "By the club's own tradition, the newest member leads the climb. Monaco is set to lead the ascent up Barr Trail on Dec. 30 and launch the first fireworks when midnight strikes on Jan. 1, keeping what he calls the weird, quirky tradition of Colorado Springs going for the community.",
+        "Club President David Artusi said the club, whose members are aging, needs someone young, strong and experienced in emergencies, and pointed to Monaco's habit of helping anyone struggling on the mountain, from carrying gear to steadying climbers, calling him a real beacon for anyone having a challenge."
+      ],
+      "pub": "2026-12-28T10:06:03Z",
+      "upd": "2026-12-28T10:06:03Z"
+    },
+    {
       "slug": "cotton-blossom-boutique-black-forest-caramels",
       "category": "community",
       "counties": [
@@ -14647,5 +14679,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T09:52:09Z"
+  "updated": "2026-12-28T10:06:03Z"
 }
