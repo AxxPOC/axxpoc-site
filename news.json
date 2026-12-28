@@ -99,6 +99,37 @@
   },
   "articles": [
     {
+      "slug": "cotton-blossom-boutique-black-forest-caramels",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "A magical caramel shop in Black Forest: Cotton Blossom Boutique turns its cottage into Cupid's Cottage for winter",
+      "dek": "Liz Deen learned her grandmother's caramel recipes as a child, sold at farmers markets, then opened a permanent cottage at 6755 Shoup Road in 2022.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": 4,
+      "image": "assets/news/news-packages.jpg",
+      "tags": [
+        "Black Forest",
+        "cotton blossom boutique",
+        "caramels",
+        "small business"
+      ],
+      "body": [
+        "There is a sweets shop tucked into Black Forest. Cotton Blossom Boutique, at 6755 Shoup Road in Cabin B, is known for its caramels, and Liz Deen began making and selling them in 2020 from recipes she learned from her Grandma Bonnie as a child. After a couple of years at farmers markets, Deen and her husband opened the cottage as a permanent location in 2022.",
+        "At the boutique, the lineup includes caramel chews, sauces, popcorn and cookies, all made by Deen herself. The shop also rotates its decor with the seasons, and through the holidays it has been running as the Gingerbread Cottage.",
+        "The holiday run has now handed off to winter redecorating: Deen shut the shop down on Dec. 23 to redecorate for Valentine's Day, and plans to reopen at the end of January as Cupid's Cottage.",
+        "When the cottage reopens, its hours will be Thursday and Friday from 10 a.m. to 5 p.m., Saturday from 10 a.m. to 4 p.m., and Sunday from 11 a.m. to 4 p.m., per the shop's posted schedule."
+      ],
+      "pub": "2026-12-28T09:52:09Z",
+      "upd": "2026-12-28T09:52:09Z"
+    },
+    {
       "slug": "peppermint-porch-monument-year-round-christmas",
       "category": "community",
       "counties": [
@@ -14616,5 +14647,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T09:43:51Z"
+  "updated": "2026-12-28T09:52:09Z"
 }
