@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "salvation-army-family-hope-center-shelter-rent-utility-help-cs",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Salvation Army Family Hope Center: shelter, clothing vouchers, rent and utility help in one stop",
+      "dek": "The Colorado Springs center is a single stop for families in crisis, from emergency and transitional housing to help with rent and utility bills when a shutoff or eviction notice arrives.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "Salvation Army",
+        "Family Hope Center",
+        "Colorado Springs",
+        "shelter",
+        "rent assistance",
+        "self-help"
+      ],
+      "pub": "2026-12-28T13:19:37Z",
+      "upd": "2026-12-28T13:19:37Z",
+      "body": [
+        "The Salvation Army's Family Hope Center in Colorado Springs is a single stop for families in crisis. The center provides emergency and transitional housing, food, and clothing vouchers redeemable at Salvation Army family stores.",
+        "The same center runs the assistance programs people ask for first when money gets tight: help with rent and utility bills when a shutoff or eviction notice arrives. Staff ask callers to describe the situation and book them into the right program.",
+        "The Family Hope Center is at 709 S Sierra Madre St, Colorado Springs, CO 80903. The main number is (719) 578-9190; call for program hours. More information is at coloradosprings.salvationarmy.org.",
+        "Contact details on our self-help page were verified December 2026; if a number does not connect, check the website. In a life-threatening emergency, always dial 911."
+      ]
+    },
+    {
       "slug": "mt-carmel-veterans-service-center-one-roof-help",
       "category": "community",
       "counties": [
@@ -15042,5 +15075,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T12:50:42Z"
+  "updated": "2026-12-28T13:19:37Z"
 }
