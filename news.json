@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "partners-in-housing-stable-housing-for-homeless-families-cs",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Partners in Housing: a program, not just a bed, for homeless families with children",
+      "dek": "The Colorado Springs nonprofit moves families from homelessness into stable housing through case management, life-skills support and transitional homes, with thousands housed since it opened.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-packages.jpg",
+      "tags": [
+        "Partners in Housing",
+        "housing",
+        "Colorado Springs",
+        "families",
+        "self-help"
+      ],
+      "pub": "2026-12-28T14:58:48Z",
+      "upd": "2026-12-28T14:58:48Z",
+      "body": [
+        "Partners in Housing moves families with children from homelessness into stable housing through its Colorado House & Resource Center downtown and transitional homes across the city.",
+        "Every family gets a case manager who works the plan with them: budgeting, employment, childcare and finally an apartment of their own. The model is long-term by design, so expect a program, not just a bed, and expect it to work: the organization has housed thousands of local families since it opened.",
+        "Partners in Housing is at 21 S Wahsatch Ave, Colorado Springs, CO 80903. The main number is (719) 473-8890; intake runs weekdays, call ahead. More information is at partnersinhousing.org.",
+        "Contact details on our self-help page were verified December 2026; if a number does not connect, check the website. In a life-threatening emergency, always dial 911."
+      ]
+    },
+    {
       "slug": "project-cope-utility-shutoff-assistance-colorado-springs",
       "category": "community",
       "counties": [
@@ -15170,5 +15202,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T14:38:23Z"
+  "updated": "2026-12-28T14:58:48Z"
 }
