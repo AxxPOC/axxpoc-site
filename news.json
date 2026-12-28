@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "mt-carmel-veterans-service-center-one-roof-help",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Mt. Carmel Veterans Service Center: behavioral health, jobs, benefits and housing under one roof",
+      "dek": "The Colorado Springs center gathers the veteran support system in one building, from counseling and job placement to benefits navigation and financial coaching, for veterans, service members, Guard and Reserve and their families.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "Mt. Carmel",
+        "veterans",
+        "Colorado Springs",
+        "military families",
+        "self-help"
+      ],
+      "pub": "2026-12-28T12:50:42Z",
+      "upd": "2026-12-28T12:50:42Z",
+      "body": [
+        "Mt. Carmel Veterans Service Center pulls the veteran support system into one building in southeast Colorado Springs. Under its roof: behavioral health counseling, employment and transition support, job placement, benefits navigation, housing assistance, financial coaching, and legal and education guidance.",
+        "The center serves veterans, service members, Guard and Reserve, and their families. No VA enrollment is required to walk in; the center is designed to be the first door a veteran or military family knocks on, and staff route visitors to whatever fits their situation.",
+        "Mt. Carmel is at 530 Communication Cir, Colorado Springs, CO 80905, open Monday through Friday from 8 a.m. to 5 p.m. The main number is (719) 772-7000, and more information is at veteranscenter.org.",
+        "Contact details on our self-help page were verified December 2026; if a number does not connect, check the website."
+      ]
+    },
+    {
       "slug": "silver-key-senior-services-food-rides-benefits-help",
       "category": "community",
       "counties": [
@@ -15010,5 +15042,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T12:38:27Z"
+  "updated": "2026-12-28T12:50:42Z"
 }
