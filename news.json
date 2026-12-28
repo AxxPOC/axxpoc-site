@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "co-federal-court-cell-phone-lockup-pilot-jan-4",
+      "category": "public-safety",
+      "counties": [
+        "El Paso County",
+        "Denver County",
+        "Mesa County",
+        "La Plata County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado's federal courthouses will lock up visitor phones starting Jan. 4",
+      "dek": "Visitors to the state's federal trial court, including the Colorado Springs courthouse, will seal phones in Yondr pouches under a pilot program proposed by the U.S. Marshals Service; attorneys, jurors and credentialed media are exempt.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "4 min",
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "federal court",
+        "Yondr",
+        "courthouse security",
+        "Colorado Springs"
+      ],
+      "body": [
+        "Beginning January 4, visitors to Colorado's federal trial court will have to lock their cell phones inside fabric pouches made by Yondr when they enter any courthouse where court business is conducted, per The Gazette. That includes the Alfred A. Arraj courthouse in downtown Denver and a smaller courthouse across the street, plus locations where judges sit in Grand Junction, Colorado Springs and Durango.",
+        "The U.S. Marshals Service proposed the program, which the court announced in October while seeking public comment. Clerk Jeffrey P. Colwell wrote that unauthorized cell phone use is \"on the rise, threatening the safety and security of all who have a lawful purpose for being in the courthouse,\" and said filming can lead to intimidation or doxxing of witnesses, jurors, law enforcement and court personnel. He also flagged shots of building security layouts, noting several instances of photos and video from inside District of Colorado courthouses posted to social media.",
+        "Chief Deputy Clerk of Operations Nichole Milton said at a courthouse presentation that she had \"never seen so many comments from the bar at large and from members of the public,\" but the final parameters barely changed from the proposal. Visitors can get a phone back with permission from a judicial officer, and the final program added permission from a probation officer during a meeting in the probation office.",
+        "The exemptions are broad: law enforcement, attorneys and their staff, jurors, participants and guests at naturalization ceremonies, contractors, self-represented litigants, and members of the media with proper credentials never have to lock up. Colwell said most of the comments objecting came from attorneys who had not read the program's text.",
+        "The pilot runs for up to 18 months unless the court grants an extension."
+      ]
+    },
+    {
       "slug": "peppermint-porch-christmas-boutique-opens-monument",
       "category": "community",
       "counties": [
@@ -15768,5 +15801,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T22:10:12Z"
+  "updated": "2026-12-28T22:23:08Z"
 }
