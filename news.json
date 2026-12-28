@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "security-widefield-laura-suarez-juveniles-murder-charges",
+      "category": "crime",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Two juveniles charged with murder in death of Security-Widefield woman, 42",
+      "dek": "Laura Suarez was found unresponsive at a Raemar Drive home on Dec. 8. Two juveniles who lived there were booked into juvenile detention on Dec. 22, charged with first-degree murder and assault.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "4 min read",
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "Security-Widefield",
+        "El Paso County",
+        "crime",
+        "sheriff",
+        "murder charges"
+      ],
+      "pub": "2026-12-28T11:03:43Z",
+      "upd": "2026-12-28T11:03:43Z",
+      "body": [
+        "Two juveniles are facing first-degree murder charges in the death of a 42-year-old Security-Widefield woman, the El Paso County Sheriff's Office says. The woman was identified by the El Paso County Coroner's Office as Laura Suarez.",
+        "According to the sheriff's office, the El Paso County Regional Communications Center received a call for service around 10:06 p.m. on Dec. 8 about a disturbance at a residence in the 500 block of Raemar Drive, in the Security-Widefield area of unincorporated El Paso County. Dispatch advised deputies that an adult female was involved in a physical altercation with occupants of the residence and was no longer breathing. First responders attempted life-saving measures, but those efforts were unsuccessful and Suarez was pronounced dead at the scene.",
+        "The sheriff's office determined there were suspicious circumstances surrounding the altercation and opened an investigation. Two weeks later, on Dec. 22, two juvenile suspects were booked into juvenile detention centers and charged with first-degree murder and two counts each of first-degree assault. The Gazette reported that the juveniles lived at the residence where the altercation took place.",
+        "A sheriff's office spokesperson declined to answer what led up to the altercation, and the circumstances of the fatal encounter remain unclear. The El Paso County Coroner's Office will determine Suarez's cause and manner of death, which remained pending. The investigation remains ongoing."
+      ]
+    },
+    {
       "slug": "cs-nonprofit-fundraising-events-giving-back",
       "category": "community",
       "counties": [
@@ -14776,5 +14808,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T10:53:48Z"
+  "updated": "2026-12-28T11:03:43Z"
 }
