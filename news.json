@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "treecycle-el-paso-county-christmas-tree-recycling",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "El Paso County TreeCycle opens Jan 2: six drop-off spots turn old Christmas trees into free mulch",
+      "dek": "The 2026-2027 TreeCycle program runs six El Paso County sites on Jan. 2-3 and Jan. 9-10, with Rocky Top Resources taking trees daily through Jan. 30.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": 4,
+      "image": "assets/news/news-mountain.jpg",
+      "tags": [
+        "TreeCycle",
+        "Christmas trees",
+        "recycling",
+        "Colorado Springs"
+      ],
+      "body": [
+        "With the holiday behind us, El Paso County's TreeCycle program is ready for the trees. The 2026-2027 program runs six drop-off locations on Jan. 2-3 and Jan. 9-10 from 9:30 a.m. to 4 p.m.: Baptist Road Trailhead (Baptist Road and Old Denver Highway), Falcon Trailhead (south of Woodmen Road and McLaughlin Road), Cottonwood Creek Park (Dublin Boulevard and Monarbor Drive), Martin 'Ed' Ragain Field (Barnes Road and Tutt Boulevard), Rock Ledge Ranch (Gateway Road and 30th Street), and Memorial Park (Pikes Peak Avenue and Union Boulevard).",
+        "For those who can't make those weekends, Rocky Top Resources at 1755 E. Las Vegas St. takes trees from Dec. 28 through Jan. 30, weekdays from 7:30 a.m. to 5 p.m. and Saturdays from 8 a.m. to 4 p.m., closed Sundays and holidays. A $5 suggested minimum donation there benefits community youth development nonprofit organizations, and donations can also be made online at givebutter.com/tree. The program line is 719-630-0168.",
+        "The rules are simple: trees only. No stands, stand spikes, garland, plastic, twine or lights, and drop-offs are personal only, no commercial loads. Flocked trees and wire-based wreaths cannot be recycled or composted. Trees dropped off through the program are chipped into mulch, which residents can pick up free at three spots: the Colorado Springs Utilities Leon Young Service Center at 1521 S. Hancock Expressway, City of Colorado Springs Forestry at 1601 Recreation Way on the west side of the street, and El Pomar Youth Sports Park at 2212 Executive Circle.",
+        "Fire crews add a reason not to wait. North Metro Fire Rescue District warns that a dry Christmas tree can become a serious fire hazard, urging people to keep live trees watered and away from heat sources and, once the holidays are over, to take the tree down and recycle it safely rather than letting it dry out in the corner.",
+        "TreeCycle is run through El Pomar Youth Sports Park, part of Colorado Springs Youth Sports Inc. Across the Front Range, similar free programs in cities from Arvada to Castle Rock are also turning discarded trees into mulch for spring."
+      ],
+      "pub": "2026-12-28T10:20:08Z",
+      "upd": "2026-12-28T10:20:08Z"
+    },
+    {
       "slug": "adaman-club-109th-member-monaco-new-years-fireworks",
       "category": "events",
       "counties": [
@@ -14679,5 +14711,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T10:06:03Z"
+  "updated": "2026-12-28T10:20:08Z"
 }
