@@ -99,6 +99,43 @@
  },
  "articles": [
   {
+   "slug": "snowstang-ski-bus-weekends-25-roundtrip",
+   "category": "traffic",
+   "counties": [
+    "Denver",
+    "Jefferson",
+    "Clear Creek",
+    "Summit"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "CDOT's Snowstang ski bus is running weekends to four resorts: $25 round trips, no I-70 parking-lot driving",
+   "dek": "The state's ski bus runs Saturdays, Sundays and holiday Mondays from Denver and Lakewood to Arapahoe Basin, Breckenridge, Copper Mountain and Loveland through spring 2027.",
+   "writer": "Sarah Jenkins",
+   "date": "2026-12-28",
+   "read": 3,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "cdot",
+    "i-70",
+    "ski",
+    "snowstang",
+    "transit"
+   ],
+   "pub": "2026-12-28T18:43:24Z",
+   "upd": "2026-12-28T18:43:24Z",
+   "body": [
+    "Colorado drivers watching Interstate 70 turn into a ski-weekend parking lot have another option this season. The Colorado Department of Transportation's Snowstang express bus returned Dec. 12 for its seventh season, running round trips from Denver and Lakewood to Arapahoe Basin, Breckenridge, Copper Mountain and Loveland Ski Area, CDOT announced. Buses run every Saturday, Sunday and holiday Monday through April or May 2027, depending on the resort.",
+    "Round-trip fares are $25 for adults and $12.50 for children, and the buses are built for the haul: 51 seats, climate control, luggage bays, a restroom, WiFi and USB and power outlets, per CDOT. Tickets and route schedules are sold through CDOT's Bustang website, and reservations are encouraged. Fares do not include lift tickets.",
+    "\"Travelers choose Snowstang because it's affordable and a convenient way to hit the slopes without having to navigate traffic or drive during adverse weather,\" said CDOT Executive Director Shoshana Lew in the announcement. \"And you don't have to worry about parking.\" CDOT's Division of Transit and Rail director Paul DesRocher said the service helps lessen congestion and makes the mountain highways safer and more efficient.",
+    "CDOT started Snowstang in 2019 to cut congestion on mountain highways during peak periods, and says the service has carried more than 37,000 passengers across its first six seasons. The narrow corridor through the Eisenhower-Johnson Memorial Tunnels and the pull of tens of thousands of skiers headed for the same few exits keep the highway vulnerable to long backups, even on days with no crashes.",
+    "Skiers headed to Loveland have a bundled option: the ski area is offering a $134 package that includes round-trip bus transportation and an adult lift ticket. Its published schedule has buses leaving Denver Union Station at 6:35 a.m., arriving at the ski area at 8 a.m. and departing the mountain at 4 p.m.",
+    "Travelers heading to the high country by car should still check conditions before leaving. CDOT's road-condition resources at COtrip.org carry current closures, chain laws and traction-law status on I-70 and other mountain routes."
+   ]
+  },
+  {
    "slug": "us24-murder-sentencing-diaz-vasquez-35-years",
    "category": "crime",
    "counties": [
@@ -15368,5 +15405,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T18:20:57Z"
+ "updated": "2026-12-28T18:43:24Z"
 }
