@@ -99,6 +99,47 @@
   },
   "articles": [
     {
+      "slug": "primavera-eight-years-lieutenant-governor",
+      "category": "community",
+      "counties": [
+        "El Paso",
+        "Denver",
+        "Arapahoe",
+        "Jefferson",
+        "Adams",
+        "Boulder",
+        "Larimer",
+        "Weld"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Eight years as lieutenant governor: Dianne Primavera on health care, telehealth hubs and what's next",
+      "dek": "As her term ends Jan. 12, Lt. Gov. Dianne Primavera looks back at the Office of Saving People Money on Health Care, 41 library telehealth hubs, the Youth Mental Health Corps and a first-of-its-kind focus on disability services.",
+      "writer": "Owen Brooks",
+      "date": "December 27, 2026",
+      "read": 4,
+      "image": "assets/news/news-commute.jpg",
+      "tags": [
+        "Dianne Primavera",
+        "lieutenant governor",
+        "health care",
+        "telehealth",
+        "Serve Colorado",
+        "disability services"
+      ],
+      "body": [
+        "Lt. Gov. Dianne Primavera's eight years as second-in-command to Gov. Jared Polis end Jan. 12, and in a recent interview with Colorado Politics she talked through what she is most proud of, from health care cost programs to telehealth hubs in small-town libraries.",
+        "Among the successes she cited was the Office of Saving People Money on Health Care, created by one of Polis's first executive orders after they heard on the campaign trail how expensive premiums were, especially in mountain and frontier areas. Primavera's role was to convene, and that effort pulled together six core cabinet offices and departments, including the newly created Behavioral Health Administration. Polis disbanded the office through a Dec. 11 executive order.",
+        "The office also worked to improve health outcomes for Colorado's two resident tribes, the Ute Mountain Utes and Southern Utes, including $5 million for mental health services on tribal lands. Because many tribal communities lacked broadband access, the Office of E-Health Innovation set up telehealth hubs in 41 library branches around the state, from Julesburg in the northeast to Dolores in the southwest. The hubs carry weight scales, computers and blood pressure kits, and offer mental health services over telehealth, with the goal of keeping people out of emergency rooms. Primavera called them \"one of our major unsung heroes.\"",
+        "Through AmeriCorps and Serve Colorado, her office helped develop the Youth Mental Health Corps, which Primavera said leads the nation and gives participants college credit for mental health work and training. During the pandemic, the Colorado COVID-19 Containment Response Corps handled case investigation, contact tracing, test result notification and vaccine education, winning a National Service Commission outstanding service award in 2021 and taking the honor six times overall.",
+        "Disability services were another priority; Primavera said she was the first lieutenant governor to focus on the issue, and she called Josh Winkler, hired early in the pandemic to work on disability issues, her best hire. Winkler broke his neck at 17, came to Colorado and Craig Hospital, earned a mechanical engineering degree and worked for Furniture Row Racing in NASCAR. Primavera pointed to the state's reinsurance program and the Prescription Drug Affordability Board as major initiatives that leaned into saving people money on health care, and she now serves on the Colorado Commission on Indian Affairs, joining last month's Sand Creek Massacre Memorial Run, where a statue of Black Kettle, the Southern Cheyenne chief who survived the massacre, is the first of three memorial pieces and is on display at History Colorado."
+      ],
+      "pub": "2026-12-28T07:34:48Z",
+      "upd": "2026-12-28T07:34:48Z"
+    },
+    {
       "slug": "weiser-cabinet-bryant-seligman-stich",
       "category": "community",
       "counties": [
@@ -14328,5 +14369,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T07:22:40Z"
+  "updated": "2026-12-28T07:34:48Z"
 }
