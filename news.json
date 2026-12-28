@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "colorado-orthodontics-closures-disrupt-patient-care",
+      "category": "community",
+      "counties": [
+        "Arapahoe County",
+        "Adams County",
+        "Jefferson County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado Orthodontics closing its last three offices, leaving patients with refund questions",
+      "dek": "Denver7's investigation found the Specialty Dental Brands-affiliated practice is ending patient care Dec. 31 at its Aurora, Lakewood and Thornton offices, with refunds promised in mid-January.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "4 min",
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "Colorado Orthodontics",
+        "Specialty Dental Brands",
+        "Denver7",
+        "consumer"
+      ],
+      "body": [
+        "Colorado Orthodontics is permanently closing its remaining three offices in Aurora, Lakewood and Thornton, with patient care ending December 31, according to a December 18 report from Denver7's investigative team. The practice is affiliated with Nashville-based Specialty Dental Brands, which runs a network of more than 250 practices across 25 states.",
+        "The closures have left some patients scrambling. One patient told Denver7 she paid nearly $4,000 upfront for an 18- to 24-month treatment, then had her braces removed early, seven months in, because she could not afford to finish her care elsewhere.",
+        "A former office manager at the practice told Denver7 that patients could expect refunds in mid-January. A spokesperson for Specialty Dental Brands said in a statement that the practice \"continued to face challenges that ultimately led to the difficult decision to close,\" and that the company's focus is on helping patients continue their orthodontic care, access their records and address outstanding account questions, with patient accounts reviewed individually using guidance from the American Association of Orthodontists.",
+        "The company's finances have been in question for some time. Denver7 reported that a private equity firm agreed in 2022 to invest $328 million in Specialty Dental Brands for a minority stake, and that within 18 months the company had defaulted on its debt, with lenders taking a majority ownership stake and board control in a 2024 restructuring. It is unclear whether those troubles contributed to the Colorado Orthodontics closures.",
+        "Colorado regulators told Denver7 that the state's Dental Practice Act does not require practices to notify the Colorado Dental Board of debt restructuring or ownership changes, though practices must keep a public ownership form updated within 30 days of a change. Patients of the closing offices with outstanding balances or unfinished treatment can ask the practice about their account, and unresolved billing disputes can be raised with the Colorado Dental Board."
+      ]
+    },
+    {
       "slug": "pueblo-west-pickup-crashes-into-building-driver-dies",
       "category": "traffic",
       "counties": [
@@ -15556,5 +15588,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T20:26:48Z"
+  "updated": "2026-12-28T20:54:22Z"
 }
