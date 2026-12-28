@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "winter-grass-fire-risk-dry-winds-drought-explainer",
+   "category": "safety",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Winter grass fires are real: what this week's fires east of the Springs show, and how to cut the risk",
+   "dek": "A Friday grass fire near Penny's Peak View burned 79 acres before crews stopped it, and Christmas Day's fire near Peyton still has no announced cause. Dry grass, drought and wind make winter fire season real on the plains.",
+   "writer": "Owen Brooks",
+   "date": "December 27, 2026",
+   "read": "4 min",
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "wildfire",
+    "grass fire",
+    "drought",
+    "El Paso County",
+    "winter fire safety",
+    "defensible space"
+   ],
+   "pub": "2026-12-28T04:35:47Z",
+   "upd": "2026-12-28T04:35:47Z",
+   "body": [
+    "The week's fires are a reminder that Colorado's fire season does not wait for summer. Late Friday night, the Ellicott Fire Protection District and the Falcon Fire Protection District were called to a fast-moving grass fire in the 3000 block of Penny's Peak View east of Colorado Springs, spreading to the south and east, per CBS Colorado. The El Paso County Sheriff's Office ordered nearby homes evacuated while crews from several departments, including Schriever Space Force Base, worked the fire; those evacuations were later lifted.",
+    "The fire burned 79 acres before crews extinguished it, and no one was hurt and no homes were damaged, according to CBS Colorado. The Pikes Peak Regional Fire Investigation Unit and the sheriff's office are investigating the cause; a neighbor's account of fireworks nearby remains unconfirmed and has not been tied to the fire. A vegetation fire near Peyton on Christmas Day also remains under investigation, with no official cause announced as of Sunday night.",
+    "Winter grass fires move fast for a simple reason: cured grass is fine fuel. The Colorado State Forest Service notes that dry conditions drive rapid fire spread, especially in fine fuels like grass, which respond quickly to changes in moisture, and that fires in grass-dominated landscapes can show extreme behavior with little warning. Drought adds to it; CBS Colorado reports many parts of Colorado are still in drought, and that wildfires can start even in winter. Windy days, like the gusts the Front Range saw this weekend, push it further.",
+    "The fix is mostly groundwork around the house. The Colorado State Forest Service's defensible-space guidance and the Live Wildfire Ready campaign recommend removing flammable material within about 6 vertical inches of your home's siding, keeping the foundation line clear of debris, and mowing or trimming dry grasses short within 30 feet of the structure; mowing dry grass is best saved for days with humidity or recent moisture, because a mower blade striking a rock can throw sparks into dry grass.",
+    "Prevention is the other half. The state forest service counts just under half of Coloradans as living in the wildland-urban interface, where homes meet grassland and foothill fuels, so everyday choices matter: no open burning on windy days, sparks and hot exhaust kept away from cured grass, vehicles parked on bare ground rather than over dry vegetation, and fireworks kept out of dry grass entirely. Fireworks are already illegal in Colorado Springs city limits, as the city reminds residents every New Year's Eve.",
+    "Watch for fire restriction notices as dry and windy weather returns, and check with your local fire district before any outdoor burning. If smoke rises near you, call it in early; on the plains, grass fire spreads faster than a fire engine can drive."
+   ]
+  },
+  {
    "slug": "rocky-ford-boil-water-advisory-supply-line-break",
    "category": "public-safety",
    "counties": [
@@ -13886,5 +13921,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T04:13:42Z"
+ "updated": "2026-12-28T04:35:47Z"
 }
