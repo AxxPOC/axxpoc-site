@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "cs-nonprofit-fundraising-events-giving-back",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Give back around Colorado Springs: nonprofit fundraisers running now",
+      "dek": "Plush puppies for the Humane Society, Meals on Wheels through Subaru dealers, tree recycling for Cheyenne Mountain State Park and the Empty Stocking Fund are all live this week.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "4 min read",
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "Colorado Springs",
+        "nonprofit",
+        "fundraising",
+        "community",
+        "El Paso County"
+      ],
+      "pub": "2026-12-28T10:53:48Z",
+      "upd": "2026-12-28T10:53:48Z",
+      "body": [
+        "A handful of charity drives and fundraisers are live around Colorado Springs right now, and most run through the first week of January, per The Gazette's community calendar. For animal lovers, Raising Cane's Restaurants in Colorado Springs are selling plush puppies for $10.99 through Jan. 3 for the Annual Plush Puppy Campaign, which benefits the Humane Society of the Pikes Peak Region.",
+        "Subaru's Share the Love event is also underway: a donation is made for every new Subaru vehicle sold or leased through Jan. 4, benefiting Meals on Wheels. Details are at mealsonwheelsamerica.org/subaru-share-the-love.",
+        "Outdoor types have two ways to give. The city's DiscoverCOS calendar lists a tree-planting benefit at Snyder Quarry in Black Canyon Open Space, 8 a.m. to 5 p.m. while supplies last, at the Parks, Recreation and Cultural Services Administration Office, 1401 Recreation Way. And Cheyenne Mountain State Park is taking real Christmas trees at its Visitor Center parking lot, 410 JL Ranch Heights Road, 9 a.m. to 4 p.m. on Wednesday and Saturday through Jan. 3 and again Jan. 9-10, with proceeds benefiting the Friends of Cheyenne Mountain State Park. All decorations, stands, tinsel, wires and nails must come off first.",
+        "The Gazette's Empty Stocking Fund is still accepting donations online at emptystockingfundco.org, and looking ahead, the Colorado Springs Philharmonic's Centennial Gala is set for 5:30 p.m. Feb. 18 at The Broadmoor International Center, 21 Lake Circle. Tickets must be purchased by Thursday at csphilharmonic.org/gala."
+      ]
+    },
+    {
       "slug": "cs-business-openings-closings-2026-year-in-review",
       "category": "community",
       "counties": [
@@ -14744,5 +14776,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T10:38:41Z"
+  "updated": "2026-12-28T10:53:48Z"
 }
