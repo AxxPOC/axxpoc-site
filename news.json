@@ -99,6 +99,35 @@
   },
   "articles": [
     {
+      "slug": "custer-county-highway-96-gravel-hauler-crash-closed",
+      "category": "traffic",
+      "counties": [
+        "Custer County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Highway 96 closed between Wetmore and Mackenzie Junction after gravel hauler crash",
+      "dek": "The Custer County Sheriff's Office says a 'very serious' crash involving two gravel trucks left one person with a major injury; the road was expected to stay closed until at least 1 p.m.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "Custer County",
+        "Highway 96",
+        "crash",
+        "road closure"
+      ],
+      "body": [
+        "A crash involving two gravel haulers closed Highway 96 between Wetmore and the Highway 165 Mackenzie Junction in Custer County on Monday, according to the Custer County Sheriff's Office. The sheriff's office called it a \"very serious\" traffic crash and said the roadway was expected to be closed until at least 1 p.m.",
+        "The Colorado State Patrol says the crash happened around 9:30 a.m. Monday, when two gravel hauling trucks were driving along Highway 96 east of Highway 165. According to CSP, the truck in front lost control, and the truck behind it also lost control while trying to avoid the first. FOX21 reported the crashed haulers are from a Pueblo company.",
+        "The sheriff's office reported one major injury in the crash. Crews requested assistance from the Colorado State Patrol's hazardous materials team and the United States Forest Service, along with other agencies, according to the sheriff's office, which shared the closure on its Facebook page.",
+        "Drivers in the Wetmore and Mackenzie Junction area were being asked to avoid the stretch of Highway 96 while crews worked the scene. The sheriff's office said the closure would last until at least 1 p.m., and this is a developing story; check the Custer County Sheriff's Office and the Colorado State Patrol for the latest on when the highway reopens."
+      ]
+    },
+    {
       "slug": "mcconnellogue-first-female-csfd-fire-chief-march-9",
       "category": "public-safety",
       "counties": [
@@ -15466,5 +15495,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T19:38:24Z"
+  "updated": "2026-12-28T19:50:58Z"
 }
