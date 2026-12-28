@@ -99,6 +99,36 @@
   },
   "articles": [
     {
+      "slug": "mcconnellogue-first-female-csfd-fire-chief-march-9",
+      "category": "public-safety",
+      "counties": [
+        "El Paso County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado Springs names Jayme McConnellogue its first female fire chief",
+      "dek": "The 28-year CSFD veteran and deputy chief of Emergency Medical Services takes over March 9, pending City Council approval.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-firewatch.jpg",
+      "tags": [
+        "Colorado Springs Fire Department",
+        "fire chief",
+        "Jayme McConnellogue",
+        "public safety"
+      ],
+      "body": [
+        "Colorado Springs is set to have its first female fire chief. Mayor Yemi Mobolade announced December 22 that he has chosen Deputy Chief Jayme McConnellogue, the Colorado Springs Fire Department's deputy chief of Emergency Medical Services, as the department's next chief. She succeeds Fire Chief Randy Royal, who is retiring after nearly 40 years with the department, including five years as chief.",
+        "McConnellogue takes over on March 9, pending confirmation by City Council, and the city plans a change-of-command ceremony that day. Her selection followed a nationwide search: the city said 25 people applied, nine advanced to video interviews, three to in-person interviews and two finalists met with the mayor and the city's chief of staff.",
+        "She is a 28-year veteran of the department. McConnellogue started as a firefighter in 1998 and rose through the ranks as a paramedic, lieutenant, captain and battalion chief before serving as deputy chief of Operations from 2021 to 2024 and as deputy chief of Emergency Medical Services since 2024, overseeing emergency and non-emergency 911 medical response, community and public health, public information and special operations.",
+        "The city credits her with two major shifts in how the department answers medical calls, its heaviest workload. She helped develop and implement the department's tiered 911 response model, which established five Community Medical Response units to match resources to each call, and led efforts that grew the number of certified paramedics from 57 in 2018 to a record 95.",
+        "\"Being chosen by Mayor Mobolade to lead this department is one of the greatest honors of my life, and I am deeply grateful for the trust placed in me,\" McConnellogue said in the announcement. \"To the people of Colorado Springs, my commitment is simple: we are here for you and your families.\" Royal, who was a captain at Station 11 when she graduated from the training academy, called her succession the icing on the cake of his career."
+      ]
+    },
+    {
       "slug": "springs-2026-business-openings-closings-year-in-review",
       "category": "community",
       "counties": [
@@ -15436,5 +15466,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T19:12:58Z"
+  "updated": "2026-12-28T19:38:24Z"
 }
