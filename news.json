@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "pikes-peak-united-way-211-community-resource-line-24-7",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Dial 2-1-1: the free 24/7 community resource line for the Pikes Peak region",
+      "dek": "Pikes Peak United Way's 2-1-1 line matches you with the closest program that can help, from food pantries and shelters to rent, utility, childcare and counseling help, any hour of the day.",
+      "writer": "Sarah Jenkins",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "2-1-1",
+        "Pikes Peak United Way",
+        "Colorado Springs",
+        "community resources",
+        "self-help"
+      ],
+      "pub": "2026-12-28T15:40:42Z",
+      "upd": "2026-12-28T15:40:42Z",
+      "body": [
+        "Dialing 2-1-1 connects you to Pikes Peak United Way's community resource line, the fastest way to find any kind of help in the Pikes Peak region. Trained specialists take your situation and match you with the closest program that can help, from food pantries and shelters to rent assistance, utility help, childcare and counseling.",
+        "The line is free, confidential, and available any hour of the day. Start here if you are not sure which resource you need; 2-1-1 knows the whole directory. If you would rather talk to a person directly during business hours, the office line below reaches the same team.",
+        "Pikes Peak United Way is at 518 N Nevada Ave, Colorado Springs, CO 80903. The office number is (719) 632-1543; the 2-1-1 line answers 24/7. More information is at ppunitedway.org.",
+        "Contact details on our self-help page were verified December 2026; if a number does not connect, check the website. In a life-threatening emergency, always dial 911."
+      ]
+    },
+    {
       "slug": "partners-in-housing-stable-housing-for-homeless-families-cs",
       "category": "community",
       "counties": [
@@ -15202,5 +15234,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T14:58:48Z"
+  "updated": "2026-12-28T15:40:42Z"
 }
