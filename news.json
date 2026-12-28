@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "rocky-ford-boil-water-advisory-supply-line-break",
+   "category": "public-safety",
+   "counties": [
+    "Otero"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Rocky Ford issues citywide boil water advisory after major supply line break",
+   "dek": "A Sunday morning break in a major water supply line cut pressure citywide; the city says boil water for three minutes before any use until further notice.",
+   "writer": "Rosa Delgado",
+   "date": "December 27, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "Rocky Ford",
+    "boil water advisory",
+    "Otero County",
+    "water",
+    "CDPHE",
+    "public works"
+   ],
+   "pub": "2026-12-28T04:13:42Z",
+   "upd": "2026-12-28T04:13:42Z",
+   "body": [
+    "The city of Rocky Ford is under a citywide boil water advisory after a major water supply line break Sunday morning, the Rocky Ford Public Works Department announced. The advisory covers the entire city, and the department says it will stay in place until further notice.",
+    "Public Works said the break happened around 9 a.m. Sunday, interrupting water flowing to the city's storage tanks and causing a loss of pressure in the distribution system. That loss of pressure may have allowed disease-causing organisms, including bacteria, viruses and parasites, to enter the water system.",
+    "Until the advisory lifts, residents should not drink the water without boiling it first: bring it to a boil for three minutes, then let it cool before using. Boiled or bottled water is advised for drinking, making ice, brushing teeth, washing dishes and food preparation.",
+    "Anyone who experiences nausea, cramps, diarrhea or associated headaches should seek medical advice, Public Works said, since those symptoms can also come from other causes.",
+    "Crews were working to repair the break and restore water pressure and tank levels. After repairs, the city plans flushing, disinfection and bacteriological sampling in coordination with the Colorado Department of Public Health and Environment before the advisory can end.",
+    "As of about 7:30 p.m. Sunday, Public Works had not announced that repairs were complete or that the advisory had been lifted. Updates are posted by the city's Public Works department on its Facebook page (facebook.com/CityofRockyFord); details in this report come from the department's advisory as reported by FOX21 News Colorado."
+   ]
+  },
+  {
    "slug": "snowstorm-potential-first-weekend-2027-front-range",
    "category": "weather",
    "counties": [
@@ -13851,5 +13886,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T03:44:29Z"
+ "updated": "2026-12-28T04:13:42Z"
 }
