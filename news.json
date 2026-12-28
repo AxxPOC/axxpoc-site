@@ -99,6 +99,48 @@
   },
   "articles": [
     {
+      "slug": "jared-polis-two-terms-exit-interview-legacy",
+      "category": "community",
+      "counties": [
+        "Denver",
+        "El Paso",
+        "Arapahoe",
+        "Jefferson",
+        "Adams",
+        "Boulder",
+        "Larimer",
+        "Weld",
+        "Pueblo",
+        "Mesa"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Eight years in: Gov. Jared Polis reflects on victories, setbacks and his legacy",
+      "dek": "As his two terms wind down, the governor points to universal preschool and education rankings, credits crises for reshaping his priorities, and owns the Tina Peters commutation that drew a censure from his own party.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": 5,
+      "image": "assets/news/news-commute.jpg",
+      "tags": [
+        "Jared Polis",
+        "governor",
+        "universal preschool",
+        "legacy",
+        "Colorado Politics"
+      ],
+      "body": [
+        "Eight years ago, Gov. Jared Polis took office with an agenda centered on universal preschool, more affordable health care and renewable energy. His two terms were shaped as much by unexpected crises: a global pandemic, devastating wildfires and mass shootings. In a wide-ranging exit interview with Colorado Politics conducted Dec. 14 in Denver, the term-limited governor reflected on the promises that brought him to office and the decisions he believes will have the most lasting impact. \"Politics is simple,\" Polis said. \"You say what you're going to do, and then you do it.\"",
+        "Education led his record. Colorado had half-day kindergarten when he ran in 2018, with families paying for the extra hours; the state implemented full-day kindergarten in 2020, his first year in office, and universal preschool followed. Polis said preschool enrollment moved from 27th to third nationally, that the high school graduation rate rose from 80.4% to 85.6%, and that Colorado climbed from 17th to first in U.S. News & World Report's education rankings. He recalled calling Rep. Jim Wilson of Salida, a Republican, shortly after his election to carry the full-day kindergarten bill: \"Nobody thought it would ever happen.\"",
+        "The preschool rollout was rocky. Families found the state-funded benefit covered only half-day tuition, districts reported technical problems with the online matching portal, and lawsuits followed. Two Catholic parishes, St. Mary in Littleton and St. Bernadette in Lakewood, sued over the program's requirements for religious preschools, and that case reached the U.S. Supreme Court, where the justices appeared skeptical of Colorado's position; a final decision is still pending.",
+        "The crises hit early and kept coming. The COVID-19 pandemic, three of the largest wildfires in state history and a series of mass shootings defined his first term. The Marshall fire became the most destructive wildfire in state history, destroying more than 1,000 homes, and his administration worked with the federal government, FEMA and Boulder County on rebuilding. The Club Q shooting in Colorado Springs, the King Soopers shooting in Boulder and the STEM School Highlands Ranch shooting brought him face to face with grieving families. \"When you sign up for the job, you also sign up to deal with whatever comes your way,\" Polis said. The hits were personal too: his husband was hospitalized with COVID-19, and the King Soopers shooting happened in his home community.",
+        "His most controversial move was commuting the nine-year prison sentence of former Mesa County Clerk Tina Peters, who was convicted of seven criminal charges stemming from a 2021 breach of her county's election equipment. The decision drew widespread criticism, including a formal censure from his own party. Polis sees the decision through a broader lens, framing his eight years around the promise he said governs the job: \"As governor, it's really important to show empathy and really be part of people's grieving process.\""
+      ],
+      "pub": "2026-12-28T09:22:05Z",
+      "upd": "2026-12-28T09:22:05Z"
+    },
+    {
       "slug": "colorado-revenue-forecast-ballot-measures-volatility",
       "category": "community",
       "counties": [
@@ -14542,5 +14584,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T08:52:22Z"
+  "updated": "2026-12-28T09:22:05Z"
 }
