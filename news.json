@@ -99,6 +99,37 @@
   },
   "articles": [
     {
+      "slug": "westside-cares-food-pantry-westside-colorado-springs",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Westside Cares: food pantry and document help for the west side of Colorado Springs",
+      "dek": "A neighborhood nonprofit on the west side serving food, clothing assistance and help replacing IDs and vital documents, the small paperwork that unlocks everything else.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "Westside Cares",
+        "food pantry",
+        "Colorado Springs",
+        "self-help"
+      ],
+      "pub": "2026-12-28T13:53:10Z",
+      "upd": "2026-12-28T13:53:10Z",
+      "body": [
+        "Westside Cares is a neighborhood nonprofit serving neighbors on the west side of Colorado Springs with a food pantry, clothing assistance, and help replacing IDs and vital documents, the small paperwork that unlocks everything else.",
+        "Pantry windows are limited and can change with donations, so the organization asks people to call or check their website before heading over. If you live on the west side and are not sure where to start, they suggest starting here.",
+        "Westside Cares is at 2808 W Colorado Ave, Colorado Springs, CO 80904. The main number is (719) 389-0759; pantry hours vary, so call ahead. More information is at westsidecares.org.",
+        "Contact details on our self-help page were verified December 2026; if a number does not connect, check the website. In a life-threatening emergency, always dial 911."
+      ]
+    },
+    {
       "slug": "nami-colorado-springs-free-peer-support-groups-classes",
       "category": "community",
       "counties": [
@@ -15107,5 +15138,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T13:41:15Z"
+  "updated": "2026-12-28T13:53:10Z"
 }
