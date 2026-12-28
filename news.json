@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "colorado-first-day-hikes-jan-1-2027-state-parks",
+   "category": "events",
+   "counties": [
+    "Teller",
+    "Pueblo",
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Start 2027 on a trail: First Day Hikes fill New Year's Day at Colorado state parks, with a chili lunch at Mueller",
+   "dek": "Colorado Parks and Wildlife's Jan 1 calendar has guided hikes at parks statewide, including Mueller State Park's hikes-and-chili day and an 8 a.m. walk at Lake Pueblo.",
+   "writer": "Sarah Jenkins",
+   "date": "December 27, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "First Day Hikes",
+    "Colorado Parks and Wildlife",
+    "Mueller State Park",
+    "Lake Pueblo",
+    "New Year's Day"
+   ],
+   "pub": "2026-12-28T05:11:15Z",
+   "upd": "2026-12-28T05:11:15Z",
+   "body": [
+    "New Year's Day comes with a ready-made reason to get outside: First Day Hikes at Colorado's state parks. The guided walks are Colorado Parks and Wildlife's edition of a national America's State Parks tradition, and depending on the park they range from ranger-led treks to self-guided options, scavenger hunts and, in snowy spots, snowshoe outings, per Colorado Parks and Wildlife's event listings.",
+    "The closest option to the Pikes Peak region is Mueller State Park in Divide, which turns Jan 1 into a full day: guided hikes run throughout the day, including the Annual Elk Meadow First Day Hike from 9:15 to 11:15 a.m., and before or after a walk the Visitor Center serves chili, hot cocoa and cookies from 11 a.m. to 3 p.m. for a $5 cash donation, or whatever visitors are able or willing to give, to the Friends of Mueller. The nonprofit says the money goes to park projects; in 2026 it funded electric bikes for rangers and outdoor light fixtures that cut light pollution, per Colorado Parks and Wildlife.",
+    "Frontier readers have a shorter drive: Lake Pueblo State Park's First Day Hikes start at 8 a.m. on Jan 1, according to Colorado Parks and Wildlife's events calendar.",
+    "The Jan 1 lineup spans roughly two dozen parks statewide, from Barr Lake and Eldorado Canyon to Roxborough, Rifle Gap and Yampa River, with some parks posting more than one hike. Parks keep adding hikes through the end of December, so the calendar grows as Jan 1 approaches; each listing carries its own meeting spot, difficulty and registration details on Colorado Parks and Wildlife's events page.",
+    "First Day Hikes are built for beginners as well as regulars, and a parks pass is required for entry at each state park, sold as day passes or annual passes through Colorado Parks and Wildlife. Guided hikes with limited capacity are the ones that can fill, so Colorado Parks and Wildlife suggests checking a park's event listing before heading out."
+   ]
+  },
+  {
    "slug": "cmzoo-grizzly-cubs-scout-ranger-first-christmas",
    "category": "community",
    "counties": [
@@ -13954,5 +13989,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T04:50:55Z"
+ "updated": "2026-12-28T05:11:15Z"
 }
