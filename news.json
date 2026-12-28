@@ -99,6 +99,47 @@
   },
   "articles": [
     {
+      "slug": "colorado-revenue-forecast-ballot-measures-volatility",
+      "category": "community",
+      "counties": [
+        "Denver",
+        "El Paso",
+        "Arapahoe",
+        "Jefferson",
+        "Adams",
+        "Boulder",
+        "Larimer",
+        "Weld"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado revenue forecast warns of volatility as new ballot measures reshape the budget",
+      "dek": "Amendment 87 and Proposition NN dominated the Dec. 18 forecast presentation, leaving Joint Budget Committee economists with the widest error bars they've ever had.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": 5,
+      "image": "assets/news/news-packages.jpg",
+      "tags": [
+        "budget",
+        "Joint Budget Committee",
+        "Amendment 87",
+        "Proposition NN",
+        "TABOR",
+        "revenue forecast"
+      ],
+      "body": [
+        "Ballot measures Colorado voters approved in November are complicating lawmakers' and state economists' efforts to implement the measures and allocate the money. Those questions dominated a Dec. 18 presentation of the state revenue forecast, which gives the Joint Budget Committee its first figures as members begin drafting the 2027-28 budget and addressing shortfalls in the current one. The Legislative Council forecast stated that \"ballot measures have totally reshaped the fiscal landscape,\" warning that lawmakers should expect large general fund balances, but with \"strings attached.\"",
+        "Only Amendment 87, which changes the state's flat income tax to a graduated income tax, generates more revenue. Proposition NN simply redirects money already going out as TABOR refunds to K-12 education. A Dec. 18 JBC staff memo said \"the state budget will experience new levels of uncertainty and volatility\" as a result of the two measures. Under Amendment 87, the first year's fiscal impact won't be known until November 2028, yet the state must account for the measure's effect on the 2026-27 budget by June 2027, and Legislative Council economists will need new subject matter expertise to forecast income tax revenues under it.",
+        "Proposition NN creates a new state spending limit that replaces the Referendum C cap, with the roughly $4 billion between the two caps going to education purposes for the next 10 years. No TABOR refund is expected for 2027 because the state did not exceed the TABOR cap in 2026. With Prop NN in effect, about $630 million above the state spending limit will go to the measure's stated purposes, $560 million in 2027-28 and just over $1 billion the following year, with the first dollars covering the senior and disabled veterans homestead exemption.",
+        "Volatility is part of the problem for Prop NN money, which the forecast called \"bouncy.\" In 2026-27, the estimate is $627.5 million for all three Prop NN programs: children's programs, the \"positive factor\" that funds career and technical education, and other K-12 funding. The estimate drops to $353.1 million for two of the three in 2027-28 and rises to $889.5 million in 2028-29. The Office of State Budgeting and Planning estimated Prop NN dollars lower than Legislative Council did; Legislative Council Chief Economist Greg Sobetski told the committee not to commit the numbers to memory, saying \"this forecast has the widest error bars of anything that we take the time to do.\"",
+        "The budget office's December forecast for fiscal year 2026-27 came in about $324.6 million lower than its September forecast, and the 2027-28 gap was a $610 million drop, due in part to zero population growth: state budget analyst Clint Saloga said the state revised its 2026 population growth estimate from 0.3% to zero after declines in both domestic and international migration. On Amendment 87, the Office of State Budgeting and Planning economists said the volatility is tied to high-income earners, who rely less on wages and more on non-wage income, and they recommended building a much larger reserve for those dollars."
+      ],
+      "pub": "2026-12-28T08:52:22Z",
+      "upd": "2026-12-28T08:52:22Z"
+    },
+    {
       "slug": "mugshot-monday-dec-28-most-wanted",
       "category": "crime",
       "counties": [
@@ -14501,5 +14542,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T08:33:52Z"
+  "updated": "2026-12-28T08:52:22Z"
 }
