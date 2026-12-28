@@ -99,6 +99,36 @@
   },
   "articles": [
     {
+      "slug": "colorado-springs-nye-forecast-warm-dry-end-to-2026",
+      "category": "weather",
+      "counties": [
+        "El Paso County"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado Springs caps 2026 with a warm, dry New Year's Eve",
+      "dek": "The National Weather Service puts New Year's Eve in the Springs at about 58 degrees, well above the normal high of 44 and close to the Dec. 31 record of 66 set in 1904, with dry skies to start 2027.",
+      "writer": "Owen Brooks",
+      "date": "December 28, 2026",
+      "read": "3 min",
+      "image": "/assets/news/news-highwind.jpg",
+      "tags": [
+        "weather",
+        "New Year's Eve",
+        "Colorado Springs",
+        "forecast"
+      ],
+      "body": [
+        "Colorado Springs is closing out 2026 the way it spent much of it: warm and dry. The National Weather Service expects a mostly sunny, dry New Year's Eve on Thursday with a high of 58 degrees in the Springs, according to The Gazette. That is well above the normal high for Dec. 31 of 44 degrees, and not far off the date's record high of 66 set back in 1904.",
+        "Monday is the cool spot in an otherwise mild week, with light winds and a high in the upper 40s in the Springs, the Weather Service's week-ahead forecast says. Temperatures climb through the week, reaching the upper 40s to around 50 on Tuesday and the mid-50s to low 60s on the plains by Friday, according to KOAA News5's forecast.",
+        "New Year's Eve itself looks dry from the mountains to the Front Range cities, with late-night temperatures holding in the lower to middle 30s, according to Denver7's forecast team. New Year's Day stays mild, with highs near 60 along the urban corridor.",
+        "One thing to know for anyone heading to a late-night celebration: with no snow cover on the grasses, fire officials and meteorologists point out that cured winter grasses can dry out quickly, and winter is prime season for strong downslope winds along the Front Range. Check any local fire restrictions before using fireworks or open flames, and be careful with anything that can spark.",
+        "The quiet stretch may not last long. Forecasters at KOAA and FOX21 are watching a storm system that could bring rain and snow to southern and central Colorado next weekend, though models still disagree on its track, so anyone with Saturday or Sunday plans should keep an eye on the forecast as the week goes on."
+      ]
+    },
+    {
       "slug": "colorado-orthodontics-closures-disrupt-patient-care",
       "category": "community",
       "counties": [
@@ -15588,5 +15618,5 @@
       "upd": "2026-12-28T20:17:36Z"
     }
   ],
-  "updated": "2026-12-28T20:54:22Z"
+  "updated": "2026-12-28T21:02:42Z"
 }
