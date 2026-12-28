@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "pikes-peak-workforce-center-free-job-search-training-help",
+      "category": "community",
+      "counties": [
+        "El Paso",
+        "Teller"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Pikes Peak Workforce Center: free job search, resume and paid training help",
+      "dek": "Serving El Paso and Teller counties, the center offers job search help, resume writing, interview prep and paid training programs at no cost, with same-day walk-in help.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "Pikes Peak Workforce Center",
+        "jobs",
+        "training",
+        "Colorado Springs",
+        "self-help"
+      ],
+      "pub": "2026-12-28T16:19:46Z",
+      "upd": "2026-12-28T16:19:46Z",
+      "body": [
+        "The Pikes Peak Workforce Center, serving El Paso and Teller counties, is free to job seekers: job search help, resume writing, interview preparation, career coaching, job fairs and access to paid training programs through WIOA for in-demand careers.",
+        "Walk into the Garden of the Gods Road center on a weekday and staff will get you started the same day. If you are changing careers or entering the workforce after a gap, this is the place that knows the local hiring market.",
+        "The center is at 1675 Garden of the Gods Rd, Colorado Springs, CO 80907. The main number is (719) 667-3700; hours are Monday through Friday, 8 a.m. to 4:30 p.m. More information is at ppwfc.org.",
+        "Contact details on our self-help page were verified December 2026; if a number does not connect, check the website. In a life-threatening emergency, always dial 911."
+      ]
+    },
+    {
       "slug": "pikes-peak-united-way-211-community-resource-line-24-7",
       "category": "community",
       "counties": [
@@ -15234,5 +15267,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T15:40:42Z"
+  "updated": "2026-12-28T16:19:46Z"
 }
