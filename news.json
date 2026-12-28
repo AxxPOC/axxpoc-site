@@ -99,6 +99,47 @@
   },
   "articles": [
     {
+      "slug": "colorado-new-laws-2027-ai-ride-share-protections",
+      "category": "community",
+      "counties": [
+        "El Paso",
+        "Denver",
+        "Arapahoe",
+        "Jefferson",
+        "Adams",
+        "Boulder",
+        "Larimer",
+        "Weld",
+        "Pueblo"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "New Colorado laws in 2027 bring AI rules and ride-share protections",
+      "dek": "Starting Jan. 1, AI-driven rejections of job, loan and housing applications require an explanation and a path to human review, and Uber and Lyft drivers face background checks every six months.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "Colorado",
+        "new laws 2027",
+        "artificial intelligence",
+        "ride-share",
+        "consumer protection"
+      ],
+      "pub": "2026-12-28T11:21:03Z",
+      "upd": "2026-12-28T11:21:03Z",
+      "body": [
+        "New laws are coming to Colorado as the state rings in the new year, including changes to artificial intelligence regulations and new protections for ride-share users, KDVR reported.",
+        "Starting Jan. 1, if artificial intelligence rejects someone from a job application, the company must explain how the AI is used and give the applicant an opportunity to request reconsideration or a human review. The same standards apply to any \"consequential decision,\" including applications for loans, housing, school, insurance money or public benefits. \"Making certain that a 'no' or even a 'yes' is something that is being decided upon by a human and not just machines,\" said Dr. Samuel Jay, director of digital learning and AI strategy at Metropolitan State University of Denver.",
+        "January will also bring the Chatbot Safety Act, which requires conversational AI services to provide certain disclosures to minors under 18, prohibits encouragement or rewards to keep using the chat service and adds safety stops for sexually explicit content. Jay called the law a step in the right direction as lawmakers grapple with rapidly changing technology.",
+        "Colorado will also begin requiring ride-share companies like Uber and Lyft to conduct background checks on drivers every six months. The new requirements establish stricter enforcement against sharing accounts or creating fake profiles, and ban drivers with convictions for crimes including assault, kidnapping, domestic violence or stalking.",
+        "State Rep. Meg Froelich, a Democrat, said she hopes the protections provide peace of mind for riders and consequences for someone breaking the rules. The first half of the new ride-share protections went into place in August, requiring a human to review a driver within seven business days of a serious complaint or felony allegation."
+      ]
+    },
+    {
       "slug": "security-widefield-laura-suarez-juveniles-murder-charges",
       "category": "crime",
       "counties": [
@@ -14808,5 +14849,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T11:03:43Z"
+  "updated": "2026-12-28T11:21:03Z"
 }
