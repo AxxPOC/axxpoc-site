@@ -99,6 +99,47 @@
   },
   "articles": [
     {
+      "slug": "weiser-cabinet-bryant-seligman-stich",
+      "category": "community",
+      "counties": [
+        "El Paso",
+        "Denver",
+        "Arapahoe",
+        "Jefferson",
+        "Adams",
+        "Boulder",
+        "Larimer",
+        "Weld"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Weiser rounds out his cabinet: education, labor and early childhood leaders named, Senate confirmation ahead",
+      "dek": "Gov.-elect Phil Weiser nominated Natriece Bryant, David Seligman and Brittany Stich to lead three state departments, all requiring Senate confirmation before his Jan. 12 inauguration.",
+      "writer": "Naomi Kim",
+      "date": "December 27, 2026",
+      "read": 4,
+      "image": "assets/news/news-packages.jpg",
+      "tags": [
+        "Phil Weiser",
+        "cabinet",
+        "Department of Early Childhood",
+        "Department of Labor and Employment",
+        "Department of Higher Education",
+        "Senate confirmation"
+      ],
+      "body": [
+        "Gov.-elect Phil Weiser announced three more cabinet nominees this week, naming leaders for the departments of Higher Education, Labor and Employment, and Early Childhood ahead of his Jan. 12 inauguration. \"As governor, I will always fight for Colorado's students, educators and workers,\" Weiser said in a statement, adding that his administration \"will be ready on day one to deliver results.\" All three nominees will require state Senate confirmation.",
+        "Natriece Bryant was nominated as executive director of the Department of Early Childhood, the four-year-old agency that runs Colorado's universal preschool program and a childcare subsidy program for low-income families. Bryant is already the department's deputy executive director and chief administrative officer, a post Gov. Jared Polis appointed her to last May. Before that she was chief operations officer for the Denver Public Library, director of the state property division for the Department of Personnel and Administration, and deputy director of the Department of Local Affairs from 2018 to 2020. She holds bachelor's and master's degrees from the University of Colorado Denver and an MBA from Regis University.",
+        "David Seligman was nominated to lead the Department of Labor and Employment. He has been executive director of Towards Justice, a nonprofit law firm focused on wage theft, consumer protection and labor enforcement, since 2018, and previously spent two years as an attorney at the National Consumer Law Center. Seligman ran for attorney general this year and lost the June primary to Jena Griswold.",
+        "Brittany Stich was nominated as executive director of the Department of Higher Education. She currently leads workforce strategy at RAISE US, focused on career pathways for young people and career-changing adults, and is a former commissioner on the Colorado Commission on Higher Education who served as a deputy assistant secretary for employment and training at the U.S. Department of Labor. She also co-founded Guild, the Denver-based education-benefits and workforce-skilling company, leaving in 2021. The higher education post is the only cabinet job whose qualifications are spelled out in state law, requiring substantial training and experience in higher education and workforce development.",
+        "The nominees head to the state Senate for confirmation, where their hearings will be among the first tests of the incoming administration's relationship with the legislature. Weiser takes office Jan. 12."
+      ],
+      "pub": "2026-12-28T07:22:40Z",
+      "upd": "2026-12-28T07:22:40Z"
+    },
+    {
       "slug": "colorado-2024-housing-laws-progress-update",
       "category": "community",
       "counties": [
@@ -14287,5 +14328,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T07:05:43Z"
+  "updated": "2026-12-28T07:22:40Z"
 }
