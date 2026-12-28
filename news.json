@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "axxpoc-self-help-center-directory",
+   "category": "community",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "The AxxPOC Self-Help Center: Colorado Springs food, shelter and crisis resources in one directory",
+   "dek": "The Self-Help Center on axxpoc.com collects verified local resources for food, shelter, mental health, veterans and more, each with its own page of details and contacts, plus a dispatch form for non-emergency help.",
+   "writer": "Naomi Kim",
+   "date": "December 27, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-packages.jpg",
+   "tags": [
+    "Colorado Springs",
+    "self-help",
+    "resources",
+    "food bank",
+    "shelter",
+    "mental health",
+    "El Paso County"
+   ],
+   "pub": "2026-12-28T05:49:00Z",
+   "upd": "2026-12-28T05:49:00Z",
+   "body": [
+    "The Self-Help Center on axxpoc.com is a directory of verified Colorado Springs resources for food, shelter, clothing, mental health and more, each with its own page of details and contacts. Every listing is organized by need, so someone looking for a meal, a bed or a counselor can find the right place in one stop at axxpoc.com/self-help.html.",
+    "Food and shelter make up the largest sections. Food listings include the Care and Share Food Bank, which collects and distributes food to hundreds of partner pantries and meal programs across Southern Colorado, Catholic Charities' Marian House soup kitchen, which serves free hot meals every day to anyone who walks in, Crossfire Ministries, a client-choice food pantry and clothing closet with no documents required, and Westside Cares, a neighborhood nonprofit serving the west side of Colorado Springs. Shelter listings include the Springs Rescue Mission, which takes people in 24 hours a day with meals, shelter, showers, clothing and recovery programs, the Salvation Army's Family Hope Center, Family Promise of Colorado Springs, Partners in Housing and Catholic Charities of Central Colorado.",
+    "The mental health and crisis section starts with the 988 Suicide and Crisis Lifeline, free and confidential 24/7 by call or text. It also lists the Diversus Health Walk-In Crisis Center, where crisis counselors and peer specialists are available around the clock 365 days a year, NAMI Colorado Springs with no-cost support groups and education led by people who have lived it themselves, Mayfield Counseling Centers with sliding-scale fees and income-based scholarships, and Crossroads' Turning Points, a 24-hour withdrawal management unit plus outpatient treatment in the same building.",
+    "The directory also covers other needs. Domestic violence support is listed through TESSA of Colorado Springs, with a 24/7 Safeline, confidential safehouse, counseling and legal help. Veterans and military families are listed through the Mt. Carmel Veterans Service Center. Medical care runs through Peak Vista Community Health Centers, a nonprofit that serves everyone, insured or not. Jobs and training are listed through the Pikes Peak Workforce Center, with job search, resumes, interview prep and paid training programs at no cost. Rent and utilities listings include El Paso County Human Services, with SNAP food benefits, Medicaid, energy and emergency help, and Project COPE, dedicated to keeping Colorado Springs Utilities customers connected. Silver Key Senior Services covers seniors with a food pantry, meals, rides and benefits help.",
+    "The Self-Help Center notes that listings are checked periodically but hours and programs change, so call ahead when you can, and that AxxPOC is not affiliated with these organizations. For needs that need a person dispatched instead, the same page carries an assistance request form that sends non-emergency requests to AxxPOC dispatch, from roadside assistance and towing to welfare checks, deliveries and community assistance. In a life-threatening emergency, dial 911."
+   ]
+  },
+  {
    "slug": "denver-10th-federal-early-morning-shooting",
    "category": "crime",
    "counties": [
@@ -14057,5 +14092,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T05:39:12Z"
+ "updated": "2026-12-28T05:49:00Z"
 }
