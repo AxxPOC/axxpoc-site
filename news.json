@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "ep-sheriff-siblings-charged-100k-jewelry-theft-20k-recovered",
+   "category": "crime",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Siblings charged in $100,000 El Paso County jewelry theft; nearly $20,000 recovered",
+   "dek": "The El Paso County Sheriff's Office says a caretaker and her brother were charged after roughly $100,000 in jewelry was stolen from a home near Fontaine Boulevard, with nearly $20,000 recovered and returned to the owner.",
+   "writer": "Sarah Jenkins",
+   "date": "December 28, 2026",
+   "read": "2 min read",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "El Paso County",
+    "Sheriff's Office",
+    "jewelry theft",
+    "arrest",
+    "pawn"
+   ],
+   "pub": "2026-12-28T17:50:41Z",
+   "upd": "2026-12-28T17:50:41Z",
+   "body": [
+    "Two siblings have been charged in connection with the theft of roughly $100,000 worth of jewelry from an El Paso County home, and sheriff's deputies have recovered nearly $20,000 of it and returned it to the owner, the El Paso County Sheriff's Office said in a news release reported Monday by KKTV.",
+    "The sheriff's office received the theft report on February 13 from a home near Fontaine Boulevard and Fountain Mesa Road. The jewelry taken was reportedly worth about $100,000, according to the sheriff's office.",
+    "Investigators identified 37-year-old Ladonna Damron as the primary suspect. She was employed as the victim's caretaker at the time of the theft. Working with Colorado Springs police, deputies learned Damron was also the primary suspect in numerous additional jewelry theft investigations, the sheriff's office said.",
+    "The investigation also identified Damron's brother, 27-year-old Marcus Edward William Garcia, who allegedly helped sell the jewelry after it was stolen. Deputies could not recover all of it, but nearly $20,000 worth was recovered and returned to its owner.",
+    "Damron is charged with theft, money laundering, providing false information to a pawnbroker and conspiracy to provide false information to a pawnbroker. Garcia is charged with money laundering and providing false information to a pawnbroker. Charges are allegations, and both are presumed innocent until proven guilty."
+   ]
+  },
+  {
    "slug": "golden-clear-creek-vehicle-ice-rescue-highway-6",
    "category": "traffic",
    "counties": [
@@ -15301,5 +15334,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T16:56:45Z"
+ "updated": "2026-12-28T17:50:41Z"
 }
