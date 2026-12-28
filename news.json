@@ -99,6 +99,38 @@
   },
   "articles": [
     {
+      "slug": "marian-house-soup-kitchen-free-daily-meals-cs",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "The Marian House: free, hot meals for anyone who walks in, every day",
+      "dek": "Catholic Charities' downtown dining hall at 14 W Bijou Street feeds Colorado Springs daily with no ID, no appointment and no questions, and the same campus offers a food pantry, hygiene services and family support.",
+      "writer": "Naomi Kim",
+      "date": "December 28, 2026",
+      "read": "3 min read",
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "Marian House",
+        "Catholic Charities",
+        "Colorado Springs",
+        "food assistance",
+        "self-help"
+      ],
+      "pub": "2026-12-28T12:11:15Z",
+      "upd": "2026-12-28T12:11:15Z",
+      "body": [
+        "The Marian House, Catholic Charities' soup kitchen downtown, serves free, hot meals every day to anyone who walks in. There is no ID required, no appointment and no proof of anything to eat: anyone who is hungry is welcome.",
+        "The Marian House has been feeding Colorado Springs for decades out of its dining hall at 14 W Bijou Street. Meals are served daily; anyone planning a visit today, or arranging one for a large group, can call (719) 475-7314 ahead for that day's meal times.",
+        "The dining hall is only part of the campus. Through the same location, Catholic Charities runs a food pantry, hygiene services and family support, so a visit for a meal can connect people with groceries and other help in one stop.",
+        "More information is at ccharitiescc.org. Contact details on our self-help page were verified December 2026; if a number does not connect, check the website."
+      ]
+    },
+    {
       "slug": "tessa-colorado-springs-domestic-violence-safeline-24-7",
       "category": "safety",
       "counties": [
@@ -14914,5 +14946,5 @@
       "upd": "2026-12-28T03:06:04Z"
     }
   ],
-  "updated": "2026-12-28T11:49:53Z"
+  "updated": "2026-12-28T12:11:15Z"
 }
