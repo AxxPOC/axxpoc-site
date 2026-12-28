@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "denver-10th-federal-early-morning-shooting",
+   "category": "crime",
+   "counties": [
+    "Denver"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Denver police investigating early-morning shooting near 10th Avenue and Federal Boulevard",
+   "dek": "Officers were called to the area of 10th Avenue and Federal Boulevard early Sunday morning. Police have not said whether anyone was hurt, and no suspect or arrest information has been released.",
+   "writer": "Sarah Jenkins",
+   "date": "December 27, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "Denver",
+    "shooting",
+    "Denver Police Department",
+    "Federal Boulevard",
+    "investigation"
+   ],
+   "pub": "2026-12-28T05:39:12Z",
+   "upd": "2026-12-28T05:39:12Z",
+   "body": [
+    "Denver police are investigating a shooting that took place in the area of 10th Avenue and Federal Boulevard early Sunday morning, according to CBS Colorado. The department released few details in its initial report on the incident.",
+    "As of Sunday evening, Denver police had not said whether anyone was hurt, whether anyone was taken to a hospital, or whether a suspect has been identified. No arrest has been announced in connection with the shooting.",
+    "Police also have not said what led up to the report or whether anyone is being sought. Officers continue to investigate, and the department has not announced any road closures tied to the scene.",
+    "Anyone with information about the shooting can call the Denver Police Department's non-emergency line at 720-913-2000, according to the city's police department website. Tips can also be left anonymously with Metro Denver Crime Stoppers at 720-913-STOP (7867), and anonymous tipsters can be eligible for a reward of up to $2,000, according to Crime Stoppers.",
+    "Axx Public Operations Center will update this article as Denver police release more information about the investigation."
+   ]
+  },
+  {
    "slug": "colorado-ev-2030-goal-short-federal-tax-credit",
    "category": "community",
    "counties": [
@@ -14024,5 +14057,5 @@
    "upd": "2026-12-28T03:06:04Z"
   }
  ],
- "updated": "2026-12-28T05:19:23Z"
+ "updated": "2026-12-28T05:39:12Z"
 }
