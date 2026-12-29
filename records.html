@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Records Request | AxxPOC</title><meta name="description" content="Request copies of call records or internal investigation records from Axx Public Operations Center. Reports take 72 hours except when required by law."><link rel="icon" href="/assets/logo.jpg"><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/chat.css"></head>
+<body>
+<header class="site"><div class="banner911">In a life-threatening emergency, dial 911.</div><a class="banner2" id="bannerAlerts" href="/alerts.html" hidden></a><div class="wrap"><nav class="nav"><a class="brand" href="/"><img src="/assets/logo.jpg" alt="AxxPOC logo"><span>Axx Public<br>Operations Center</span></a><div class="navlinks" id="navlinks"><a href="/">Home</a><div class="drop"><button>Services</button><div class="menu"><a href="/dispatch.html">Dispatch</a><a href="/roadside.html">Roadside &amp; Towing</a><a href="/community-response.html">Community Response</a><a href="/express.html">Axx Express Delivery</a><a href="/self-help.html">Self-Help Center</a><a href="/records.html">Records Request</a></div></div><a href="/stations.html">Stations</a><a href="/shop.html">Shop</a><a href="/alerts.html">Alerts</a><a href="/weather.html">Weather</a><a href="/news.html">News</a><a href="https://cad.axxpoc.com/blotter.html" target="_blank" rel="noopener">Blotter</a><div class="drop"><button>About</button><div class="menu"><a href="/about.html">About Us</a><a href="/team.html">Our Team</a><a href="/reviews.html">Reviews</a><a href="/careers.html">Careers</a><a href="/partners.html">Partner Enrollment</a></div></div><a class="btn ghost small" href="/donate.html">Donate</a><button class="btn callbtn chatcta" type="button">Chat 24/7 Dispatch</button></div><button class="burger" aria-label="Menu">&#9776;</button></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">Axx Public Operations Center</div><h1>Records Request</h1><p class="lead">Request copies of call records or internal investigation records. Complete the form below and dispatch will review your request and follow up by your preferred delivery method.</p></div></section>
+<section><div class="wrap">
+<div class="grid g3" style="margin-bottom:28px">
+<div class="card"><h3>72 hours</h3><p>Reports take 72 hours to prepare, except when required sooner by law.</p></div>
+<div class="card"><h3>Active investigations</h3><p>Your report may be missing information if the incident is still part of an active investigation.</p></div>
+<div class="card"><h3>What we release</h3><p>We may not provide records for any reason unless required by law.</p></div>
+</div>
+<div class="card">
+<h3>Request records</h3>
+<form id="recForm" class="rform" novalidate>
+<label>Type of records requested *
+<select id="rType">
+<option value="">Choose one...</option>
+<option value="call">Call records (call for service records)</option>
+<option value="invest">Internal investigation records</option>
+</select></label>
+<label>Call for service number or incident number (if you have it)
+<input id="rCfs" maxlength="40" placeholder="Example: 2026-000123"></label>
+<label>Legal full name *
+<input id="rName" maxlength="80" autocomplete="name" placeholder="As it appears on your government ID"></label>
+<label>Date of birth *
+<input id="rDob" type="date"></label>
+<label>Street address *
+<input id="rAddr" maxlength="200" autocomplete="street-address"></label>
+<div class="rrow">
+<label>City *<input id="rCity" maxlength="80"></label>
+<label>State *<input id="rState" maxlength="40" value="CO"></label>
+<label>ZIP *<input id="rZip" maxlength="12" autocomplete="postal-code"></label>
+</div>
+<div class="rrow">
+<label>Phone number *<input id="rPhone" maxlength="30" autocomplete="tel" placeholder="Where we can reach you"></label>
+<label>Email address *<input id="rEmail" type="email" maxlength="100" autocomplete="email"></label>
+</div>
+<div class="rrow">
+<label>Date of incident (if known)<input id="rIncdt" type="date"></label>
+<label>Location of incident (if known)<input id="rIloc" maxlength="200"></label>
+</div>
+<label>Other people involved (names, if known)
+<input id="rOthers" maxlength="400" placeholder="Witnesses, other parties, officers or responders involved"></label>
+<label>Describe the records you are requesting *
+<textarea id="rDesc" rows="5" maxlength="2000" placeholder="What happened, when and where, and what part of the record you need"></textarea></label>
+<label>Delivery preference
+<select id="rDelivery">
+<option value="email">Email</option>
+<option value="mail">Mail</option>
+<option value="pickup">In-person pickup</option>
+</select></label>
+<label class="rcert"><input id="rCert" type="checkbox"> I certify that the information provided is true and accurate to the best of my knowledge and that I am the requester or am authorized to request these records.</label>
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px">
+<button id="recBtn" class="btn" type="submit">Submit records request</button>
+<span id="recOut" style="display:none;font-size:14px"></span>
+</div>
+</form>
+</div>
+<p class="sub" style="margin-top:18px">For life-threatening emergencies, always dial 911. Records requests are reviewed by dispatch during normal operating hours.</p>
+</div></section>
+</main>
+<style>
+.rform label{display:block;font-size:13px;font-weight:700;color:var(--muted,#9aa);margin:12px 0 6px}
+.rform input,.rform select,.rform textarea{width:100%;background:var(--card,#141414);border:1px solid var(--line,#2a2a2a);border-radius:10px;color:inherit;padding:11px 12px;font-size:14.5px;font-family:inherit}
+.rrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.rcert{display:flex;gap:10px;align-items:flex-start;font-weight:500!important;font-size:13.5px!important}
+.rcert input{width:auto;margin-top:2px}
+#recOut.ok{color:#8fce16}
+#recOut.err{color:#ff6b6b}
+</style>
+<footer class="site"><div class="wrap"><div class="cols"><div><h4>Axx Public Operations Center</h4><p>A 24/7 mission-critical dispatch and public assistance hub connecting Colorado communities with local professionals for urgent, non-life-threatening needs.</p><div class="socials"><a href="https://www.facebook.com/profile.php?id=61591743189981">Facebook</a><a href="https://townsy.directify.page/listings/business.the-axx-public-operations-center/">Townsy</a></div></div><div><h4>Services</h4><a href="/dispatch.html">Dispatch</a><br><a href="/roadside.html">Roadside &amp; Towing</a><br><a href="/community-response.html">Community Response</a><br><br><a href="/express.html">Axx Express Delivery</a><br><a href="/self-help.html">Self-Help Center</a><a href="/records.html">Records Request</a><br><a href="/shop.html">Shop</a><br></div><div><h4>Company</h4><a href="/stations.html">Stations</a><br><a href="/about.html">About Us</a><br><a href="/team.html">Our Team</a><br><a href="/reviews.html">Reviews</a><br><a href="/careers.html">Careers</a><br><a href="/partners.html">Partners</a><br><a href="/alerts.html">Alerts</a><br><a href="/donate.html">Donate</a></div><div><h4>Contact</h4><a href="tel:+17194255297">+1 (719) 425-5297</a><br><a href="mailto:dispatch.axxguard@gmail.com">dispatch.axxguard@gmail.com</a><br><br><a href="https://express.axxpoc.com">Axx Express</a><br><a href="/portal.html">Employee Portal</a><br><a href="https://map.axxpoc.com">PXTH Map</a></div></div><div class="legal">Axx Public Operations Center is a private dispatch and public assistance service. We are not a government agency and we do not replace 911. For life-threatening emergencies, always dial 911.<br>&copy; <span id="yr">2026</span> Axx Nation LLC. All rights reserved.</div></div></footer>
+<script src="/js/main.js"></script><script src="/js/forms.js"></script><script src="/js/chat.js" defer></script><script src="/js/records.js"></script>
+</body>
+</html>
