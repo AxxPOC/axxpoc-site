@@ -99,6 +99,74 @@
  },
  "articles": [
   {
+   "slug": "canon-city-sledgehammer-assault-christmas-eve-arrest",
+   "category": "crime",
+   "counties": [
+    "Fremont"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "One arrested, second suspect sought after Cañon City sledgehammer assault on Christmas Eve",
+   "dek": "Cañon City police say a man reported being assaulted by two people, one of whom used a handheld sledgehammer, in the 1000 block of Woodlawn Avenue on Dec. 24. David Porter, 58, later turned himself in on a first-degree assault charge.",
+   "writer": "Naomi Kim",
+   "date": "December 28, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "assault",
+    "Cañon City",
+    "Fremont County",
+    "first-degree assault",
+    "Christmas Eve"
+   ],
+   "pub": "2026-12-29T05:50:34Z",
+   "upd": "2026-12-29T05:50:34Z",
+   "body": [
+    "Cañon City police are looking for a second suspect after a man was attacked with a handheld sledgehammer on Christmas Eve, according to FOX21 News Colorado. Officers with the Cañon City Police Department responded on Dec. 24 to a report of an assault in the 1000 block of Woodlawn Avenue, northwest of Cañon City High School.",
+    "The victim reported that two men had assaulted him, with one of the suspects allegedly using a handheld sledgehammer during the incident, according to police.",
+    "58-year-old David Porter of Cañon City later turned himself in and was arrested on a first-degree assault charge, FOX21 reported.",
+    "The search for a second suspect is ongoing. Charges are allegations, and Porter is presumed innocent until proven guilty."
+   ]
+  },
+  {
+   "slug": "colorado-driver-education-rules-under-21-jan-1",
+   "category": "traffic",
+   "counties": [
+    "El Paso",
+    "Pueblo",
+    "Fremont"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "New Colorado driver education rules take effect Friday: what under-21 permit seekers need to know",
+   "dek": "Starting Jan. 1, anyone under 21 must complete some level of driver education before getting a learner's permit. Ages 15 to 17 face a 30-hour course and 50 hours of supervised driving; 18- to 20-year-olds can take a shorter driver awareness program instead.",
+   "writer": "Owen Brooks",
+   "date": "December 28, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "CDOT",
+    "driver education",
+    "learner's permit",
+    "new laws 2027",
+    "teens",
+    "motorcycle"
+   ],
+   "pub": "2026-12-29T05:50:34Z",
+   "upd": "2026-12-29T05:50:34Z",
+   "body": [
+    "New Colorado rules for young drivers take effect Friday, Jan. 1, and anyone under the age of 21 will need to complete some level of driver education before getting a learner's permit, according to the Colorado Department of Transportation. The requirement varies by age, and CDOT is alerting drivers to the changes ahead of the new year.",
+    "Minors ages 15 to 17 will have to complete a 30-hour driver education course, which may include an online course, and log 50 hours of supervised driving time, CDOT says. Anyone under the age of 16 years and six months must still complete six hours of behind-the-wheel training.",
+    "For drivers aged 18 to 20, the new rules call for either a 30-hour course or a four-hour prequalification driver awareness program, according to CDOT. The six hours of behind-the-wheel training is optional for that age range.",
+    "There is a motorcycle change too: anyone under 21 must complete a motorcycle safety training program approved by the Colorado State Patrol before being issued a motorcycle instruction permit, according to officials.",
+    "The rules replace a system under which only 15-year-old drivers faced any course requirement, while drivers 16 and older needed only to pass the permit test, KKTV reported. The change stems from House Bill 24-1021, the Motor Vehicle Minor Driver Education Standards bill. More information is available on CDOT's website."
+   ]
+  },
+  {
    "slug": "clifton-peach-tree-plaza-police-shooting",
    "category": "crime",
    "counties": [
@@ -16429,5 +16497,5 @@
    "upd": "2026-12-29T05:11:20Z"
   }
  ],
- "updated": "2026-12-29T05:36:30Z"
+ "updated": "2026-12-29T05:50:34Z"
 }
