@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "caleb-angellen-enters-colorado-springs-mayor-race",
+   "category": "community",
+   "counties": [
+    "El Paso County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Real estate agent Caleb Angellen enters Colorado Springs mayor race with assault charges pending",
+   "dek": "The West Side realtor and community advocate announced his bid Monday under his legal name's spotlight: he still faces charges as Caleb Miller from a September disturbance at a city council data center meeting, and is challenging incumbent Yemi Mobolade in the April 2027 election.",
+   "writer": "Sarah Jenkins",
+   "date": "2026-12-29",
+   "read": 4,
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "Colorado Springs",
+    "mayor",
+    "Caleb Angellen",
+    "Yemi Mobolade",
+    "2027 election",
+    "El Paso County"
+   ],
+   "pub": "2026-12-29T19:11:28Z",
+   "upd": "2026-12-29T19:11:28Z",
+   "body": [
+    "A local real estate agent and community advocate is joining the race for Colorado Springs mayor. Caleb Angellen, who lives on the city's West Side, announced his candidacy Monday, Dec. 28, becoming another challenger to incumbent Mayor Yemi Mobolade ahead of the April 2027 election, according to KRDO.",
+    "Angellen is a lifelong Colorado Springs resident: he was born at Memorial Central, grew up on the southeast side and graduated from Vista Ridge High School, according to the station. His campaign, which he calls Community Over Corporation, lists housing, safety and community as its core priorities.",
+    "The announcement comes with a complication: Angellen is still facing charges under the name Caleb Miller of felony second-degree assault on a peace officer and obstructing a peace officer, stemming from what KRDO describes as a disturbance at a city council meeting about a potential data center in September. Those charges remain pending; Angellen has not been convicted of anything, and KRDO reports he is sitting down with the station to discuss both the matter and his campaign.",
+    "Angellen told KRDO his decision to run grew out of a research project on Colorado Springs he undertook as the Epstein files were being released. He criticized what he called government secrecy, saying it protects the people at the top, the station reported.",
+    "Mobolade, seeking a second term, announced his reelection campaign in April. The mayor's race is expected to be one of the most closely watched local contests of 2027, and Angellen's entry adds a challenger running on housing costs and neighborhood safety, two issues that have dominated city council agendas this year. This is a developing story; AxxPOC will update as more details are confirmed."
+   ]
+  },
+  {
    "slug": "coroner-ids-csprings-pedestrian-fatalities-ragona-cunningham",
    "category": "traffic",
    "counties": [
@@ -17064,5 +17098,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T18:01:06Z"
+ "updated": "2026-12-29T19:11:28Z"
 }
