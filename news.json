@@ -15924,7 +15924,40 @@
       ],
       "pub": "2026-12-29T00:30:04Z",
       "upd": "2026-12-29T00:30:04Z"
+    },
+    {
+      "slug": "csp-lane-camping-2540-drivers-pulled-over",
+      "category": "public-safety",
+      "counties": [
+        "Statewide"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado State Patrol pulled over 2,540 drivers for left-lane 'lane camping' last year",
+      "dek": "More than a third of the stops were on Interstate 70, according to a Colorado State Patrol release urging drivers to 'move to the right.'",
+      "writer": "Owen Brooks",
+      "date": "2026-12-28",
+      "read": "3 min read",
+      "image": "assets/news/news-commute.jpg",
+      "tags": [
+        "public safety",
+        "Colorado State Patrol",
+        "traffic",
+        "I-70",
+        "driving safety"
+      ],
+      "body": [
+        "Colorado State Patrol pulled over 2,540 drivers last year for traveling slower than the flow of traffic in the left lane, a behavior troopers call \"lane camping,\" according to a patrol news release. About 960 of those stops, more than one-third, happened on Interstate 70.",
+        "Under Colorado law, multilane roads with a posted speed limit of 65 mph or greater designate the furthest left lane as the passing lane, and slower traffic must move into the right lane after completing a pass or allowing another vehicle to enter the roadway, according to State Patrol.",
+        "Troopers say driving in the left lane other than to pass is discouraged and often frustrates other motorists, sparking unsafe passing, tailgating and flashing lights. The agency noted that drivers are not legally allowed to obstruct traffic lanes in Colorado, so even drivers who disapprove of others' speed are not permitted to interfere with traffic flow.",
+        "The stops were most common on Fridays between 1 and 7 p.m., followed by Thursdays between 2 and 5 p.m., according to the release.",
+        "The reminder comes as troopers take a low-tolerance approach to the top fatal-crash factors, including lane violations and speeding, through a three-month campaign called \"Stop Speeding,\" which encourages every Colorado driver to drive as if a trooper is riding with them."
+      ],
+      "pub": "2026-12-29T00:56:03Z",
+      "upd": "2026-12-29T00:56:03Z"
     }
   ],
-  "updated": "2026-12-29T00:30:04Z"
+  "updated": "2026-12-29T00:56:03Z"
 }
