@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "aurora-southeast-house-fire-electrical-family-displaced",
+   "category": "public-safety",
+   "counties": [
+    "Arapahoe County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Southeast Aurora house fire displaces family; electrical malfunction blamed",
+   "dek": "Aurora Fire Rescue says an accidental electrical malfunction set a two-story home near South Gun Club Road on fire Monday night. Everyone got out, a family dog was rescued, and no one was hurt.",
+   "writer": "Sarah Jenkins",
+   "date": "December 29, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-firewatch.jpg",
+   "tags": [
+    "Aurora",
+    "Arapahoe County",
+    "house fire",
+    "Aurora Fire Rescue",
+    "electrical fire"
+   ],
+   "body": [
+    "A family is spending the night elsewhere after a fire damaged their two-story home in southeast Aurora Monday night, according to Aurora Fire Rescue. Crews responded near South Biloxi Way and East Chenago Place, just east of South Gun Club Road, and brought the fire under control, but not before flames caused significant damage to the home.",
+    "Firefighters found a large volume of fire on the second floor and in the attic when they arrived, Aurora Fire Rescue said. Crews searched the home and all searches came back clear, and no one was hurt.",
+    "In an update, Aurora Fire Rescue confirmed the fire was caused by an electrical malfunction and is considered accidental. South Metro Fire Rescue's public information team was on scene assisting, per the agency.",
+    "One of the homeowners told CBS Colorado their pet dog was in the garage while crews worked the fire and made it out safely. The homeowner said the family has sleeping arrangements lined up for the night, since they will not be able to stay in the home.",
+    "Aurora Fire Rescue posted video of the scene as crews worked and said the incident is under control. No damage estimate or cleanup timeline was given."
+   ],
+   "pub": "2026-12-29T11:31:00Z",
+   "upd": "2026-12-29T11:31:00Z"
+  },
+  {
    "slug": "fort-collins-house-party-stabbing-two-arrested",
    "category": "crime",
    "counties": [
@@ -16724,5 +16757,5 @@
    "upd": "2026-12-29T10:44:02Z"
   }
  ],
- "updated": "2026-12-29T11:10:00Z"
+ "updated": "2026-12-29T11:31:00Z"
 }
