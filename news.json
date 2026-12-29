@@ -99,6 +99,38 @@
  },
  "articles": [
   {
+   "slug": "boulder-foothills-parkway-truck-motorcycle-crash",
+   "category": "traffic",
+   "counties": [
+    "Boulder County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Boulder police investigating truck, motorcycle crash on Foothills Parkway",
+   "dek": "Boulder police say a truck and a motorcyclist collided on Foothills Parkway Monday morning, with at least one person hurt and southbound lanes closed near Arapahoe Avenue while officers worked the scene.",
+   "writer": "Naomi Kim",
+   "date": "December 28, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "Boulder",
+    "Foothills Parkway",
+    "crash",
+    "motorcycle",
+    "police"
+   ],
+   "pub": "2026-12-29T07:25:39Z",
+   "upd": "2026-12-29T07:25:39Z",
+   "body": [
+    "Boulder police are investigating a crash involving a truck and a motorcycle on Foothills Parkway, the Boulder Police Department announced Monday in a social media post, according to FOX31 Denver.",
+    "The crash occurred around 11:28 a.m. Monday near Arapahoe Avenue, police said. Police said the crash involved a truck and a motorcyclist, and that at least one person was injured. The extent of the injuries was not released.",
+    "All southbound lanes of Foothills Parkway were closed near Arapahoe Avenue while police worked the scene, and drivers were advised to avoid the area and take alternate routes. The department did not say when the lanes reopened.",
+    "No names or citations were released Monday. Drivers can check cotrip.org for current road conditions."
+   ]
+  },
+  {
    "slug": "towaoc-head-on-crash-us-160-491-five-hospitalized",
    "category": "traffic",
    "counties": [
@@ -16543,5 +16575,5 @@
    "upd": "2026-12-29T05:11:20Z"
   }
  ],
- "updated": "2026-12-29T07:11:49Z"
+ "updated": "2026-12-29T07:25:39Z"
 }
