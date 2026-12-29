@@ -99,6 +99,47 @@
  },
  "articles": [
   {
+   "slug": "colorado-2027-highway-construction-projects-outlook",
+   "category": "traffic",
+   "counties": [
+    "Adams County",
+    "City and County of Denver",
+    "Jefferson County",
+    "Weld County",
+    "Douglas County",
+    "Custer County",
+    "Fremont County",
+    "Park County",
+    "Pueblo County",
+    "Teller County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Colorado's 2027 roadwork year starts with seven years of I-270 construction ahead",
+   "dek": "The $806 million I-270 rebuild enters its bridge phase this spring, the $415 million I-25 Mead-to-Berthoud widening continues, and US 6 at Wadsworth, US 85 in Douglas County and the Highway 165 bridge in Custer County all carry work into the new year.",
+   "writer": "Sarah Jenkins",
+   "date": "2026-12-29",
+   "read": 3,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "CDOT",
+    "I-270",
+    "I-25",
+    "construction",
+    "traffic",
+    "statewide"
+   ],
+   "body": [
+    "Colorado drivers will see some of the biggest highway construction projects in years advance through 2027, led by a seven-year overhaul of Interstate 270 between Adams County and north Denver, according to a Denver7 review of projects moving forward across the state. Construction on the $806 million I-270 Corridor Improvements project broke ground in October 2026, the first major upgrade to the highway since it was built in 1965, and more than 100,000 vehicles use it every day.",
+    "The planned work includes replacing 12 aging bridges, rebuilding the Vasquez Boulevard interchange, improving entrance and exit ramps and adding one tolled express lane in each direction, with completion expected in 2033. Crews are expected to begin replacing eight bridges in spring 2027 as the first phase, which runs through early 2030. During that initial stretch CDOT expects overnight single-lane closures on westbound I-270 between Vasquez Boulevard and York Street from 9 p.m. to 5 a.m., daytime flagging on Brighton Boulevard north of the interstate, shoulder closures on westbound I-270 between the South Platte River and 60th Avenue, and no daytime lane closures on the main highway.",
+    "North of Denver, the $415 million I-25 North Express Lanes project continues rebuilding about six miles between Mead and Berthoud toward a 2028 completion. The project, which began in May 2024, adds one tolled express lane in each direction between Colorado Highway 66 and just south of Colorado Highway 56, widens shoulders, rebuilds several aging bridges and reconstructs the I-25 and Weld County Road 34 interchange.",
+    "In metro Denver and Lakewood, Denver's East Colfax Avenue Bus Rapid Transit project, which introduced the Lynx system and dedicated center bus-only lanes between Broadway and Colorado Boulevard in late September 2026, continues construction, testing and commissioning through 2027, with the completed system expected to cut bus travel times by 15 to 30 minutes. The US 6 and Wadsworth Boulevard interchange reconstruction in Lakewood runs through late 2029 and replaces the existing cloverleaf with a diamond configuration, rebuilds the structurally deficient US 6 bridge and adds a pedestrian underpass, with lane closures beginning in summer 2027. The US 85 Sedalia to Meadows Parkway project, an estimated $84 million effort in Douglas County, aims to close the last unimproved stretch of US 85 in the county.",
+    "Southern Colorado has work of its own: the permanent replacement of the Highway 165 bridge over Willis Creek in Custer County, which burned in the Aspen Acres fire on June 29, 2026, began in November and is expected to finish in late April 2027, with single-lane traffic, temporary signals and delays of up to 15 minutes through a 40 mph work zone. CDOT and contractor Front Range Civil are also replacing roughly 1,000 highway signs across southeastern Colorado, including in Custer, Douglas, Fremont, Park, Pueblo and Teller counties, through June 2027, and the US 85 Kings Valley grade separation near Pine Junction carries an estimated $70 million price tag. Drivers can check cdot.gov and COtrip.org for current closures before heading out."
+   ]
+  },
+  {
    "slug": "fort-collins-speed-camera-enforcement-rules-tightened",
    "category": "traffic",
    "counties": [
@@ -16954,5 +16995,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T14:05:31Z"
+ "updated": "2026-12-29T14:50:57Z"
 }
