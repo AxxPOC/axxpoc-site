@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "towaoc-head-on-crash-us-160-491-five-hospitalized",
+   "category": "traffic",
+   "counties": [
+    "Montezuma County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Five hospitalized after head-on crash near Towaoc",
+   "dek": "A suspension failure sent a Toyota 4Runner into oncoming traffic on U.S. 160 south of Towaoc, where it struck a Porsche head-on Sunday afternoon. Five people, including two juveniles, were hospitalized; the Montezuma County sheriff says no one died.",
+   "writer": "Sarah Jenkins",
+   "date": "December 28, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-crash.jpg",
+   "tags": [
+    "Montezuma County",
+    "Towaoc",
+    "US 160",
+    "crash",
+    "Colorado State Patrol",
+    "head-on"
+   ],
+   "pub": "2026-12-29T07:11:49Z",
+   "upd": "2026-12-29T07:11:49Z",
+   "body": [
+    "Five people, including two juveniles, were injured in a three-vehicle crash Sunday afternoon near U.S. highways 160 and 491 south of Towaoc, according to the Colorado State Patrol. Montezuma County Sheriff Steve Nowlin said there were no fatalities.",
+    "Troopers responded at 1:32 p.m. near the intersection, state Trooper Hunter Mathews told the Durango Herald. About 15 minutes earlier, a Bureau of Indian Affairs officer had requested assistance over the Sheriff's Office radio channel.",
+    "State patrol says a cream-colored Toyota 4Runner was traveling south when a mechanical failure in its suspension sent it across into oncoming traffic, where it collided head-on with a blue Porsche Macan. A third vehicle, a black Chevrolet Silverado, was struck by debris from the collision.",
+    "The 33-year-old Cortez man driving the 4Runner was flown by helicopter to a hospital. The two juveniles, who were passengers in the 4Runner, were taken by ambulance, as were two people in the Porsche, a 53-year-old man and 54-year-old woman from Cave Creek, Arizona. Of the five injured, three are believed to have suffered serious injuries, including one of the juvenile passengers.",
+    "The Silverado was occupied by four people from Peoria, Arizona, who did not report any injuries. Mathews said he was unable to confirm whether any charges had been filed and declined to release the names of those involved. The investigation continues."
+   ]
+  },
+  {
    "slug": "canon-city-sledgehammer-assault-christmas-eve-arrest",
    "category": "crime",
    "counties": [
@@ -16509,5 +16543,5 @@
    "upd": "2026-12-29T05:11:20Z"
   }
  ],
- "updated": "2026-12-29T05:50:34Z"
+ "updated": "2026-12-29T07:11:49Z"
 }
