@@ -99,6 +99,38 @@
  },
  "articles": [
   {
+   "slug": "steamboat-springs-hoa-assessment-judgment-25700",
+   "category": "community",
+   "counties": [
+    "Routt County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Steamboat Springs condo owner wins a $25,698 judgment after fighting her HOA without a lawyer",
+   "dek": "A Routt County judge ruled the $600,000 special assessment and lien against PJ Magin's condo were unlawful, and she is now pushing for stronger state oversight of HOAs.",
+   "writer": "Owen Brooks",
+   "date": "2026-12-29",
+   "read": 4,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "Routt County",
+    "Steamboat Springs",
+    "HOA",
+    "courts",
+    "homeowners",
+    "consumer"
+   ],
+   "body": [
+    "A Steamboat Springs condo owner won a five-figure judgment against her homeowners association after representing herself in court, and she is now asking state lawmakers to give homeowners a cheaper way to challenge their HOAs. PJ Magin, a real estate agent, took the HOA at the Residences of Old Town to Routt County court over a $600,000 special assessment to replace plumbing in the 24-unit complex, billed to owners in February 2025.",
+    "The association told homeowners its reserves could not cover the work and expected them to pay within three weeks. Magin's share was $19,700. When she declined to pay, the HOA placed a lien on her condo and sent notices threatening foreclosure, even after the lien came off. She offered to mediate, but the HOA's attorney declined, she told 9 News, leaving a lawsuit as her only option.",
+    "She prepared her own case: a timeline, exhibits and questions for every witness. On October 30, a Routt County judge ruled the assessment and lien were unlawful and ordered the HOA to pay Magin $25,698.21, covering the assessment, fees she paid while selling her condo, legal expenses and court costs.",
+    "The win highlights a gap in Colorado's oversight: the state's HOA Information and Resource Center accepts complaints but has no authority to investigate them or enforce state law, according to 9 News. Colorado required HOAs to be licensed until 2019, when the program was discontinued, and a 2024 bill to license management companies died in the House Appropriations Committee. No lawmakers have announced plans to bring it back.",
+    "Magin says her case shows why that matters. 'Not everybody has that kind of money,' she said of the original assessment, and she argues the state should protect homeowners from fraudulent or excessive HOA charges. Her advice for homeowners in a similar fight: document everything early, because a well-built timeline and exhibits were what carried her case."
+   ]
+  },
+  {
    "slug": "cs-candidate-training-session-april-municipal-election",
    "category": "community",
    "counties": [
@@ -16854,5 +16886,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T12:10:57Z"
+ "updated": "2026-12-29T12:26:41Z"
 }
