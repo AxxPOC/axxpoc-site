@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "denver-40th-pena-crash-serious-injuries-closed",
+   "category": "traffic",
+   "counties": [
+    "Denver"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Serious-injury crash at 40th and Peña closes westbound 40th in northeast Denver",
+   "dek": "Two vehicles were involved. Aurora police say the crash is now suspected to be deadly.",
+   "writer": "Sarah Jenkins",
+   "date": "2026-12-29",
+   "read": 3,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "Denver",
+    "crash",
+    "40th Avenue",
+    "Peña Boulevard",
+    "road closure",
+    "Aurora Police Department"
+   ],
+   "body": [
+    "Denver police are on the scene of a serious-injury crash in northeast Denver Tuesday afternoon, according to a social media post from the Denver Police Department. The crash occurred at 40th Avenue and Peña Boulevard, and police said two vehicles were involved.",
+    "In an update, the Aurora Police Department said its officers were responding to the crash, which was now suspected to be deadly. No deaths have been confirmed and no identities have been released.",
+    "Westbound 40th Avenue is closed at Peña Boulevard while crews work the scene, and Denver police warned drivers to expect delays in the area.",
+    "No further details about the vehicles, the people involved or what led to the crash have been released. This report is based on posts from the Denver and Aurora police departments as reported by FOX31, which first reported the crash at 12:34 p.m. and updated the story at 2:14 p.m. Tuesday."
+   ],
+   "pub": "2026-12-29T23:32:50Z",
+   "upd": "2026-12-29T23:32:50Z"
+  },
+  {
    "slug": "colorado-springs-teen-cameron-bowman-heart-transplant",
    "category": "community",
    "counties": [
@@ -17270,5 +17303,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T22:47:27Z"
+ "updated": "2026-12-29T23:32:50Z"
 }
