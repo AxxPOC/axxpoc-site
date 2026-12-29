@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "clifton-peach-tree-plaza-police-shooting",
+   "category": "crime",
+   "counties": [
+    "Mesa"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Police shooting under investigation at Peach Tree Plaza in Clifton",
+   "dek": "Multiple law enforcement agencies are investigating a police shooting at Peach Tree Plaza in Clifton, with the suspect taken to a hospital, no officers or bystanders hurt and the Critical Incident Response Team activated.",
+   "writer": "Sarah Jenkins",
+   "date": "December 28, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "police shooting",
+    "Clifton",
+    "Mesa County",
+    "Peach Tree Plaza",
+    "Critical Incident Response Team",
+    "I-70 Business Loop"
+   ],
+   "pub": "2026-12-29T05:36:30Z",
+   "upd": "2026-12-29T05:36:30Z",
+   "body": [
+    "Multiple law enforcement agencies are investigating a police shooting at Peach Tree Plaza in Clifton, according to KKCO 11 News. The shooting occurred at 3225 I-70 Business Loop.",
+    "A suspect was taken to a local hospital, and the extent of the suspect's injuries is unknown, according to authorities.",
+    "No officers or bystanders were injured, and officials said there are no outstanding suspects and no ongoing threat to the community.",
+    "The Critical Incident Response Team has been activated to investigate the shooting. Law enforcement officers are expected to remain in the area for several hours as the investigation continues, and authorities said additional information will be released when appropriate."
+   ]
+  },
+  {
    "slug": "pueblo-coroner-davis-mortuary-unclaimed-remains-ceremony",
    "category": "community",
    "counties": [
@@ -16396,5 +16429,5 @@
    "upd": "2026-12-29T05:11:20Z"
   }
  ],
- "updated": "2026-12-29T05:25:17Z"
+ "updated": "2026-12-29T05:36:30Z"
 }
