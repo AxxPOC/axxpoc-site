@@ -99,6 +99,38 @@
  },
  "articles": [
   {
+   "slug": "adams-county-matthew-shannon-murder-charge-dec-10-crash",
+   "category": "crime",
+   "counties": [
+    "Adams"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Man charged with second-degree murder in fatal Adams County crash",
+   "dek": "The 17th Judicial District Attorney's Office filed a second-degree murder charge against Matthew Shannon, 32, in the death of a male victim struck near 88th Avenue and Circle Drive in unincorporated Adams County on Dec. 10. His next court date is Jan. 19.",
+   "writer": "Owen Brooks",
+   "date": "December 28, 2026",
+   "read": "2 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "second-degree murder",
+    "Matthew Shannon",
+    "Adams County",
+    "17th Judicial District",
+    "fatal crash"
+   ],
+   "pub": "2026-12-29T07:52:31Z",
+   "upd": "2026-12-29T07:52:31Z",
+   "body": [
+    "BRIGHTON, Colo. — The 17th Judicial District Attorney's Office announced Monday that it has filed a second-degree murder charge against Matthew Shannon, 32, in connection with the death of a male victim near 88th Avenue and Circle Drive in unincorporated Adams County on Dec. 10, 2026.",
+    "The charge, a class 2 felony, was filed as case number 2026CR003396 in Adams County District Court, the District Attorney's Office said. Shannon's next court appearance is set for Jan. 19, 2027, at 8:30 a.m. in Division E.",
+    "CBS Colorado reported that Shannon is accused of hitting and killing another man in the Dec. 10 crash. The Adams County Sheriff's Office has not released the victim's name in the days since the incident, and the District Attorney's announcement did not include additional details about how the crash occurred.",
+    "The District Attorney's Office noted in its announcement that the filing of a criminal charge is a formal accusation, and that a defendant is presumed innocent unless and until proven guilty. This article will be updated as the case moves through Adams County District Court."
+   ]
+  },
+  {
    "slug": "boulder-foothills-parkway-truck-motorcycle-crash",
    "category": "traffic",
    "counties": [
@@ -16574,38 +16606,6 @@
    ],
    "pub": "2026-12-29T05:10:59Z",
    "upd": "2026-12-29T05:11:20Z"
-  },
-  {
-   "slug": "adams-county-matthew-shannon-murder-charge-dec-10-crash",
-   "category": "crime",
-   "counties": [
-    "Adams"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "Man charged with second-degree murder in fatal Adams County crash",
-   "dek": "The 17th Judicial District Attorney's Office filed a second-degree murder charge against Matthew Shannon, 32, in the death of a male victim struck near 88th Avenue and Circle Drive in unincorporated Adams County on Dec. 10. His next court date is Jan. 19.",
-   "writer": "Owen Brooks",
-   "date": "December 28, 2026",
-   "read": "2 min",
-   "image": "/assets/news/news-police.jpg",
-   "tags": [
-    "second-degree murder",
-    "Matthew Shannon",
-    "Adams County",
-    "17th Judicial District",
-    "fatal crash"
-   ],
-   "pub": "2026-12-29T07:52:31Z",
-   "upd": "2026-12-29T07:52:31Z",
-   "body": [
-    "BRIGHTON, Colo. — The 17th Judicial District Attorney's Office announced Monday that it has filed a second-degree murder charge against Matthew Shannon, 32, in connection with the death of a male victim near 88th Avenue and Circle Drive in unincorporated Adams County on Dec. 10, 2026.",
-    "The charge, a class 2 felony, was filed as case number 2026CR003396 in Adams County District Court, the District Attorney's Office said. Shannon's next court appearance is set for Jan. 19, 2027, at 8:30 a.m. in Division E.",
-    "CBS Colorado reported that Shannon is accused of hitting and killing another man in the Dec. 10 crash. The Adams County Sheriff's Office has not released the victim's name in the days since the incident, and the District Attorney's announcement did not include additional details about how the crash occurred.",
-    "The District Attorney's Office noted in its announcement that the filing of a criminal charge is a formal accusation, and that a defendant is presumed innocent unless and until proven guilty. This article will be updated as the case moves through Adams County District Court."
-   ]
   }
  ],
  "updated": "2026-12-29T07:52:31Z"
