@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "highlands-ranch-wrong-way-driver-dui-arrest-camera",
+   "category": "crime",
+   "counties": [
+    "Douglas"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Highlands Ranch driver caught on camera crossing into wrong-way lanes, arrested on suspicion of DUI",
+   "dek": "Traffic-camera video shows a car crossing the median on East Highlands Ranch Parkway, missing a traffic light and oncoming traffic before stopping on the correct side of the road.",
+   "writer": "Sarah Jenkins",
+   "date": "December 28, 2026",
+   "read": "3 min read",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "Douglas County",
+    "Highlands Ranch",
+    "DUI",
+    "wrong-way driving",
+    "New Year's Eve"
+   ],
+   "body": [
+    "Douglas County deputies arrested a driver on suspicion of driving under the influence after traffic-camera footage showed a car swerve across the median into oncoming turn lanes on East Highlands Ranch Parkway earlier this month, according to the Douglas County Sheriff's Office. No cars were hit in the video.",
+    "The sheriff's office said it received a call Dec. 6 about a driver who was 'all over the road' near the intersection of East Highlands Ranch Parkway and South Broadway, according to KDVR, which obtained the traffic-camera video. The video shows a white car turning onto the parkway from South Broadway before taking the turn too wide.",
+    "In the footage, the car drives over the median and into the opposite-side turn lanes, briefly putting it in the path of oncoming traffic. The driver then narrowly avoids hitting a traffic light before the car comes to a stop in the far-right lane on the correct side of the road, per the station's report. The sheriff's office said deputies ultimately arrested the driver on suspicion of DUI.",
+    "With the New Year's holiday approaching, the sheriff's office urged people to make a sober ride part of their New Year's plans. The agency also said the Highlands Ranch incident is not the only wrong-way scare reported in Douglas County this year: in a separate case out of Castle Rock, deputies stopped a car reported traveling north in the southbound lanes of Interstate 25 around 4:45 a.m.",
+    "The broader numbers behind the warning are heavy. Preliminary Colorado Department of Transportation data cited in the report shows 234 people died in crashes involving an impaired driver in Colorado last year, and impaired-driving fatalities have fallen 18% since 2022. CDOT says 34% of the state's traffic deaths last year involved an impaired driver, higher than the 30% national average, and it plans to support the Colorado State Patrol and 59 local law enforcement agencies during The Heat Is On Winter Blitz enforcement period, which runs Jan. 14-25, 2027. Charges are allegations; the driver is presumed innocent unless proven guilty."
+   ],
+   "pub": "2026-12-29T09:19:53Z",
+   "upd": "2026-12-29T09:19:53Z"
+  },
+  {
    "slug": "adams-county-matthew-shannon-murder-charge-dec-10-crash",
    "category": "crime",
    "counties": [
@@ -16614,5 +16647,5 @@
    "upd": "2026-12-29T05:11:20Z"
   }
  ],
- "updated": "2026-12-29T07:52:31Z"
+ "updated": "2026-12-29T09:19:53Z"
 }
