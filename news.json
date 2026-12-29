@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "pueblo-coroner-davis-mortuary-unclaimed-remains-ceremony",
+   "category": "community",
+   "counties": [
+    "Pueblo County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Pueblo coroner to lay unclaimed Davis Mortuary remains to rest Tuesday",
+   "dek": "About 180 sets of cremated remains from the now-defunct Davis Mortuary will be inurned at Mountain View Cemetery after nine months of work to reunite them with families.",
+   "writer": "Owen Brooks",
+   "date": "December 28, 2026",
+   "read": 3,
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "Pueblo County",
+    "Pueblo",
+    "Davis Mortuary",
+    "coroner",
+    "community"
+   ],
+   "body": [
+    "PUEBLO, Colo. — Pueblo County Coroner Gregory Grahek is hosting a special ceremony Tuesday morning to honor individuals whose cremated remains have gone unclaimed for years, in some cases dating back nearly a century. The ceremony is set for 10 a.m. at Mountain View Cemetery and follows nine months of work by the coroner's office to identify the remains and reunite them with surviving family members.",
+    "The office received approximately 180 sets of cremated remains associated with Davis Mortuary, the now-defunct private funeral home co-owned by former Pueblo County coroner Brian Cotter. Grahek emphasized that the unclaimed remains are not connected to the criminal investigation involving the mortuary's owners.",
+    "Through efforts to locate relatives and next of kin, approximately 30 families have already been reunited with their loved ones' remains. Many other families could not be located or chose not to claim the remains. The oldest sets of cremated remains date back to the 1930s, and Grahek said funeral homes typically keep unclaimed cremains for up to one year before inurning or spreading them.",
+    "The backdrop is a grim one: Davis Mortuary owners Brian and Chris Cotter were arrested in June 2025, more than 10 months after 24 bodies in various stages of decomposition were found improperly stored inside a concealed room at the funeral home. The mortuary relinquished its license to operate in perpetuity on Oct. 25, 2025, and in June the brothers were charged with more than 150 felonies, including 125 counts of abuse of a corpse, nine counts of felony forgery and 18 felony counts of theft, according to the 10th Judicial District Attorney's Office.",
+    "Grahek said the coroner's office took possession of the remains after the Colorado Bureau of Investigation determined they were not part of the criminal investigation. Montgomery & Steward Funeral Home donated a mausoleum spot for the inurnment, and if family members do come forward, they can still be reunited with their loved one's remains. Families who believe their loved one's remains may be among those recovered from Davis Mortuary can find additional information through a QR code posted on the Pueblo County Coroner's Office Facebook page."
+   ],
+   "pub": "2026-12-29T04:48:05Z",
+   "upd": "2026-12-29T04:48:05Z"
+  },
+  {
    "slug": "pueblo-county-rye-unidentified-woman-facial-reconstruction",
    "category": "public-safety",
    "counties": [
@@ -16294,5 +16327,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T04:32:52Z"
+ "updated": "2026-12-29T04:48:05Z"
 }
