@@ -99,6 +99,40 @@
  },
  "articles": [
   {
+   "slug": "fort-collins-house-party-stabbing-two-arrested",
+   "category": "crime",
+   "counties": [
+    "Larimer County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Two arrested after knife-and-gun attack at south Fort Collins house party",
+   "dek": "Gabriel Mercado, 19, is charged with attempted second-degree murder and first-degree assault; Brycen Ortiz, 18, faces felony menacing after a man was stabbed in the face late Dec. 26, police said.",
+   "writer": "Naomi Kim",
+   "date": "December 29, 2026",
+   "read": "4 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "Fort Collins",
+    "Larimer County",
+    "stabbing",
+    "arrest",
+    "Fort Collins Police Services"
+   ],
+   "body": [
+    "Two Fort Collins men were arrested in the early-morning hours of Dec. 27 after a house-party stabbing in south Fort Collins that also involved a gun, according to Fort Collins police and reporting by the Fort Collins Coloradoan. Police responded to a 911 call at approximately 11:18 p.m. on Dec. 26 reporting that a male had been stabbed and that a suspect had fled the scene. The victim was taken to a local hospital with non-life-threatening injuries.",
+    "Booking reports at the Larimer County Jail list the arrests of Gabriel Mercado, 19, and Brycen Ortiz, 18, both of Fort Collins. Both were arrested at a home on Fairborne Way in south Fort Collins, at 3:45 a.m. and 3:55 a.m. on Dec. 27, respectively.",
+    "Fort Collins police clarified in a Dec. 28 email to the Coloradoan that Mercado is charged with attempted second-degree murder and first-degree assault, both felonies. He had initially been listed on a second-degree murder charge in Larimer County Sheriff's Office booking reports and jail records. Ortiz was arrested on a felony charge of menacing for using a gun to intimidate.",
+    "According to arrest affidavits obtained Dec. 28 by the Coloradoan, the victim was stabbed in the face with a knife at what police described as a house party. A short video of part of the incident shows Mercado holding a knife while Ortiz pulls out a gun and points it at the back of the victim's head, per the affidavit. Mercado and Ortiz had fled by the time officers arrived but were stopped by Loveland police as their vehicle entered that city, based on a vehicle description provided by Fort Collins police. All three people in the vehicle were identified as individuals leaving the residence where the stabbing occurred.",
+    "Bond was set for both men the afternoon of Dec. 28 by 8th Judicial District Court Magistrate Chelsea Ryan, who presided remotely as the defendants appeared by video from the jail. Mercado's bond was set at $150,000 cash or surety, based on the severity of the charges and previous juvenile offenses for which he was on probation; he remained in the Larimer County Jail as of 4 p.m. Monday. Ortiz received a $10,000 personal recognizance bond and was no longer listed as an inmate as of 4 p.m. Both are due back in court at 8:30 a.m. Jan. 5 for first appearances before 8th Judicial District Judge Michelle Brinegar.",
+    "All suspects are presumed innocent until proven guilty in court, and arrests and charges are accusations until a conviction. Fort Collins police had not released additional details as of Monday afternoon, and the Larimer County Coroner's Office said it is not involved in any active homicide investigations, indicating no one died in the incident."
+   ],
+   "pub": "2026-12-29T10:14:06Z",
+   "upd": "2026-12-29T10:14:06Z"
+  },
+  {
    "slug": "highlands-ranch-wrong-way-driver-dui-arrest-camera",
    "category": "crime",
    "counties": [
@@ -16655,5 +16689,5 @@
    "upd": "2026-12-29T05:11:20Z"
   }
  ],
- "updated": "2026-12-29T09:57:39Z"
+ "updated": "2026-12-29T10:14:06Z"
 }
