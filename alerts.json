@@ -1,4 +1,15 @@
 {
-  "updated": "2026-12-30T19:44:00Z",
-  "alerts": []
+  "updated": "2026-12-30T22:21:00Z",
+  "alerts": [
+    {
+      "title": "US 24 westbound right-lane closure for rockfall mitigation above Manitou Springs",
+      "time": "Started Mon, Dec 28",
+      "area": "US 24 westbound between the Manitou Ave interchange and the Manitou Cliff Dwellings, Manitou Springs",
+      "detail": "CDOT has the right lane of westbound US 24 closed between the Manitou Avenue interchange and the Manitou Cliff Dwellings for rockfall mitigation by a specialized geologic crew. Work began Monday, Dec 28 and is scheduled to end by noon Thursday, Dec 31. Work stops at 3 p.m. each day and the affected right lane reopens then; a local CDOT crew provides traffic control. Expect backups, reported up to about 30 minutes.",
+      "priority": "Elevated",
+      "source_name": "KRDO 13 citing CDOT",
+      "source_url": "https://krdo.com/news/top-stories/2026/12/30/driver-alert-rockfall-mitigation-happening-this-week-on-us-24-above-manitou-springs/",
+      "ends": "2026-12-31T12:00:00-07:00"
+    }
+  ]
 }
