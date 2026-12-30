@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "cdot-2027-young-driver-permit-rules-jan-1",
+   "category": "safety",
+   "counties": [
+    "Statewide"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "CDOT: new Colorado young-driver permit rules take effect Jan. 1",
+   "dek": "Teens 15 to 17 will need a 30-hour driver education course and 50 hours of supervised driving under rules that start Jan. 1, 2027.",
+   "writer": "Owen Brooks",
+   "date": "2026-12-29",
+   "read": 3,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "CDOT",
+    "learner's permit",
+    "teen drivers",
+    "driver education",
+    "statewide",
+    "2027"
+   ],
+   "body": [
+    "The Colorado Department of Transportation is alerting drivers to new state requirements for obtaining a learner's permit that take effect Jan. 1, 2027. CDOT says the changes shift driver education to a more comprehensive approach and add stricter safety protocols for driving schools.",
+    "Minors ages 15 to 17 will have to complete a 30-hour driver education course, which may include an online course, according to CDOT. They will also have to log 50 hours of supervised driving time.",
+    "Anyone under 16 years and six months old will still have to complete six hours of behind-the-wheel training, the department said.",
+    "For drivers ages 18 to 20, the new regulations include either a 30-hour course or a four-hour prequalification driver awareness program. CDOT says the six hours of behind-the-wheel training is optional for that age range.",
+    "Drivers under 21 will have to complete a motorcycle safety training program approved by the Colorado State Patrol before being issued a motorcycle instruction permit, according to officials.",
+    "More information on the new regulations is available on CDOT's website. This report is based on CDOT information as reported by KRDO, which published the alert Dec. 28."
+   ],
+   "pub": "2026-12-30T01:57:41Z",
+   "upd": "2026-12-30T01:57:41Z"
+  },
+  {
    "slug": "pueblo-west-fatal-pickup-building-crash-joseph-perry",
    "category": "traffic",
    "counties": [
@@ -17504,5 +17539,5 @@
    "upd": "2026-12-30T01:35:01Z"
   }
  ],
- "updated": "2026-12-30T01:35:01Z"
+ "updated": "2026-12-30T01:57:41Z"
 }
