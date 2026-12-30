@@ -99,6 +99,39 @@
  },
  "articles": [
   {
+   "slug": "pueblo-west-fatal-pickup-building-crash-joseph-perry",
+   "category": "traffic",
+   "counties": [
+    "Pueblo"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Pueblo West man, 63, dies after pickup crashes into building on Purcell Boulevard",
+   "dek": "Joseph Frank Perry was pronounced dead at the scene after his Ram 1500 left an alleyway and struck a building and a mailbox early Monday, according to Colorado State Patrol and the Pueblo County coroner.",
+   "writer": "Owen Brooks",
+   "date": "December 29, 2026",
+   "read": "3 min",
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "Pueblo West",
+    "fatal crash",
+    "Joseph Frank Perry",
+    "Colorado State Patrol",
+    "Pueblo County Coroner",
+    "Purcell Boulevard"
+   ],
+   "pub": "2026-12-30T01:12:23Z",
+   "upd": "2026-12-30T01:12:23Z",
+   "body": [
+    "A 63-year-old Pueblo West man died early Monday after his pickup truck crashed into a building, according to the Colorado State Patrol. Troopers were called to the scene around 3:33 a.m. Monday at 198 S. Purcell Blvd., on Pueblo West's east side south of Highway 50.",
+    "The Pueblo County Coroner's Office identified the driver as Joseph Frank Perry, 63. Perry was pronounced dead at the scene, and the coroner's office said his next of kin has been notified.",
+    "Only one vehicle was involved: a red Ram 1500 that investigators believe was traveling southbound in an alleyway when it left the road and struck the rear of a building and a mailbox, according to the coroner's office.",
+    "Colorado State Patrol is leading the investigation into the crash. The agency told KOAA News 5 that alcohol is not believed to have been a contributing factor, and no cause for the crash had been determined as of Monday evening."
+   ]
+  },
+  {
    "slug": "denver-40th-pena-crash-serious-injuries-closed",
    "category": "traffic",
    "counties": [
@@ -821,11 +854,11 @@
     "vanguard",
     "frontier"
    ],
-   "title": "Police shooting under investigation at Peach Tree Plaza in Clifton",
-   "dek": "Multiple law enforcement agencies are investigating a police shooting at Peach Tree Plaza in Clifton, with the suspect taken to a hospital, no officers or bystanders hurt and the Critical Incident Response Team activated.",
+   "title": "Suspect dies after police shooting at Peach Tree Plaza in Clifton",
+   "dek": "The suspect shot by officers from a multi-agency fugitive team at Peach Tree Plaza in Clifton died the same day, the 21st Judicial District Critical Incident Response Team says.",
    "writer": "Sarah Jenkins",
    "date": "December 28, 2026",
-   "read": "2 min",
+   "read": "3 min",
    "image": "/assets/news/news-police.jpg",
    "tags": [
     "police shooting",
@@ -836,12 +869,13 @@
     "I-70 Business Loop"
    ],
    "pub": "2026-12-29T05:36:30Z",
-   "upd": "2026-12-29T05:36:30Z",
+   "upd": "2026-12-30T01:12:23Z",
    "body": [
-    "Multiple law enforcement agencies are investigating a police shooting at Peach Tree Plaza in Clifton, according to KKCO 11 News. The shooting occurred at 3225 I-70 Business Loop.",
-    "A suspect was taken to a local hospital, and the extent of the suspect's injuries is unknown, according to authorities.",
-    "No officers or bystanders were injured, and officials said there are no outstanding suspects and no ongoing threat to the community.",
-    "The Critical Incident Response Team has been activated to investigate the shooting. Law enforcement officers are expected to remain in the area for several hours as the investigation continues, and authorities said additional information will be released when appropriate."
+    "The suspect who was shot by law enforcement officers during an attempted arrest at Peach Tree Plaza in Clifton died the same day, according to the 21st Judicial District Critical Incident Response Team. The shooting happened around 1:40 p.m. Dec. 28 at the shopping plaza at 3225 I-70 Business Loop.",
+    "According to investigators, a multi-agency fugitive apprehension team located an adult male wanted on at least one felony warrant issued by a neighboring county. The suspect displayed a handgun as officers with the Mesa County Sheriff's Office, Grand Junction Police Department and Colorado Bureau of Investigation attempted to take him into custody, and officers fired.",
+    "The officers who used deadly force have been placed on administrative leave in accordance with their agencies' policies, and the Critical Incident Response Team said their names will be released later. The 21st Judicial District Critical Incident Response Team is investigating, with the Fruita Police Department providing media releases.",
+    "The Mesa County coroner will investigate the suspect's cause of death and release his identity, according to the Fruita Police Department.",
+    "Colorado State Patrol troopers arrested 48-year-old William Walker for possession of suspected methamphetamine in connection with the incident, authorities said. Officials did not provide additional details about Walker's alleged involvement."
    ]
   },
   {
@@ -17403,5 +17437,5 @@
    "upd": "2026-12-30T00:22:00Z"
   }
  ],
- "updated": "2026-12-30T00:22:00Z"
+ "updated": "2026-12-30T01:12:23Z"
 }
