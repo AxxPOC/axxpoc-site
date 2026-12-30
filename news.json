@@ -99,6 +99,46 @@
   },
   "articles": [
     {
+      "slug": "mcdivitt-safe-ride-home-free-nye-cabs-springs-pueblo",
+      "category": "safety",
+      "counties": [
+        "El Paso",
+        "Pueblo"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "McDivitt's Safe Ride Home is back for its 20th New Year's Eve: free cab rides in the Springs and Pueblo",
+      "dek": "Call zTrip in Colorado Springs or City Cab in Pueblo and tell the dispatcher your ride home is on McDivitt, as CSP tallies 57 DUI arrests and 31 impaired-driver crashes from last year's holidays.",
+      "writer": "Dana Booker",
+      "date": "2026-12-29",
+      "read": "3 min",
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "new year's eve",
+        "dui",
+        "safe ride home",
+        "mcdivitt law firm",
+        "ztrip",
+        "city cab",
+        "colorado springs",
+        "pueblo"
+      ],
+      "body": [
+        "SOUTHERN COLO. - The Colorado State Patrol is reminding drivers to plan a sober ride on New Year's Eve and avoid starting 2027 with a costly DUI, and a decades-old free-ride program is back to make that easier: McDivitt Law Firm's Safe Ride Home returns Thursday, Dec. 31, for its 20th year of free cab rides home.",
+        "According to CSP, last Christmas and New Year's Eve, Colorado State Troopers arrested 57 drivers for DUI, in addition to investigating 31 crashes caused by an impaired driver. CSP reminds drivers that many professions have strict policies regarding licensing, conduct and criminal history when a DUI is involved.",
+        "\"A DUI, whether misdemeanor or felony, is a criminal charge that never goes away,\" said Col. Matthew C. Packard, chief of the Colorado State Patrol. \"Consequences will vary based on employer and can harm your professional opportunities, reputation and relationships.\"",
+        "Other immediate impacts, according to CSP: time away from work, since DUIs require extensive time in court, treatment and screenings that mostly operate during business hours; disciplinary action or professional licensing issues, where company rules can lead to duty modification, loss of employment, loss of license or demotion; difficulty commuting, because a suspended driver's license can make getting to work nearly impossible, particularly in areas with limited public transportation; career-path limitations, since industries like law enforcement, finance and healthcare often have strict policies against hiring people with criminal records; and a barrier to new employment, because DUIs are visible on background checks.",
+        "If you need a sober ride Thursday night, McDivitt Law Firm is marking its 20th year offering free cab rides home. The Safe Ride Home program has funded more than 20,000 rides since 2007.",
+        "\"New Year's Eve should be about celebrating with the people you care about, not dealing with the aftermath of impaired driving,\" said David McDivitt, CEO at McDivitt Law Firm. \"If we can take the decision off the table, everyone is safer for it.\"",
+        "Adults who have been drinking, or who lack another safe way home, can call a participating cab company on Thursday, Dec. 31 and tell the dispatcher their ride home is on McDivitt Law Firm. Colorado Springs: call zTrip of Colorado Springs at (719) 766-4567. Pueblo and Pueblo West: call City Cab of Pueblo at (719) 543-2525.",
+        "Rides are strictly for adults and are intended to get a person home only, never to other bars, parties or drinking establishments. Because of high New Year's Eve demand, rides are subject to dispatcher availability, drivers keep discretion over which fares they accept, and patrons are reminded to tip their drivers accordingly."
+      ],
+      "pub": "2026-12-30T05:27:26Z",
+      "upd": "2026-12-30T05:27:26Z"
+    },
+    {
       "slug": "cdot-i25-north-traffic-shift-co119-co66-jan-8",
       "category": "traffic",
       "counties": [
@@ -17845,5 +17885,5 @@
       "upd": "2026-12-30T04:52:22Z"
     }
   ],
-  "updated": "2026-12-30T04:52:22Z"
+  "updated": "2026-12-30T05:27:26Z"
 }
