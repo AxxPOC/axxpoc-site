@@ -17435,7 +17435,74 @@
    ],
    "pub": "2026-12-30T00:22:00Z",
    "upd": "2026-12-30T00:22:00Z"
+  },
+  {
+   "slug": "redlands-monument-road-heavy-equipment-crash-lane-closed",
+   "category": "traffic",
+   "counties": [
+    "Mesa County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Heavy-equipment crash closes stretch of Monument Road in Redlands",
+   "dek": "Grand Junction police closed Monument Road between Glade Park Road and the Tabeguache Trailhead for roughly four hours after a single-vehicle crash Tuesday afternoon.",
+   "writer": "Owen Brooks",
+   "date": "2026-12-29",
+   "read": 4,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "Redlands",
+    "Mesa County",
+    "Grand Junction",
+    "Monument Road",
+    "road closure"
+   ],
+   "body": [
+    "Grand Junction police and fire crews responded about 3 p.m. Tuesday, Dec. 29, to Monument Road and Mariposa Drive in the Redlands area for a single-vehicle crash involving a heavy vehicle that had gone off the roadway, the Grand Junction Police Department said.",
+    "Monument Road between Glade Park Road and Tabeguache Trailhead will be closed for an estimated four hours to allow first responders and crews to safely work in the area, according to the Grand Junction Police Department.",
+    "Police are urging drivers to avoid the area, use alternate routes and anticipate delays while crews work, KKTV reported.",
+    "No additional information about the crash, including any injuries, was available at the time of this report."
+   ],
+   "pub": "2026-12-30T01:35:01Z",
+   "upd": "2026-12-30T01:35:01Z"
+  },
+  {
+   "slug": "i25-north-co-66-offramp-closure-jan-8-traffic-shift",
+   "category": "traffic",
+   "counties": [
+    "Weld County",
+    "Larimer County"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Northbound I-25 off-ramp to CO 66 closes overnight Jan. 8 as traffic shifts",
+   "dek": "CDOT will shift northbound I-25 traffic back to the east between CO 119 and CO 66 on the night of Friday, Jan. 8, closing the off-ramp to CO 66 until 6 a.m.",
+   "writer": "Sarah Jenkins",
+   "date": "2026-12-29",
+   "read": 4,
+   "image": "/assets/news/news-commute.jpg",
+   "tags": [
+    "CDOT",
+    "I-25",
+    "Mead",
+    "Berthoud",
+    "Larimer County",
+    "Weld County"
+   ],
+   "body": [
+    "The Colorado Department of Transportation plans to shift northbound I-25 traffic back to the east between CO 119 and CO 66 on the night of Friday, Jan. 8, closing the northbound off-ramp to CO 66 overnight, the agency said.",
+    "From 8 p.m. Friday, Jan. 8, to 6 a.m., the northbound I-25 off-ramp to CO 66 will be closed. Drivers will be detoured north to Weld County Road 34, at Mile Point 245, to turn around and travel south to CO 66. The northbound right lane between CO 119 and CO 66 will also close during those same overnight hours.",
+    "The traffic shift itself is listed for 9 p.m. Friday, Jan. 8, to 6 a.m., an hour after the ramp and lane closures begin, though weather and progress may affect the schedule. After the shift, northbound I-25 traffic will enter reconstructed roadway with improved interchanges, newly constructed bridges and wider shoulders, and crews will continue construction in the median, including paving, installing guardrails and placing erosion control material. Motorists are asked to pay extra attention and follow posted speed limits through the work zone because the roadway may look different from their last trip through the corridor.",
+    "The roughly 6-mile project will expand and enhance I-25 from CO 66 in Mead to the newly built portion just south of CO 56 in Berthoud. When it is complete in 2028, it will fill a major missing piece on I-25 and mark the first time the highway has more than two lanes in both directions from Denver to Fort Collins, CDOT said. The Mead-to-Berthoud section continues about 20 miles of I-25 improvements completed between Berthoud and Fort Collins over the past six years.",
+    "Current travel updates are posted at the project website, codot.gov/projects/north-i-25. The project team can be reached at (720) 593-1996, and weekly project updates are available through a sign-up form on the project page."
+   ],
+   "pub": "2026-12-30T01:35:01Z",
+   "upd": "2026-12-30T01:35:01Z"
   }
  ],
- "updated": "2026-12-30T01:12:23Z"
+ "updated": "2026-12-30T01:35:01Z"
 }
