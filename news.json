@@ -99,6 +99,36 @@
   },
   "articles": [
     {
+      "slug": "keep-colorado-fed-food-pantry-peyton-24-7",
+      "category": "community",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Keep Colorado Fed: a 24/7 food pantry near Peyton that asks no questions",
+      "dek": "The pantry on Judge Orr Road south of Peyton is open around the clock on an honor system: no forms, no ID, no questions, take what your household needs.",
+      "writer": "Sarah Jenkins",
+      "date": "2026-12-30",
+      "read": "3 min",
+      "image": "/assets/news/news-holiday.jpg",
+      "tags": [
+        "keep colorado fed",
+        "food pantry",
+        "peyton",
+        "el paso county",
+        "self-help"
+      ],
+      "body": [
+        "If the fridge is running low and you live near Peyton, Calhan or the eastern plains of El Paso County, the Keep Colorado Fed pantry is open 24 hours a day, every day, and it asks for nothing. The pantry sits in a walk-in shed on Judge Orr Road south of Peyton, and anyone can come and take what their household needs: no form, no ID, no proof of income, no questions.",
+        "It runs on an honor system. The pantry asks that you be considerate of others in need and take only what you need and within reason, so there is enough left for the next family. Shelves are restocked regularly by donations, and between 20 and 40 cars stop by on a typical day. The pantry is outdoors, so dress for the weather and bring a bag or box to carry what you take.",
+        "Keep Colorado Fed grew out of Baked By Love, a Peyton microbakery whose founder posts pantry updates on the organization's Facebook page. The address is 20867 Judge Orr Rd, Peyton, CO 80831.",
+        "Contact details on our self-help page were verified December 2026. In a life-threatening emergency, always dial 911."
+      ]
+    },
+    {
       "slug": "mcdivitt-safe-ride-home-free-nye-cabs-springs-pueblo",
       "category": "safety",
       "counties": [
