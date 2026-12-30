@@ -1,23 +1,4 @@
 {
- "updated": "2026-12-28T20:22:09Z",
- "alerts": [
-  {
-   "title": "CSFD: dust from Old Stage Road mitigation work may look like smoke; no active fires",
-   "time": "Monday, Dec 28 · posted about 11:35 AM MST",
-   "area": "Old Stage Road area; dust visible from several areas across Colorado Springs",
-   "detail": "CSFD says crews are conducting wildfire mitigation work in the Old Stage Road area, generating dust that can be visible from several areas across the city and may be mistaken for smoke. CSFD has received several calls about it; at this time there are no active fires in Colorado Springs.",
-   "priority": "Elevated",
-   "source_name": "Colorado Springs Fire Department",
-   "source_url": "https://www.facebook.com/csfdpio"
-  },
-  {
-   "title": "Crash blocks eastbound Garden of the Gods Road from I-25; backup onto northbound I-25",
-   "time": "Monday, Dec 28 · posted about 1:20 PM MST",
-   "area": "Garden of the Gods Road at I-25, west Colorado Springs",
-   "detail": "Colorado Springs police say a crash has eastbound Garden of the Gods Road blocked from Interstate 25 and it may be causing a backup onto northbound I-25. Drivers are asked to use alternate routes while crews work the scene. Injuries and when the road reopens are not yet known (developing).",
-   "priority": "High",
-   "source_name": "Colorado Springs Police Department (via KRDO)",
-   "source_url": "https://krdo.com/news/2026/12/28/eastbound-garden-of-the-gods-blocked-from-i-25-after-crash/"
-  }
- ]
+  "updated": "2026-12-30T19:44:00Z",
+  "alerts": []
 }
