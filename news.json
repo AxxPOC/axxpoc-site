@@ -99,6 +99,42 @@
  },
  "articles": [
   {
+   "slug": "i25-elk-crash-family-survives",
+   "category": "traffic",
+   "counties": [
+    "Statewide"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "Family survives elk crash on I-25 as wildlife collisions keep climbing statewide",
+   "dek": "9NEWS's Tuesday evening headlines carried the family's survival; Colorado State Patrol counted 3,904 wildlife crashes in 2025.",
+   "writer": "Sarah Jenkins",
+   "date": "2026-12-29",
+   "read": 3,
+   "image": "/assets/news/news-mountain.jpg",
+   "tags": [
+    "Colorado",
+    "I-25",
+    "elk",
+    "wildlife crashes",
+    "CDOT",
+    "Colorado State Patrol",
+    "CPW"
+   ],
+   "body": [
+    "A family survived a crash with an elk on Interstate 25 in Colorado, according to 9NEWS, which included the story in its Tuesday evening headlines. Krystal 93, which carries 9NEWS headlines for Summit County listeners, listed it among the top stories from the 5 p.m. newscast Tuesday, Dec. 29.",
+    "Details were limited Tuesday night. The summaries available online did not say where along I-25 the crash happened, what time it occurred, how many people were in the vehicle, or whether anyone was hurt. What the report stated is that the family survived. This article will be updated if police or troopers release more.",
+    "The crash lands in a stretch of the year when Colorado wildlife collisions are most common. Colorado State Patrol data shows troopers responded to 3,904 crashes involving wildlife in 2025, part of a steady climb from 2,296 in 2021, 3,187 in 2022, 3,489 in 2023 and 3,787 in 2024. \"Last year troopers responded to over 3,900 crashes involving wildlife, with autumn as the most active months,\" said Colonel Matthew C. Packard, chief of the Colorado State Patrol.",
+    "The state's Wildlife Vehicle Collision Report counted more than 7,700 animals killed on Colorado roads in 2025. Deer were the most common at more than 4,700, with elk second at more than 700. The end of the year carries the highest concentration: October ranked first, November second and December fourth. A 2023 study of Western states estimated wildlife-vehicle collisions cost Colorado around $321 million a year.",
+    "Colorado Parks and Wildlife notes collisions increase during the winter migration season, especially between dusk and dawn, when animals move to lower elevations for the winter. Drivers traveling Interstate 25 and other highway corridors at night should expect animals on or near the roadway.",
+    "Colorado State Patrol advises drivers who cannot avoid a collision to remain in their lane and brake, rather than swerving into oncoming traffic. On an outside lane or a single-lane road, troopers say drivers should angle slightly to strike the rear of the animal. Drivers can report a wildlife crash or a dead animal on the road to Colorado State Patrol or *CSP from a cell phone."
+   ],
+   "pub": "2026-12-30T03:29:31Z",
+   "upd": "2026-12-30T03:29:31Z"
+  },
+  {
    "slug": "trinidad-arson-victim-dies-murder-charges-considered",
    "category": "crime",
    "counties": [
@@ -17640,5 +17676,5 @@
    "upd": "2026-12-30T02:23:00Z"
   }
  ],
- "updated": "2026-12-30T03:10:00Z"
+ "updated": "2026-12-30T03:29:31Z"
 }
