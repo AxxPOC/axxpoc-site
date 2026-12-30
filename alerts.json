@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-30T22:21:00Z",
-  "alerts": [
-    {
-      "title": "US 24 westbound right-lane closure for rockfall mitigation above Manitou Springs",
-      "time": "Started Mon, Dec 28",
-      "area": "US 24 westbound between the Manitou Ave interchange and the Manitou Cliff Dwellings, Manitou Springs",
-      "detail": "CDOT has the right lane of westbound US 24 closed between the Manitou Avenue interchange and the Manitou Cliff Dwellings for rockfall mitigation by a specialized geologic crew. Work began Monday, Dec 28 and is scheduled to end by noon Thursday, Dec 31. Work stops at 3 p.m. each day and the affected right lane reopens then; a local CDOT crew provides traffic control. Expect backups, reported up to about 30 minutes.",
-      "priority": "Elevated",
-      "source_name": "KRDO 13 citing CDOT",
-      "source_url": "https://krdo.com/news/top-stories/2026/12/30/driver-alert-rockfall-mitigation-happening-this-week-on-us-24-above-manitou-springs/",
-      "ends": "2026-12-31T12:00:00-07:00"
-    }
-  ]
+ "updated": "2026-12-30T23:40:21Z",
+ "alerts": [
+  {
+   "title": "Shooting at Badger Drive home, 1 seriously injured (CSPD investigating)",
+   "time": "Around 2:30 PM Wed, Dec 30",
+   "area": "800 block of Badger Drive, Colorado Springs (near Airport Road and Powers Boulevard)",
+   "detail": "Colorado Springs police responded to a shooting at a home in the 800 block of Badger Drive around 2:30 PM Wednesday, Dec 30. One person was seriously injured and is hospitalized in serious but stable condition. No arrests have been made and the motive is still under investigation. CSPD asks anyone with information to call 719-444-7000.",
+   "priority": "High",
+   "source_name": "KOAA citing CSPD",
+   "source_url": "https://www.koaa.com/news/local-news/1-seriously-injured-in-shooting-at-home-on-nolte-drive-police-say",
+   "ends": null
+  },
+  {
+   "title": "US 24 westbound right-lane closure for rockfall mitigation above Manitou Springs",
+   "time": "Started Mon, Dec 28",
+   "area": "US 24 westbound between the Manitou Ave interchange and the Manitou Cliff Dwellings, Manitou Springs",
+   "detail": "CDOT has the right lane of westbound US 24 closed between the Manitou Avenue interchange and the Manitou Cliff Dwellings for rockfall mitigation by a specialized geologic crew. Work began Monday, Dec 28 and is scheduled to end by noon Thursday, Dec 31. Work stops at 3 p.m. each day and the affected right lane reopens then; a local CDOT crew provides traffic control. Expect backups, reported up to about 30 minutes.",
+   "priority": "Elevated",
+   "source_name": "KRDO 13 citing CDOT",
+   "source_url": "https://krdo.com/news/top-stories/2026/12/30/driver-alert-rockfall-mitigation-happening-this-week-on-us-24-above-manitou-springs/",
+   "ends": "2026-12-31T12:00:00-07:00"
+  }
+ ]
 }
