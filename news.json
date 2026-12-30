@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "slug": "cspd-investigating-shooting-at-badger-drive-home-serious-injury",
+   "category": "crime",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "title": "1 seriously injured in shooting at Badger Drive home, CSPD says",
+   "dek": "Colorado Springs police are investigating after someone was shot at a home in the 800 block of Badger Drive near Airport Road and Powers Boulevard Wednesday afternoon; the victim is hospitalized and no arrests have been made.",
+   "writer": "Marcus Reyes",
+   "date": "2026-12-30",
+   "read": "3 min",
+   "image": "/assets/news/news-police.jpg",
+   "tags": [
+    "colorado springs",
+    "el paso county",
+    "cspd",
+    "shooting",
+    "badger drive",
+    "airport road",
+    "powers boulevard",
+    "investigation"
+   ],
+   "body": [
+    "COLORADO SPRINGS - One person was seriously injured in a shooting at a Colorado Springs home Wednesday afternoon, according to police.",
+    "Colorado Springs police said the shooting happened around 2:30 p.m. Wednesday, Dec. 30, at a home in the 800 block of Badger Drive, near Airport Road and Powers Boulevard.",
+    "The injured person was reported to be hospitalized in serious but stable condition, police said.",
+    "No arrests have been made, and investigators are still working to determine a motive, according to police. The investigation is ongoing."
+   ],
+   "pub": "2026-12-30T23:39:50Z",
+   "upd": "2026-12-30T23:39:50Z"
+  },
+  {
    "slug": "cspd-drone-tracks-evading-driver-arrests-matthew-chadwick",
    "category": "crime",
    "counties": [
