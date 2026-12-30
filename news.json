@@ -99,6 +99,42 @@
   },
   "articles": [
     {
+      "slug": "cspd-drone-tracks-evading-driver-arrests-matthew-chadwick",
+      "category": "crime",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Drone tracks evading driver across Colorado Springs; 31-year-old arrested near South Circle",
+      "dek": "Patrol spotted a plateless white Acura that had run from officers twice before; a Real Time Crime Center drone kept eyes on it through red lights while officers stayed back, ending in an arrest without a pursuit.",
+      "writer": "Naomi Kim",
+      "date": "2026-12-30",
+      "read": "2 min",
+      "image": "/assets/news/news-police.jpg",
+      "tags": [
+        "colorado springs",
+        "el paso county",
+        "cspd",
+        "drone",
+        "reckless driving",
+        "arrest",
+        "palmer park boulevard",
+        "south circle drive"
+      ],
+      "body": [
+        "COLORADO SPRINGS - A driver who tried to outrun Colorado Springs police late Tuesday night was followed by a drone instead of a patrol car, and it ended without a chase: CSPD says 31-year-old Matthew Chadwick was taken into custody without incident.",
+        "According to CSPD, just before midnight on Tuesday, Dec. 29, patrol officers saw a suspicious vehicle leaving a business parking lot in the 2700 block of Palmer Park Boulevard, near North Circle Drive: a white Acura sedan with no plate, one officers recognized as having run from them twice before.",
+        "Officers called for help from detectives in the department's Real Time Crime Center, who launched a drone that caught sight of the Acura as it pulled out of the lot. The vehicle sped off, and officers held off on a traffic stop while it continued to speed. Patrol did not follow; the drone pilot kept visual contact as the car ran multiple red lights and drove recklessly south and west across the city.",
+        "Officers later found the vehicle parked in a lot near the intersection of South Circle Drive and Monterey Road. The driver had gotten out, but when officers moved in to block the Acura, he got back behind the wheel and tried to reverse out of the lot. Police stopped the escape with patrol vehicles, and the suspect car struck them while backing out, taking some damage in the process.",
+        "Chadwick was arrested without incident and booked at the Criminal Justice Center on felony eluding, narcotics, reckless driving, driving on a suspended license, no registration, obstruction and criminal possession of a transaction device."
+      ],
+      "pub": "2026-12-30T19:06:35Z",
+      "upd": "2026-12-30T19:06:35Z"
+    },
+    {
       "slug": "keep-colorado-fed-food-pantry-peyton-24-7",
       "category": "community",
       "counties": [
@@ -17915,5 +17951,5 @@
       "upd": "2026-12-30T04:52:22Z"
     }
   ],
-  "updated": "2026-12-30T05:27:26Z"
+  "updated": "2026-12-30T19:06:35Z"
 }
