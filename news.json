@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "colorado-express-lane-camera-fines-violations-drop",
+      "category": "traffic",
+      "counties": [
+        "Statewide"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "title": "Colorado express lane camera fines near $65M as violations drop",
+      "dek": "Automated cameras on Colorado express lanes have collected nearly $65 million in three years while solid-line violations fell almost 90 percent, and a driver's court fight is headed to the state Supreme Court.",
+      "writer": "Naomi Kim",
+      "date": "2026-12-29",
+      "read": 4,
+      "image": "/assets/news/news-commute.jpg",
+      "tags": [
+        "express lanes",
+        "CDOT",
+        "camera enforcement",
+        "tolls",
+        "statewide",
+        "Colorado Supreme Court"
+      ],
+      "body": [
+        "Colorado's automated express lane cameras have collected nearly $65 million in fines in the three years since the enforcement program launched, while violations of the solid lines that separate express lanes from general traffic have dropped by nearly 90 percent since 2023, according to Colorado Public Radio. The system uses cameras, sensors and software to catch vehicles crossing the lines, and when a camera reads a violator's license plate, the registered owner gets a mailed notice instead of a roadside stop.",
+        "The mailed notice carries a civil penalty that climbs to $150 if left unpaid for 20 days, according to CDOT's Express Lanes Safety and Toll Enforcement Program page. Fine revenue tends to spike after enforcement starts on a new corridor and then decline as drivers adjust, per Colorado Public Radio: last fiscal year, revenue fell 27 percent on I-25 north of Denver, 37 percent on C-470 and 54 percent on the I-70 Mountain Express Lanes. Even so, total enforcement revenue rose 3.4 percent to nearly $22 million as the program expanded onto new stretches of highway.",
+        "Fine revenue feeds the state transportation fund, which helps cover express lane operations, maintenance and debt payments, according to the station's reporting. The Colorado High Performance Transportation Enterprise audit recorded $10,259,467 in safety-enforcement-program receivables as of June 30, 2024, and attributed a $10 million jump in other operating revenue that year to the program. A portion of toll revenue also pays for extra Colorado State Patrol overtime, and some fine money funds driver education aimed at keeping people from getting ticketed again.",
+        "Not every driver has accepted the fines quietly. John Bowlin challenged a fine for crossing a solid line into an express lane after paying the toll; a county court initially vacated the fine, the Colorado Transportation Investment Office appealed, and a district court judge reversed the county court decision. The Colorado Supreme Court has agreed to review the case. CDOT declined to comment on Bowlin's case, Colorado Public Radio reported.",
+        "Lawmakers moved this year to settle part of the legal ambiguity. House Bill 26-1076, passed in 2026, defines toll evasion to include improperly entering or exiting express lanes even when the toll has been paid, covering swerving between a toll lane and a general-purpose lane regardless of whether a toll was assessed or paid, according to the Colorado General Assembly. CDOT's guidance says drivers may enter and exit express lanes only at designated points marked by dashed lines, and enforcement has expanded to new corridors, including the I-25 stretch between Berthoud and Fort Collins, where fines began May 7, 2026.",
+        "On safety, CDOT's 2024-25 annual report on the I-70 Mountain Express Lanes recorded 15 crashes while the eastbound lane was open that year, down from 23 the year before, with westbound crashes falling from 5 to 3, though the report calls its crash analysis preliminary because police-report data was not yet available. This report is based on Colorado Public Radio reporting as carried by Hoodline, along with CDOT's enforcement page, the Colorado General Assembly's bill summary and the state's HPTE audit."
+      ]
+    },
+    {
       "slug": "cdot-2027-young-driver-permit-rules-jan-1",
       "category": "safety",
       "counties": [
@@ -17574,5 +17607,5 @@
       "upd": "2026-12-30T02:23:00Z"
     }
   ],
-  "updated": "2026-12-30T02:23:00Z"
+  "updated": "2026-12-30T02:47:14Z"
 }
