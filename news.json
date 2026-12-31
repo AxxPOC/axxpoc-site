@@ -99,6 +99,44 @@
  },
  "articles": [
   {
+   "title": "Two new Colorado AI laws take effect Jan. 1, adding consumer and child protections",
+   "slug": "colorado-ai-laws-jan-1-consumer-child-protections",
+   "category": "community",
+   "image": "/assets/news/news-commute.jpg",
+   "image_alt": "Colorado State Capitol",
+   "counties": [
+    "Statewide"
+   ],
+   "station": [
+    "apoc",
+    "vanguard",
+    "frontier"
+   ],
+   "dek": "Starting Jan. 1, companies using AI for major decisions about jobs, housing, insurance and finances face new transparency rules, and AI chatbots get new safety requirements aimed at protecting children.",
+   "writer": "naomi",
+   "date": "December 30, 2026",
+   "read": 3,
+   "tags": [
+    "Colorado",
+    "artificial intelligence",
+    "AI laws",
+    "chatbots",
+    "consumer protection",
+    "Senate Bill 26-189",
+    "House Bill 26-1263",
+    "new laws 2027"
+   ],
+   "body": [
+    "Two new Colorado laws take effect January 1, 2027, adding protections for consumers and children who interact with artificial intelligence. The changes cover how AI is used to make important decisions and set new safety requirements for AI chatbots.",
+    "Under Senate Bill 26-189, the Automated Decision-Making Technology law, companies that use AI to help make major decisions about employment, housing, insurance, finances and other essential services face new transparency requirements. Consumers affected by certain unfavorable decisions can ask how AI was used in their case, correct inaccurate personal data and request a human review of the decision.",
+    "The second law, House Bill 26-1263, sets safety requirements for conversational AI, the chatbot services many Coloradans use daily. Companies must disclose when users are interacting with artificial intelligence rather than a person, and the law puts new guardrails around chatbots used by minors, including safeguards against sexually explicit content and AI responses that encourage emotional dependence.",
+    "The chatbot law also requires companies to have protocols for conversations involving self-harm, so people at risk get directed to help rather than left alone with a bot.",
+    "Colorado's Attorney General plays a central role in enforcement. Companies that violate the AI consumer protection law could face civil lawsuits and penalties of up to $20,000 per violation under the Colorado Consumer Protection Act, though companies must first receive notice and a chance to correct certain violations before enforcement action is taken."
+   ],
+   "pub": "2026-12-31T04:57:30Z",
+   "upd": "2026-12-31T04:57:30Z"
+  },
+  {
    "title": "Underground fire at former Pueblo smelter site shows no spread; extinguishing work starts week of Jan. 4",
    "slug": "pueblo-smelter-fire-no-spread-extinguish-plan-week-of-jan-4",
    "category": "public-safety",
@@ -18452,5 +18490,5 @@
    "upd": "2026-12-31T04:29:18Z"
   }
  ],
- "updated": "2026-12-31T04:49:41Z"
+ "updated": "2026-12-31T04:57:30Z"
 }
