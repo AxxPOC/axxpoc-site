@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "title": "CSPD officer responding to a call crashes into car at Circle Drive and Platte Avenue",
+   "slug": "cspd-officer-crashes-into-car-while-responding-circle-drive-platte",
+   "category": "traffic",
+   "image": "/assets/news/news-police.jpg",
+   "image_alt": "A Colorado Springs police patrol car",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "dek": "A Colorado Springs officer running lights and siren to a call collided with a car at Circle Drive and Platte Avenue late Wednesday. The officer went to a hospital for a complaint of pain; the other driver was treated at the scene and released.",
+   "writer": "Owen Brooks",
+   "date": "2026-12-31",
+   "read": "2 min",
+   "tags": [
+    "Colorado Springs",
+    "El Paso County",
+    "CSPD",
+    "officer-involved crash",
+    "Circle Drive",
+    "Platte Avenue"
+   ],
+   "pub": "2026-12-31T13:15:49Z",
+   "upd": "2026-12-31T13:15:49Z",
+   "body": [
+    "COLORADO SPRINGS - A Colorado Springs police officer responding to a call crashed into another car Wednesday night, according to the Colorado Springs Police Department.",
+    "Police said the crash happened just after 10:30 p.m. Wednesday at Circle Drive and Platte Avenue. The officer was headed north on Circle Drive with the patrol car's lights and siren on when the patrol car collided with a vehicle going west on Platte Avenue.",
+    "The officer was taken to a hospital for treatment after a complaint of pain, police said. The driver of the other car was treated at the scene and later released.",
+    "The intersection was closed for several hours while police investigated.",
+    "Details are from KRDO."
+   ]
+  },
+  {
    "title": "Structure fires prompt brief evacuations in Colorado City's Applewood Estates",
    "slug": "colorado-city-applewood-estates-structure-fire-evacuations-lifted",
    "category": "public-safety",
@@ -18609,5 +18644,5 @@
    "upd": "2026-12-31T04:29:18Z"
   }
  ],
- "updated": "2026-12-31T05:43:39Z"
+ "updated": "2026-12-31T13:15:49Z"
 }
