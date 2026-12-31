@@ -99,6 +99,44 @@
  },
  "articles": [
   {
+   "title": "Underground fire at former Pueblo smelter site shows no spread; extinguishing work starts week of Jan. 4",
+   "slug": "pueblo-smelter-fire-no-spread-extinguish-plan-week-of-jan-4",
+   "category": "public-safety",
+   "image": "/assets/news/news-firewatch.jpg",
+   "image_alt": "Fire crews keep watch over smoldering ground in the former Colorado Smelter area of Pueblo",
+   "counties": [
+    "Pueblo"
+   ],
+   "station": [
+    "frontier"
+   ],
+   "dek": "City crews say the smoldering fire near I-25 and Mesa Avenue looks contained, air tests show arsenic and lead below reporting thresholds, and the multi-agency plan to put it out begins the week of Jan. 4.",
+   "writer": "rosa",
+   "date": "December 30, 2026",
+   "read": 3,
+   "tags": [
+    "Pueblo",
+    "underground fire",
+    "Colorado Smelter",
+    "Superfund",
+    "EPA",
+    "Pueblo Fire Department",
+    "air quality",
+    "public safety"
+   ],
+   "body": [
+    "The underground fire smoldering in the former Colorado Smelter area of Pueblo has not grown, city officials say, and the agencies working it expect to start putting it out the week of Jan. 4.",
+    "City crews first found smoke rising from small cracks in the ground on private property near Interstate 25 and Mesa Avenue on Dec. 15. Firefighters used water and firefighting foam until the smoke stopped, but it returned twice in the following days. The city has estimated the affected area at roughly 10,000 square feet.",
+    "On Dec. 28, crews dug into the site to find the fire's boundaries and removed dead trees nearby to cut the risk of it spreading above ground. Pueblo Public Works Director Andrew Hayes said that investigation did not appear to reveal any spread or growth of the area burning. “We think it's fairly contained and it appears to be in a very localized area,” Hayes said, “so that's good. It's going to hopefully make this very easy to respond to.”",
+    "Air quality is so far checking out clean. In the city's latest update Dec. 30, tests done the week before showed arsenic and lead levels in the area below reporting thresholds. The EPA ran additional testing on Dec. 30, and those results were not yet available.",
+    "The slow pace is deliberate. The fire sits inside the OU2 Colorado Smelter Superfund site, where slag material from the old smelter operations carries lead and arsenic, and Pueblo's health and environmental departments, the state health department and the EPA are all part of the response alongside Pueblo Fire and Public Works. “I want to make sure we're approaching this so that we aren't creating a hazard by the activities of trying to extinguish the fire,” Hayes said. There is no threat to homes or businesses in the area at this time.",
+    "An exact plan for extinguishing the fire is still being finalized by the involved agencies, but the city says the suppression work will begin the week of Jan. 4. “We want to make sure all the resources are on site that we need coordinated to respond at the right time,” Hayes said.",
+    "City officials are asking nearby residents to avoid the area of the fire and avoid contact with any soil, slag or water in the smelter area. The city posts updates on its website as the response moves forward."
+   ],
+   "pub": "2026-12-31T04:49:41Z",
+   "upd": "2026-12-31T04:49:41Z"
+  },
+  {
    "title": "Colorado Springs piano bar Louie Louie sells 100 tickets ahead of New Year's Eve bash",
    "slug": "colorado-springs-piano-bar-louie-louie-100-tickets-new-years-eve",
    "category": "events",
@@ -18414,5 +18452,5 @@
    "upd": "2026-12-31T04:29:18Z"
   }
  ],
- "updated": "2026-12-31T04:29:18Z"
+ "updated": "2026-12-31T04:49:41Z"
 }
