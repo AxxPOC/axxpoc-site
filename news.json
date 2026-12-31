@@ -99,17 +99,42 @@
  },
  "articles": [
   {
-   "id": "colorado-springs-man-sentenced-road-rage-shooting-teen",
    "title": "Colorado Springs man sentenced to 20 years for road-rage shooting of 17-year-old",
    "slug": "colorado-springs-man-sentenced-road-rage-shooting-teen",
-   "category": "Crime",
-   "author": "pete-sandoval",
-   "published": "2026-12-31T02:35:00Z",
-   "updated": "2026-12-31T02:35:00Z",
+   "category": "crime",
    "image": "/assets/news/news-police.jpg",
    "image_alt": "Colorado Springs Police Department patrol vehicle",
-   "excerpt": "Michael Brodus will serve 20 years plus five years of parole for shooting a teenager on Austin Bluffs Parkway in June 2025.",
-   "body": "COLORADO SPRINGS, Colo. \u2014 A Colorado Springs man has been sentenced to 20 years in prison for shooting a 17-year-old during a road-rage incident in June 2025.\n\nMichael Brodus was sentenced in El Paso County District Court before Judge Linda M. Billings-Vela. He will also serve five years of parole after his release. Brodus was sentenced for attempted second-degree murder and first-degree assault, both as crimes committed in the heat of passion. The judge ordered the sentences to run consecutively, one after the other.\n\nThe shooting happened June 11, 2025, on Austin Bluffs Parkway near North Academy Boulevard. Colorado Springs police said an altercation between drivers led to gunfire. The victim, Bo Crippen, was shot multiple times in his arms and survived.\n\nDuring sentencing, prosecutors asked for the maximum sentence, arguing Brodus had shown little remorse or accountability. The defense asked for eight years, pointing to Brodus' upbringing, military service and mental health history.\n\nBo Crippen's mother, Lynzi Crippen, told the court the shooting changed her children's lives forever and asked the judge to impose the maximum sentence. Bo Crippen then addressed Brodus directly and told the court he forgave him.\n\n\"Jesus wanted me to come up here,\" Bo Crippen told the court. \"I wanted to tell Michael that I do forgive him.\"\n\nJudge Billings-Vela acknowledged the lasting impact the shooting had on both families and said a sentence could not undo the harm. She said she found a lack of remorse from Brodus before ordering the consecutive terms.\n\nThis report is based on coverage by KKTV 11 News, which reached out to both the prosecution and defense for comment following the sentencing but had not received a response at the time of its publication."
+   "body": [
+    "COLORADO SPRINGS - A Colorado Springs man has been sentenced to 20 years in prison for shooting a 17-year-old during a road-rage incident in June 2025.",
+    "Michael Brodus was sentenced in El Paso County District Court before Judge Linda M. Billings-Vela. He will also serve five years of parole after his release. Brodus was sentenced for attempted second-degree murder and first-degree assault, both as crimes committed in the heat of passion. The judge ordered the sentences to run consecutively, one after the other.",
+    "The shooting happened June 11, 2025, on Austin Bluffs Parkway near North Academy Boulevard. Colorado Springs police said an altercation between drivers led to gunfire. The victim, Bo Crippen, was shot multiple times in his arms and survived.",
+    "During sentencing, prosecutors asked for the maximum sentence, arguing Brodus had shown little remorse or accountability. The defense asked for eight years, pointing to Brodus' upbringing, military service and mental health history.",
+    "Bo Crippen's mother, Lynzi Crippen, told the court the shooting changed her children's lives forever and asked the judge to impose the maximum sentence. Bo Crippen then addressed Brodus directly and told the court he forgave him.",
+    "\"Jesus wanted me to come up here,\" Bo Crippen told the court. \"I wanted to tell Michael that I do forgive him.\"",
+    "Judge Billings-Vela acknowledged the lasting impact the shooting had on both families and said a sentence could not undo the harm. She said she found a lack of remorse from Brodus before ordering the consecutive terms.",
+    "This report is based on coverage by KKTV 11 News, which reached out to both the prosecution and defense for comment following the sentencing but had not received a response at the time of its publication."
+   ],
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "dek": "Michael Brodus will serve 20 years plus five years of parole for shooting a teenager on Austin Bluffs Parkway in June 2025.",
+   "writer": "Pete Sandoval",
+   "date": "2026-12-30",
+   "read": "2 min",
+   "tags": [
+    "colorado springs",
+    "el paso county",
+    "court",
+    "sentencing",
+    "road rage",
+    "austin bluffs"
+   ],
+   "pub": "2026-12-31T02:37:00Z",
+   "upd": "2026-12-31T02:37:00Z"
   },
   {
    "slug": "cspd-seeks-publics-help-identifying-person-in-dec-30-case-at-north-academy-store",
@@ -18142,5 +18167,5 @@
    "upd": "2026-12-30T04:52:22Z"
   }
  ],
- "updated": "2026-12-31T02:35:00Z"
+ "updated": "2026-12-31T02:37:00Z"
 }
