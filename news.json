@@ -99,6 +99,89 @@
  },
  "articles": [
   {
+   "title": "Southern Colorado closes out 2026 with near-record warmth",
+   "slug": "nye-record-warmth-southern-colorado",
+   "category": "weather",
+   "image": "/assets/news/news-mountain.jpg",
+   "image_alt": "Mild skies over the Pikes Peak region as 2026 closes out",
+   "counties": [
+    "El Paso",
+    "Pueblo",
+    "Teller",
+    "Fremont",
+    "Huerfano",
+    "Las Animas"
+   ],
+   "station": [
+    "apoc",
+    "vanguard",
+    "frontier"
+   ],
+   "dek": "Colorado Springs is forecast to reach 60 on New Year's Eve, four degrees under the Dec. 31 record of 64, as Southern Colorado ends 2026 with overnight lows 10 to 15 degrees above average.",
+   "writer": "elena",
+   "date": "December 30, 2026",
+   "read": 3,
+   "tags": [
+    "New Year's Eve",
+    "record warmth",
+    "weather",
+    "Colorado Springs",
+    "Pueblo",
+    "El Paso County",
+    "Teller County",
+    "Fremont County"
+   ],
+   "pub": "2026-12-31T05:13:34Z",
+   "upd": "2026-12-31T05:13:34Z",
+   "body": [
+    "Southern Colorado is ending 2026 on an unusually warm note, with temperatures expected to approach record highs for the date on New Year's Eve.",
+    "Wednesday night will be partly to mostly cloudy, with overnight lows running about 10 to 15 degrees above average for the date.",
+    "Thursday, Dec. 31, Colorado Springs is forecast to reach a high near 60 with a low around 30. The record high for Dec. 31 in Colorado Springs is 64, so the city will come close.",
+    "Pueblo is forecast to reach 63 with a low near 32, and Canon City also 63, with west wind at 10 to 15 mph gusting to 25.",
+    "Woodland Park expects a high of 46 with gusts to 30, and the Tri-Lakes area 55. Walsenburg and Trinidad are forecast in the low 60s with wind gusting 20 to 25.",
+    "Plains communities should land in the 50s and 60s with light wind, while mountain valleys stay in the 40s and breezy, with west wind gusting 25 to 35 mph.",
+    "Forecast details are from KOAA News5's First Alert 5 weather team."
+   ]
+  },
+  {
+   "title": "New Colorado law lets pet owners donate unused pet medications starting Jan. 1",
+   "slug": "colorado-pet-medication-donation-law-jan-1",
+   "category": "community",
+   "image": "/assets/news/news-holiday.jpg",
+   "image_alt": "Pet owners can donate unused pet medications to participating Colorado veterinarians starting Jan. 1",
+   "counties": [
+    "Statewide"
+   ],
+   "station": [
+    "apoc",
+    "vanguard",
+    "frontier"
+   ],
+   "dek": "House Bill 26-1198 takes effect Jan. 1, letting Coloradans hand unused pet prescription medications to participating veterinarians and shelters, which can pass them to other clients free of charge.",
+   "writer": "naomi",
+   "date": "December 30, 2026",
+   "read": 3,
+   "tags": [
+    "Colorado",
+    "pets",
+    "veterinarians",
+    "pet medications",
+    "House Bill 26-1198",
+    "animal shelters",
+    "new laws 2027"
+   ],
+   "pub": "2026-12-31T05:13:34Z",
+   "upd": "2026-12-31T05:13:34Z",
+   "body": [
+    "Starting Friday, Jan. 1, a new Colorado law gives unused pet medications a second life, and it could take some of the sting out of vet bills.",
+    "Under House Bill 26-1198, pet owners can donate their pets' unused prescription medications to participating licensed veterinarians or animal shelters. Those veterinarians can then give the medications to other clients free of charge.",
+    "There are safety rules attached. Donated medications must be unexpired, non-controlled and not compounded, and they cannot require refrigeration before use.",
+    "Participating veterinarians have to keep donated medications separate from the rest of their inventory, and they cannot sell or resell them.",
+    "The law is written for animals receiving veterinary prescriptions. It does not cover animals raised for food, such as livestock.",
+    "With vet bills adding up quickly for many households, the program is aimed at making pet care a little more affordable for Coloradans in 2027."
+   ]
+  },
+  {
    "title": "Two new Colorado AI laws take effect Jan. 1, adding consumer and child protections",
    "slug": "colorado-ai-laws-jan-1-consumer-child-protections",
    "category": "community",
@@ -18490,5 +18573,5 @@
    "upd": "2026-12-31T04:29:18Z"
   }
  ],
- "updated": "2026-12-31T04:57:30Z"
+ "updated": "2026-12-31T05:13:34Z"
 }
