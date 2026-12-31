@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "slug": "pueblo-council-overrides-project-falcon-veto",
+      "category": "community",
+      "counties": [
+        "Pueblo"
+      ],
+      "station": [
+        "frontier"
+      ],
+      "title": "Pueblo council overrides mayor's Project Falcon veto, 6-1",
+      "dek": "The override lets the city keep pursuing the tissue plant deal the mayor vetoed over a cost she puts above $65 million.",
+      "writer": "Naomi Kim",
+      "date": "2026-12-30",
+      "read": "3 min",
+      "image": "/assets/news/news-blackrock.jpg",
+      "tags": [
+        "pueblo",
+        "project falcon",
+        "pueblo city council",
+        "economic development",
+        "veto override",
+        "heather graham"
+      ],
+      "pub": "2026-12-31T02:00:00Z",
+      "upd": "2026-12-31T02:00:00Z",
+      "body": [
+        "PUEBLO \u2014 On Monday, Pueblo City Council voted 6-1 to override Mayor Heather Graham's veto of a nonbinding agreement between the city and Project Falcon, KOAA reports. The vote lets the city keep pursuing the project the mayor put on hold over its potential cost to taxpayers.",
+        "Earlier this month, council passed a proposed memorandum of understanding with Project Falcon, also by a 6-1 vote. It spells out what the city would offer to bring the project to Pueblo and what the company would promise in return. Graham vetoed the agreement a few days later.",
+        "Project Falcon is a proposed tissue manufacturing facility at the St. Charles Industrial Park. KOAA reports it promises nearly 300 jobs with an average annual salary of $80,000, but the proposal includes roughly $28 million in economic development incentives along with tens of millions more in infrastructure improvements.",
+        "Graham has raised concerns about the overall cost, saying the city's total financial commitment could exceed $65 million. She has also questioned a proposed 25-year tax increment financing district, which she says would keep property tax revenue from going to local governments and schools.",
+        "While Graham has expressed support for bringing new jobs to Pueblo, she has maintained that the potential economic benefits do not justify the proposed financial commitment. The override vote does not finalize the deal; it allows the city to continue pursuing it."
+      ]
+    },
+    {
       "slug": "colorado-fentanyl-penalties-take-effect-jan-1",
       "category": "public-safety",
       "counties": [
@@ -18062,5 +18095,5 @@
       "upd": "2026-12-30T04:52:22Z"
     }
   ],
-  "updated": "2026-12-31T01:45:00Z"
+  "updated": "2026-12-31T02:00:00Z"
 }
