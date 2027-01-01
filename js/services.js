@@ -8,7 +8,7 @@
   var SERVICES=[
     {slug:'roadside',name:'Roadside Assistance & Towing',blurb:'Jump starts, tire changes, fuel delivery, lockouts and emergency towing, any hour.',stations:['vanguard','frontier']},
     {slug:'community-response',name:'Community Response',blurb:'Civilian Community Response Officers for disabled-vehicle support, traffic control and welfare checks.',stations:['vanguard']},
-    {slug:'security',name:'Security & Investigations',blurb:'Private security coordination and private investigation services through AxxGuard.',stations:['vanguard']},
+    {slug:'security',name:'Security & Investigations',blurb:'Private security coordination by our Community Response Unit and private investigations by our Private Investigations Unit.',stations:['vanguard']},
     {slug:'key-holding',name:'Key Holding',blurb:'Keep a spare key or access code securely on file for alarm response, property checks, contractor access and lockouts.',stations:['vanguard']},
     {slug:'locksmith',name:'Locksmith',blurb:'Lockouts, rekeys, lock changes and repair for homes, businesses and vehicles, coordinated any hour.',stations:['vanguard']}
   ];
