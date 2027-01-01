@@ -61,6 +61,11 @@ table.rates td:last-child{text-align:right;white-space:nowrap;font-weight:700}
 .station h3{font-size:22px}
 .station .meta{color:var(--muted);font-size:14px;margin:6px 0 12px}
 form.axx{display:grid;gap:14px;max-width:620px}
+form.axx{color-scheme:dark}
+form.axx input[type=checkbox]{width:auto;accent-color:var(--accent);margin-right:8px;transform:scale(1.15)}
+form.axx label:has(input[type=checkbox]){display:flex;align-items:center;color:var(--txt);font-size:15px;font-weight:600;margin-bottom:0}
+form.axx h3{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:17px}
+form.axx .btn{width:100%;padding:14px 18px;font-size:16px}
 form.axx label{font-size:13px;color:var(--muted);display:block;margin-bottom:5px}
 form.axx input,form.axx select,form.axx textarea{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:11px 13px;font:inherit;font-size:15px}
 form.axx input:focus,form.axx select:focus,form.axx textarea:focus{outline:2px solid var(--accent-dim);border-color:var(--accent-dim)}
