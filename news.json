@@ -183,7 +183,7 @@
     "vanguard",
     "frontier"
    ],
-   "dek": "A suspect is dead after an officer-involved shooting on Montarbor Drive near Cottonwood Creek Park early Friday morning. Police said no officers were hurt and the investigation is ongoing.",
+   "dek": "A suspect is dead after an officer-involved shooting on Montarbor Drive near Cottonwood Creek Park early Friday morning. Police said no officers were hurt; the El Paso County Sheriff's Office is leading the investigation.",
    "writer": "Vic Torres",
    "date": "2027-01-01",
    "read": "2 min",
@@ -196,12 +196,13 @@
     "Montarbor Drive"
    ],
    "pub": "2027-01-01T11:18:00Z",
-   "upd": "2027-01-01T13:58:00Z",
+   "upd": "2027-01-01T18:20:00Z",
    "body": [
     "COLORADO SPRINGS - A suspect is dead after an officer-involved shooting in Colorado Springs early Friday morning, Jan. 1, according to the Colorado Springs Police Department.",
-    "Police said the shooting happened on Montarbor Drive, near Cottonwood Creek Park. CSPD said none of its officers were hurt.",
-    "KRDO reported that officers were called to the block just after midnight on a report of a man pointing a gun at his neighbor. When officers arrived, the man answered his door still armed. Police said officers told him to put the gun down, and at least one officer fired, hitting the man. The man died at the scene.",
-    "The investigation into the shooting is ongoing. CSPD said more details, including the officer's name and whether body camera footage will be released, will come as the investigation continues."
+    "Police said the shooting happened in the 7600 block of Montarbor Drive, near Cottonwood Creek Park. CSPD said none of its officers were hurt.",
+    "Police said the call came in at 12:09 a.m. from a home on Montarbor Drive reporting that a neighbor had pointed a gun at the caller. KRDO reported that when officers arrived, the man answered his door still armed. Police said officers told him to put the gun down, and at least one officer fired at least one shot, striking the man.",
+    "Officers later deployed a drone and located the man deceased inside the residence, police said.",
+    "The El Paso County Sheriff's Office is leading the investigation into the shooting. CSPD said it plans to release a significant event briefing video, including body-worn camera footage and other information, within 21 days."
    ]
   },
   {
@@ -19293,5 +19294,5 @@
    "upd": "2026-12-31T23:02:00Z"
   }
  ],
- "updated": "2027-01-01T15:56:00Z"
+ "updated": "2027-01-01T18:20:00Z"
 }
