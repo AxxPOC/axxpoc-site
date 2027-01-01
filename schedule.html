@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schedule a Service | AxxPOC</title>
+<meta name="description" content="Schedule roadside assistance, community response, security, key holding or locksmith service online. Your request creates a call for service with a CFS number you can track with dispatch.">
+<link rel="icon" href="/assets/logo.jpg">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/chat.css">
+</head>
+<body>
+<header class="site"><div class="banner911">In a life-threatening emergency, dial 911.</div><a class="banner2" id="bannerAlerts" href="/alerts.html" hidden></a><div class="wrap"><nav class="nav"><a class="brand" href="/"><img src="/assets/logo.jpg" alt="AxxPOC logo"><span>Axx Public<br>Operations Center</span></a><div class="navlinks" id="navlinks"><a href="/">Home</a><div class="drop"><button>Services</button><div class="menu"><a href="/services.html">All services</a><a href="/dispatch.html">Dispatch</a><a href="/roadside.html">Roadside &amp; Towing</a><a href="/community-response.html">Community Response</a><a href="/security.html">Security &amp; Investigations</a><a href="/key-holding.html">Key Holding</a><a href="/locksmith.html">Locksmith</a><a href="/express.html">Axx Express Delivery</a><a href="/self-help.html">Self-Help Center</a><a href="/records.html">Records Request</a></div></div><a href="/stations.html">Stations</a><a href="https://zavo.axxpoc.com">Zavo</a><a href="/alerts.html">Alerts</a><a href="/weather.html">Weather</a><a href="/news.html">News</a><a href="https://cad.axxpoc.com/blotter.html" target="_blank" rel="noopener">Blotter</a><div class="drop"><button>About</button><div class="menu"><a href="/about.html">About Us</a><a href="/team.html">Our Team</a><a href="/reviews.html">Reviews</a><a href="/careers.html">Careers</a><a href="/partners.html">Partner Enrollment</a></div></div><a class="btn ghost small" href="/donate.html">Donate</a><button class="btn callbtn chatcta" type="button">Chat 24/7 Dispatch</button></div><button class="burger" aria-label="Menu">&#9776;</button></nav></div></header>
+<main>
+<section class="hero" style="padding-bottom:20px"><div class="wrap"><div class="eyebrow">Call for service</div><h1>Schedule a service</h1><p class="lead">Submit this form and it goes straight into our dispatch system as a call for service. You will get a call for service (CFS) number to track it. For anything urgent, calling dispatch is faster: +1 (719) 425-5297.</p></div></section>
+<section><div class="wrap">
+<div id="doneWrap" hidden>
+<div class="card" style="border:1px solid var(--ok,#2ecc71);max-width:720px">
+<h2>Request received</h2>
+<p>Your call for service has been created. Your CFS number is:</p>
+<div class="big" style="font-size:34px;font-weight:700" id="doneCfs"></div>
+<div class="note">To check the status of your call, or to give us an update, contact dispatch at +1 (719) 425-5297 and provide your CFS number. You can also send updates that way at any time. A dispatcher may contact you for more information or to provide updates.</div>
+</div>
+</div>
+<div id="formWrap">
+<form id="svcForm" class="card" style="max-width:760px" novalidate>
+<div class="grid g2">
+<div><label>Service needed</label><select id="f_service" required><option value="roadside">Roadside Assistance &amp; Towing</option><option value="community-response">Community Response</option><option value="security">Security &amp; Investigations</option><option value="key-holding">Key Holding</option><option value="locksmith">Locksmith</option><option value="other">Other</option></select></div>
+<div><label>Station</label><select id="f_station"><option value="">No preference</option></select></div>
+</div>
+<div style="margin-top:14px"><label><input type="checkbox" id="f_asap" checked> ASAP</label></div>
+<div id="whenRow" class="grid g2" style="display:none;margin-top:10px">
+<div><label>Date</label><input type="date" id="f_date"></div>
+<div><label>Time frame</label><select id="f_window"><option value="">Any time that day</option><option>Morning (8am to noon)</option><option>Afternoon (noon to 5pm)</option><option>Evening (5pm to 9pm)</option></select></div>
+</div>
+<div class="grid g2" style="margin-top:14px">
+<div><label>First name</label><input id="f_first" required autocomplete="given-name"></div>
+<div><label>Last name</label><input id="f_last" autocomplete="family-name"></div>
+</div>
+<div class="grid g2" style="margin-top:14px">
+<div><label>Phone</label><input id="f_phone" type="tel" required autocomplete="tel"></div>
+<div><label>Email</label><input id="f_email" type="email" autocomplete="email"></div>
+</div>
+<h3 style="margin-top:18px">Where we are coming</h3>
+<div><label>Street address</label><input id="f_addr" required autocomplete="street-address"></div>
+<div class="grid g2" style="margin-top:10px">
+<div><label>City</label><input id="f_city" autocomplete="address-level2"></div>
+<div><label>ZIP</label><input id="f_zip" autocomplete="postal-code"></div>
+</div>
+<h3 style="margin-top:18px">Vehicle <span style="color:var(--muted);font-weight:400">(if your request involves a vehicle)</span></h3>
+<div class="grid g3">
+<div><label>Year</label><input id="f_vyear"></div>
+<div><label>Make</label><input id="f_vmake"></div>
+<div><label>Model</label><input id="f_vmodel"></div>
+</div>
+<div class="grid g2" style="margin-top:10px">
+<div><label>Color</label><input id="f_vcolor"></div>
+<div><label>Plate</label><input id="f_vplate"></div>
+</div>
+<div style="margin-top:18px"><label>Anything else dispatch should know</label><textarea id="f_details" rows="4"></textarea></div>
+<div style="position:absolute;left:-5000px" aria-hidden="true"><label>Company<input id="f_company" tabindex="-1" autocomplete="off"></label></div>
+<div id="f_err" class="note" hidden style="color:#e74c3c;margin-top:12px"></div>
+<div style="margin-top:18px"><button class="btn" id="f_go" type="submit">Submit request</button></div>
+<p style="color:var(--muted);font-size:13.5px;margin-top:14px">Submitting creates a call for service in our dispatch system. A dispatcher may contact you by phone for more information or to provide updates. For life-threatening emergencies, dial 911.</p>
+</form>
+</div>
+</div></section>
+<script src="/js/services.js"></script>
+</main>
+<footer class="site"><div class="wrap"><div class="cols"><div><h4>Axx Public Operations Center</h4><p>A 24/7 mission-critical dispatch and public assistance hub connecting Colorado communities with local professionals for urgent, non-life-threatening needs.</p><div class="socials"><a href="https://www.facebook.com/profile.php?id=61591743189981">Facebook</a><a href="https://townsy.directify.page/listings/business.the-axx-public-operations-center/">Townsy</a></div></div><div><h4>Services</h4><a href="/services.html">All services</a><br><a href="/dispatch.html">Dispatch</a><br><a href="/roadside.html">Roadside &amp; Towing</a><br><a href="/community-response.html">Community Response</a><br><a href="/security.html">Security &amp; Investigations</a><br><a href="/key-holding.html">Key Holding</a><br><a href="/locksmith.html">Locksmith</a><br><a href="/express.html">Axx Express Delivery</a><br><a href="/self-help.html">Self-Help Center</a><br><a href="/records.html">Records Request</a><br><a href="https://zavo.axxpoc.com">Zavo</a><br></div><div><h4>Company</h4><a href="/stations.html">Stations</a><br><a href="/about.html">About Us</a><br><a href="/team.html">Our Team</a><br><a href="/reviews.html">Reviews</a><br><a href="/careers.html">Careers</a><br><a href="/partners.html">Partners</a><br><a href="/alerts.html">Alerts</a><br><a href="/donate.html">Donate</a></div><div><h4>Contact</h4><a href="tel:+17194255297">+1 (719) 425-5297</a><br><a href="mailto:dispatch.axxguard@gmail.com">dispatch.axxguard@gmail.com</a><br><br><a href="https://express.axxpoc.com">Axx Express</a><br><a href="/portal.html">Employee Portal</a><br><a href="https://map.axxpoc.com">PXTH Map</a></div></div><div class="legal">Axx Public Operations Center is a private dispatch and public assistance service. We are not a government agency and we do not replace 911. For life-threatening emergencies, always dial 911.<br>&copy; <span id="yr">2026</span> Axx Nation LLC. All rights reserved.</div></div></footer>
+<script src="/js/main.js"></script>
+<script src="/js/forms.js"></script>
+<script src="/js/chat.js" defer></script>
+
+</body>
+</html>
