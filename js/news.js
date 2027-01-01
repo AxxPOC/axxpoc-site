@@ -89,16 +89,17 @@ function card(a){
   var q=document.getElementById('news-q');
   if(q){q.addEventListener('input',function(){Q.q=q.value;feed()});}
   window.addEventListener('hashchange',route);
-  fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
+  function loadJSON(ok,bad,attempt){attempt=attempt||0;fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(ok).catch(function(){if(attempt<3){setTimeout(function(){loadJSON(ok,bad,attempt+1)},1500*(attempt+1))}else if(bad){bad()}})}
+  loadJSON(function(d){
     D=d;var _nl=document.getElementById('news-lead');if(_nl)_nl.textContent='Original reporting from our own newsroom: '+d.articles.length+' stories and counting. Search by topic, filter to your station, and read the full story right here.';
     render();
-  }).catch(function(){var _ne=document.getElementById('news-empty');if(_ne){_ne.textContent='News is loading. Refresh in a moment.';_ne.hidden=false}});
+  },function(){var _ne=document.getElementById('news-empty');if(_ne){_ne.textContent='News is loading. Refresh in a moment.';_ne.hidden=false}});
   var staff=document.getElementById('news-staff');
-  fetch('news.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
+  loadJSON(function(d){
     var h='';var ORDER=['weather','traffic','public-safety','crime','events','community'];var byBeat={};for(var k in d.writers){var w=d.writers[k];(byBeat[w.beat]=byBeat[w.beat]||[]).push(k)}
     ORDER.forEach(function(b){var ks=(byBeat[b]||[]);ks.sort(function(a,c){var sa=d.writers[a].shift==='day'?0:1,sc=d.writers[c].shift==='day'?0:1;return sa-sc});ks.forEach(function(k){var w=d.writers[k];h+='<a class="card staffcard" href="#/writer/'+k+'"><img src="'+esc(w.img)+'" alt="'+esc(w.name)+'"><h3>'+esc(w.name)+'</h3><p class="staffbeat">'+esc(w.title)+'</p><p>'+esc(w.bio)+'</p></a>'})});
     staff.innerHTML=h;
-  }).catch(function(){});
+  });
 })();
 
 /* AxxPOC Newsroom engagement: views, reactions, comments */
