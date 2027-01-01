@@ -99,6 +99,39 @@
   },
   "articles": [
     {
+      "title": "Suspect dead after CSPD officer-involved shooting near Cottonwood Creek Park",
+      "slug": "cspd-ois-suspect-dead-cottonwood-creek-park",
+      "category": "crime",
+      "image": "/assets/news/news-police.jpg",
+      "image_alt": "Police lights near a Colorado Springs park",
+      "counties": [
+        "El Paso"
+      ],
+      "station": [
+        "vanguard",
+        "frontier"
+      ],
+      "dek": "A suspect is dead after an officer-involved shooting in Colorado Springs early Friday morning near Cottonwood Creek Park. Police said no officers were hurt and released few details as the investigation gets underway.",
+      "writer": "Vic Torres",
+      "date": "2027-01-01",
+      "read": "2 min",
+      "tags": [
+        "Colorado Springs",
+        "El Paso County",
+        "CSPD",
+        "officer-involved shooting",
+        "Cottonwood Creek Park",
+        "Montarbor Drive"
+      ],
+      "pub": "2027-01-01T11:18:00Z",
+      "upd": "2027-01-01T11:18:00Z",
+      "body": [
+        "COLORADO SPRINGS - A suspect is dead after an officer-involved shooting in Colorado Springs early Friday morning, Jan. 1, according to the Colorado Springs Police Department.",
+        "Police said the shooting happened near Cottonwood Creek Park, on Montarbor Drive. Details remained limited in the first hours after the shooting, and the investigation was still getting underway when the report first came in around 4 a.m.",
+        "CSPD said none of its officers were hurt. The department said more information, including what led up to the shooting and whether any officers fired, will be released as the investigation continues."
+      ]
+    },
+    {
       "title": "CSFD contains grass fire in Palmer Park on New Year's Eve",
       "slug": "csfd-grass-fire-palmer-park-contained",
       "category": "fire",
@@ -19187,5 +19220,5 @@
       "upd": "2026-12-31T23:02:00Z"
     }
   ],
-  "updated": "2027-01-01T10:05:00Z"
+  "updated": "2027-01-01T11:18:00Z"
 }
