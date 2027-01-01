@@ -99,6 +99,43 @@
  },
  "articles": [
   {
+   "title": "Colorado Springs firefighters put out small basement house fire on Narrowleaf Drive",
+   "slug": "csfd-house-fire-narrowleaf-drive-voyager-northgate",
+   "category": "fire",
+   "image": "/assets/news/news-firewatch.jpg",
+   "image_alt": "Fire crews at a house fire",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "dek": "Colorado Springs fire crews knocked down a small basement fire at a Narrowleaf Drive home near Voyager Parkway and Northgate Boulevard early New Year's Day. No injuries were reported and no residents were displaced.",
+   "writer": "Rosa Delgado",
+   "date": "2027-01-01",
+   "read": "2 min",
+   "tags": [
+    "Colorado Springs",
+    "Northgate",
+    "Voyager Parkway",
+    "Narrowleaf Drive",
+    "house fire",
+    "basement fire",
+    "CSFD",
+    "New Year's Day"
+   ],
+   "pub": "2027-01-01T10:05:00Z",
+   "upd": "2027-01-01T10:05:00Z",
+   "body": [
+    "COLORADO SPRINGS - Colorado Springs firefighters put out a small fire in the basement of a home on Narrowleaf Drive early Friday, Jan. 1, near Voyager Parkway and Northgate Boulevard, according to Colorado Springs Fire Department information reported by KRDO.",
+    "Crews were called to the home on Narrowleaf Drive for a small fire in the basement, the department said.",
+    "Firefighters put the fire out, and no injuries were reported.",
+    "No residents were displaced by the fire.",
+    "KRDO said it will continue to track the fire and share more information as it becomes available."
+   ]
+  },
+  {
    "slug": "epso-community-notification-sexually-violent-predator-wilson",
    "category": "crime",
    "counties": [
@@ -19117,5 +19154,5 @@
    "upd": "2026-12-31T23:02:00Z"
   }
  ],
- "updated": "2027-01-01T09:40:00Z"
+ "updated": "2027-01-01T10:05:00Z"
 }
