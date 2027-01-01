@@ -99,41 +99,6 @@
  },
  "articles": [
   {
-   "slug": "cspd-driver-arrested-crash-east-platte-circle-3-hurt",
-   "category": "traffic",
-   "counties": [
-    "El Paso"
-   ],
-   "station": [
-    "vanguard",
-    "frontier"
-   ],
-   "title": "Driver arrested, 3 hurt in crash near East Platte Avenue and Circle Drive",
-   "dek": "Police say a driver lost control on East Platte Avenue near Circle Drive early Friday, hit a sign, and three people were taken to a hospital with severe injuries; alcohol and speed are considered factors.",
-   "writer": "Dan Booker",
-   "date": "2027-01-01",
-   "read": "2 min",
-   "image": "/assets/news/news-police.jpg",
-   "tags": [
-    "colorado springs",
-    "el paso county",
-    "cspd",
-    "crash",
-    "east platte avenue",
-    "circle drive",
-    "dui",
-    "new years day",
-    "injuries"
-   ],
-   "body": [
-    "COLORADO SPRINGS - A driver is facing multiple charges after a crash near East Platte Avenue and Circle Drive early New Year's Day, according to the Colorado Springs Police Department.",
-    "Police said the driver, identified as Carlito Castro, was traveling east on Platte Avenue near Circle Drive around 5:30 a.m. Friday, Jan. 1, when he lost control and hit a sign. Three passengers were in the car at the time.",
-    "Three people were taken to a hospital with severe injuries, police said. Investigators believe alcohol and speed were factors in the crash.",
-    "The intersection was expected to remain closed for several hours while officers continued their investigation.",
-    "Details are from KOAA News5."
-   ]
-  },
-  {
    "title": "Driver arrested after early morning crash closes eastbound Platte Avenue",
    "slug": "cspd-east-platte-crash-driver-arrested-serious-injuries",
    "category": "traffic",
@@ -19329,5 +19294,5 @@
    "upd": "2026-12-31T23:02:00Z"
   }
  ],
- "updated": "2027-01-01T20:27:04Z"
+ "updated": "2027-01-01T20:28:02Z"
 }
