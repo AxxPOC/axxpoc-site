@@ -99,6 +99,41 @@
  },
  "articles": [
   {
+   "title": "Colorado Springs firefighters put out converted garage fire on Downywood Court",
+   "slug": "csfd-converted-garage-fire-downywood-court",
+   "category": "fire",
+   "image": "/assets/news/news-firewatch.jpg",
+   "image_alt": "Fire crews at a garage fire",
+   "counties": [
+    "El Paso"
+   ],
+   "station": [
+    "vanguard",
+    "frontier"
+   ],
+   "dek": "Colorado Springs fire crews knocked down a fire in a converted garage on Downywood Court near Woodmen Road and Austin Bluffs Parkway early New Year's Day. No injuries were reported and no one was displaced.",
+   "writer": "Rosa Delgado",
+   "date": "2027-01-01",
+   "read": "1 min",
+   "tags": [
+    "Colorado Springs",
+    "Downywood Court",
+    "Woodmen Road",
+    "Austin Bluffs Parkway",
+    "garage fire",
+    "CSFD",
+    "New Year's Day"
+   ],
+   "pub": "2027-01-01T23:25:00Z",
+   "upd": "2027-01-01T23:25:00Z",
+   "body": [
+    "COLORADO SPRINGS - Colorado Springs firefighters put out a fire in a converted garage on Downywood Court early Friday, Jan. 1, near Woodmen Road and Austin Bluffs Parkway, according to Colorado Springs Fire Department information reported by the Gazette.",
+    "Crews were called to the home at 7640 Downywood Court around 1:30 a.m. for a fire in a converted garage, the department said.",
+    "Firefighters extinguished the fire and overhauled the area to make sure no hidden fire remained, the department said.",
+    "No injuries were reported and no parties were displaced."
+   ]
+  },
+  {
    "title": "Driver arrested after early morning crash closes eastbound Platte Avenue",
    "slug": "cspd-east-platte-crash-driver-arrested-serious-injuries",
    "category": "traffic",
@@ -19294,5 +19329,5 @@
    "upd": "2026-12-31T23:02:00Z"
   }
  ],
- "updated": "2027-01-01T20:30:00Z"
+ "updated": "2027-01-01T23:25:00Z"
 }
