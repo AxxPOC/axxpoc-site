@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T23:40:21Z",
+ "updated": "2027-01-02T05:23:00Z",
  "alerts": [
+  {
+   "title": "I-25 off-ramp to MLK Jr Bypass closed; on-ramp reportedly still open",
+   "time": "Reported about 11:15 PM Fri, Jan 1",
+   "area": "I-25 Exit 139 / Martin Luther King Jr Bypass, southern Colorado Springs",
+   "detail": "Axx dispatch reports the Martin Luther King Jr Bypass at I-25 is closed to traffic getting off I-25 as of about 11:15 PM Friday, Jan 1. Getting onto I-25 from the bypass may still be possible. The cause has not been confirmed; CDOT and local sources had not listed the closure as of this posting. Use an alternate interchange until the ramp reopens.",
+   "priority": "Elevated",
+   "source_name": "Axx dispatch",
+   "source_url": null,
+   "ends": null
+  },
   {
    "title": "Shooting at Badger Drive home, 1 seriously injured (CSPD investigating)",
    "time": "Around 2:30 PM Wed, Dec 30",
